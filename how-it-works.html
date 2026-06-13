@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How It Works — Autonomous Agents Inside Your CRM — WeBuildAI</title>
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:title" content="How It Works — Autonomous Agents Inside Your CRM — WeBuildAI">
+<meta property="og:description" content="How autonomous AI agents live inside your custom CRM: the perceive-reason-act-report loop, scoped permissions, guardrails, human-in-the-loop approvals, and a real end-to-end example.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeBuildAI">
+<meta name="description" content="How autonomous AI agents live inside your custom CRM: the perceive-reason-act-report loop, scoped permissions, guardrails, human-in-the-loop approvals, and a real end-to-end example.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+    <nav class="nav-links">
+      <a href="crm.html" data-i18n="nav.crm">CRM Platform</a>
+      <a href="agents.html" data-i18n="nav.agents">AI Agents</a>
+      <a href="how-it-works.html" class="active" data-i18n="nav.how">How It Works</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <div class="dropdown">
+        <a tabindex="0" data-i18n="nav.company">Company</a>
+        <div class="dropdown-menu">
+          <a href="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="case-studies.html" data-i18n="nav.cases">Case Studies</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ms">BM</button>
+        <button data-lang="de">DE</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary js-book" data-i18n="nav.book">Book a Call →</a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="crm.html" data-i18n="nav.crm.m">CRM Platform</a>
+    <a href="agents.html" data-i18n="nav.agents.m">AI Agents</a>
+    <a href="how-it-works.html" data-i18n="nav.how.m">How It Works</a>
+    <a href="services.html" data-i18n="nav.services.m">Services</a>
+    <a href="pricing.html" data-i18n="nav.pricing.m">Pricing</a>
+    <a href="industries.html" data-i18n="nav.industries.m">Industries</a>
+    <a href="case-studies.html" data-i18n="nav.cases.m">Case Studies</a>
+    <a href="about.html" data-i18n="nav.about.m">About</a>
+    <a href="faq.html" data-i18n="nav.faq.m">FAQ</a>
+    <a href="contact.html" data-i18n="nav.contact.m">Contact</a>
+    <div class="mm-group" data-i18n="nav.lang.m">Language</div>
+    <div class="lang-switch" style="align-self:flex-start;margin-top:8px">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ms">BM</button>
+      <button data-lang="de">DE</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker"><span class="dot"></span> <span data-i18n="h.hero.kicker">Inside the machine</span></span>
+    <h1 data-i18n="h.hero.h1">From missed call to closed deal — <span class="accent">without a human in the middle.</span></h1>
+    <p class="lead" data-i18n="h.hero.lead">This is where we open the hood. How autonomous agents live inside your CRM, how they decide what to do next, what stops them from doing something they shouldn't — and what a real night shift looks like, minute by minute.</p>
+    <div class="hero-cta">
+      <a href="agents.html" class="btn btn-primary btn-lg" data-i18n="h.hero.cta1">Meet the agents</a>
+      <a href="pricing.html#builder" class="btn btn-ghost btn-lg" data-i18n="h.hero.cta2">Build your plan →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE AGENT LOOP ================= -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="h.loop.kicker">The agent loop</span>
+      <h2 data-i18n="h.loop.h2">Four beats, repeated <span class="accent">around the clock.</span></h2>
+      <p class="lead center" data-i18n="h.loop.lead">Every agent runs the same continuous cycle inside your CRM. It never waits to be prompted — the data itself is the prompt.</p>
+    </div>
+    <div class="tabs reveal" style="justify-content:center">
+      <button class="tab active" data-tab="loop-1" data-i18n="h.loop.t1">👁️ 01 · Perceive</button>
+      <button class="tab" data-tab="loop-2" data-i18n="h.loop.t2">🧠 02 · Reason</button>
+      <button class="tab" data-tab="loop-3" data-i18n="h.loop.t3">⚡ 03 · Act</button>
+      <button class="tab" data-tab="loop-4" data-i18n="h.loop.t4">📝 04 · Report</button>
+    </div>
+    <div class="tab-pane active" id="loop-1">
+      <div class="panel split" style="align-items:center">
+        <div>
+          <h3 style="font-size:1.5rem" data-i18n="h.loop.c1h">Perceive</h3>
+          <p class="muted" data-i18n="h.loop.c1p">The agent continuously reads live CRM records and signals — new leads, stalled deals, unanswered emails, missed calls, approaching deadlines. It doesn't wait to be told; it watches.</p>
+        </div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="h.loop.m1.t">INCOMING SIGNALS · LIVE</span></div>
+          <div class="mock-body">
+            <div class="mock-row">📞 <span data-i18n="h.loop.m1.1">Missed call — +61 4xx · 9:14pm</span><span class="st b" data-i18n="h.loop.m1.1s">New</span></div>
+            <div class="mock-row">📧 <span data-i18n="h.loop.m1.2">Quote email unanswered for 3 days</span><span class="st" data-i18n="h.loop.m1.2s">Stalled</span></div>
+            <div class="mock-row">📅 <span data-i18n="h.loop.m1.3">Deadline approaching — Acme proposal</span><span class="st" data-i18n="h.loop.m1.3s">48h</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-pane" id="loop-2">
+      <div class="panel split" style="align-items:center">
+        <div>
+          <h3 style="font-size:1.5rem" data-i18n="h.loop.c2h">Reason</h3>
+          <p class="muted" data-i18n="h.loop.c2p">A large language model weighs the full context — record history, lead score, your playbook, its guardrails — and picks the next best action. Not a rigid if-this-then-that rule: an actual judgment call.</p>
+        </div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="h.loop.m2.t">DECISION CONTEXT · ZAYN</span></div>
+          <div class="mock-body">
+            <div class="mock-row">📂 <span data-i18n="h.loop.m2.1">Record history: 4 touches, opened twice</span><span class="st" data-i18n="h.loop.m2.1s">Read</span></div>
+            <div class="mock-row">📊 <span data-i18n="h.loop.m2.2">Lead score 87/100 — hot</span><span class="st" data-i18n="h.loop.m2.2s">Priority</span></div>
+            <div class="mock-row">📖 <span data-i18n="h.loop.m2.3">Playbook: follow up within 5 min</span><span class="st b" data-i18n="h.loop.m2.3s">Chosen</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-pane" id="loop-3">
+      <div class="panel split" style="align-items:center">
+        <div>
+          <h3 style="font-size:1.5rem" data-i18n="h.loop.c3h">Act</h3>
+          <p class="muted" data-i18n="h.loop.c3p">It executes through its tools — sends the email, books the meeting, places the call, generates the document, updates the record. Sensitive actions are drafted and held for your approval instead.</p>
+        </div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="h.loop.m3.t">ACTIONS · GUARDRAILED</span></div>
+          <div class="mock-body">
+            <div class="mock-row">✉️ <span data-i18n="h.loop.m3.1">Personalised follow-up sent</span><span class="st b" data-i18n="h.loop.m3.1s">Sent</span></div>
+            <div class="mock-row">📅 <span data-i18n="h.loop.m3.2">3 calendar slots offered</span><span class="st" data-i18n="h.loop.m3.2s">Synced</span></div>
+            <div class="mock-row">🚧 <span data-i18n="h.loop.m3.3">12% discount → held for approval</span><span class="st" data-i18n="h.loop.m3.3s">Queued</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-pane" id="loop-4">
+      <div class="panel split" style="align-items:center">
+        <div>
+          <h3 style="font-size:1.5rem" data-i18n="h.loop.c4h">Report</h3>
+          <p class="muted" data-i18n="h.loop.c4p">Every step is written back to the CRM with a full audit trail. Approvals queue for your one-tap sign-off, and a daily digest tells you exactly what your digital team did — and why.</p>
+        </div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="h.loop.m4.t">AUDIT LOG · TONIGHT</span></div>
+          <div class="mock-body">
+            <div class="mock-row">📝 <span data-i18n="h.loop.m4.1">14 actions logged with reasons</span><span class="st" data-i18n="h.loop.m4.1s">Logged</span></div>
+            <div class="mock-row">✅ <span data-i18n="h.loop.m4.2">1 approval waiting for your tap</span><span class="st" data-i18n="h.loop.m4.2s">Pending</span></div>
+            <div class="mock-row">📬 <span data-i18n="h.loop.m4.3">Daily digest ready for 7:00am</span><span class="st b" data-i18n="h.loop.m4.3s">Ready</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="center" style="margin-top:26px"><a href="contact.html" class="btn btn-primary js-book" data-i18n="h.loop.cta">See this loop on your business →</a></p>
+  </div>
+</section>
+
+<!-- ================= ANATOMY OF AN AGENT ================= -->
+<section class="section" style="background:var(--bg-soft);border-block:1px solid var(--border)">
+  <div class="container">
+    <div class="panel split reveal">
+      <div>
+        <span class="kicker plain" data-i18n="h.an.kicker">Anatomy of an agent</span>
+        <h2 style="font-size:2.1rem" data-i18n="h.an.h2">Not a prompt in a chat window. <span class="accent">A configured employee.</span></h2>
+        <p class="muted" data-i18n="h.an.p">Each agent is deployed like a new hire: it has a defined place in your organisation, defined capabilities — and strictly defined limits. Five things make that true:</p>
+        <ul class="checklist">
+          <li data-i18n="h.an.l1"><strong>Identity &amp; job description</strong> — a name, a role, KPIs, and a clear scope of work</li>
+          <li data-i18n="h.an.l2"><strong>Its own CRM credentials</strong> — scoped permissions, never a master key</li>
+          <li data-i18n="h.an.l3"><strong>A skill set</strong> — the specific tools it may use: email, calendar, phone, documents</li>
+          <li data-i18n="h.an.l4"><strong>Guardrails &amp; escalation rules</strong> — what it must never do, and when to hand off to a human</li>
+          <li data-i18n="h.an.l5"><strong>Memory</strong> — full recall of every record and interaction it has ever handled</li>
+        </ul>
+        <a href="contact.html" class="btn btn-ghost js-book" style="margin-top:22px" data-i18n="h.an.cta">Get your first agent configured →</a>
+      </div>
+      <div class="mock">
+        <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="h.an.mock.t">AGENT PROFILE · ZAYN</span></div>
+        <div class="mock-body">
+          <div class="mock-row">💼 <span data-i18n="h.an.mock.1">Role: Sales — follow-ups &amp; booking</span><span class="st" data-i18n="h.an.mock.1s">Active</span></div>
+          <div class="mock-row">🔑 <span data-i18n="h.an.mock.2">CRM access: deals &amp; contacts only</span><span class="st b" data-i18n="h.an.mock.2s">Scoped</span></div>
+          <div class="mock-row">🧰 <span data-i18n="h.an.mock.3">Skills: email · calendar · documents</span><span class="st b" data-i18n="h.an.mock.3s">3 tools</span></div>
+          <div class="mock-row">🚧 <span data-i18n="h.an.mock.4">Guardrail: discounts &gt;10% → approval</span><span class="st" data-i18n="h.an.mock.4s">Escalates</span></div>
+          <div class="mock-row">🧠 <span data-i18n="h.an.mock.5">Memory: 1,842 interactions recalled</span><span class="st" data-i18n="h.an.mock.5s">Full log</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORKED EXAMPLE ================= -->
+<section class="section">
+  <div class="container" style="max-width:920px">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="h.ex.kicker">A real night shift</span>
+      <h2 data-i18n="h.ex.h2">9:14pm: a missed call. 7:00am: <span class="accent">a booked meeting.</span></h2>
+      <p class="lead" data-i18n="h.ex.lead">Here's the end-to-end flow our clients see every week — exactly what happens between an after-hours call and the next morning, with zero human effort in between.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div>
+          <h3 data-i18n="h.ex.s1h">9:14pm — The phone rings. Nobody answers.</h3>
+          <p class="muted" data-i18n="h.ex.s1p">A prospect calls after hours about a quote. In most businesses, this lead is gone by morning — straight to the next company on their list. Here, the loop is just getting started.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div>
+          <h3 data-i18n="h.ex.s2h">9:14pm — Nadia picks up.</h3>
+          <p class="muted" data-i18n="h.ex.s2p">Nadia, the reception agent, answers on the second ring, holds a natural conversation, and captures exactly what the caller needs. The call is transcribed and a complete CRM record is created — name, number, request, urgency.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div>
+          <h3 data-i18n="h.ex.s3h">9:16pm — Layla enriches &amp; scores.</h3>
+          <p class="muted" data-i18n="h.ex.s3p">Layla pulls public data on the caller's company, fills in size, industry and likely intent, and scores the lead 87/100 — hot. The record is flagged for immediate follow-up and handed to sales.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div>
+          <h3 data-i18n="h.ex.s4h">9:21pm — Zayn follows up &amp; books the meeting.</h3>
+          <p class="muted" data-i18n="h.ex.s4p">Zayn drafts a personalised reply referencing the exact request from the call, sends it within his guardrails, and offers three slots from the owner's live calendar. The prospect picks 10:30am. Confirmed, synced, logged.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">5</div>
+        <div>
+          <h3 data-i18n="h.ex.s5h">7:00am — The owner wakes up to a booked call.</h3>
+          <p class="muted" data-i18n="h.ex.s5p">One notification: a new hot lead, a confirmed 10:30 meeting, the full transcript, and an audit log of every action taken overnight. Total human effort so far: zero.</p>
+        </div>
+      </div>
+    </div>
+    <p class="center" style="margin-top:30px"><a href="contact.html" class="btn btn-primary js-book" data-i18n="h.ex.cta">Get this running on your missed calls →</a></p>
+  </div>
+</section>
+
+<!-- ================= SAFETY & CONTROL ================= -->
+<section class="section" style="background:var(--bg-soft);border-block:1px solid var(--border)">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="h.safe.kicker">Safety &amp; control</span>
+      <h2 data-i18n="h.safe.h2">Autonomous doesn't mean <span class="accent">unsupervised.</span></h2>
+      <p class="lead center" data-i18n="h.safe.lead">Every deployment ships with six layers of control. You decide how much autonomy each agent gets — and you can dial it up or down at any time.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card reveal"><div class="ico">✅</div><h3 data-i18n="h.safe.c1h">Human-in-the-loop approvals</h3><p data-i18n="h.safe.c1p">Anything sensitive — payments, contracts, VIP communication, irreversible actions — is drafted, queued, and waits for your one-tap approval before it happens.</p></div>
+      <div class="card reveal d1"><div class="ico">📜</div><h3 data-i18n="h.safe.c2h">Full audit trail</h3><p data-i18n="h.safe.c2p">Every read, decision and action is logged against the record. You can replay exactly what an agent did and why — any record, any time.</p></div>
+      <div class="card reveal d2"><div class="ico">🔐</div><h3 data-i18n="h.safe.c3h">Scoped permissions</h3><p data-i18n="h.safe.c3p">Each agent gets its own credentials with the minimum access its job requires. The sales agent can't touch billing; the docs agent can't email customers.</p></div>
+      <div class="card reveal"><div class="ico">🚧</div><h3 data-i18n="h.safe.c4h">Guardrails</h3><p data-i18n="h.safe.c4p">Hard rules the model cannot override: spending limits, forbidden topics, mandatory escalation triggers, and rate limits on outbound messages.</p></div>
+      <div class="card reveal d1"><div class="ico">🛡️</div><h3 data-i18n="h.safe.c5h">Sovereign hosting — "the cage"</h3><p data-i18n="h.safe.c5p">For maximum control, the entire stack — CRM, agents, even the models — runs self-hosted on your hardware. Your intelligence never leaves your walls.</p></div>
+      <div class="card reveal d2"><div class="ico">⏸️</div><h3 data-i18n="h.safe.c6h">Pause anytime</h3><p data-i18n="h.safe.c6p">A kill-switch per agent and for the whole fleet. Pause, inspect, adjust, resume — you are always one click away from full manual control.</p></div>
+    </div>
+    <p class="center" style="margin-top:30px"><a href="contact.html" class="btn btn-ghost" data-i18n="h.safe.cta">Ask us about guardrails →</a></p>
+  </div>
+</section>
+
+<!-- ================= WHERE THE INTELLIGENCE RUNS ================= -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="h.int.kicker">Architecture</span>
+      <h2 data-i18n="h.int.h2">Deterministic where it should be. <span class="accent">Intelligent where it must be.</span></h2>
+      <p class="lead" data-i18n="h.int.lead">Not every task needs a brain. Our hybrid architecture routes each job to the right kind of machine — LLM judgment only where judgment adds value, and boring reliability everywhere else.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card glow reveal">
+        <div class="ico">⚙️</div>
+        <h3 data-i18n="h.int.c1h">n8n — deterministic flows</h3>
+        <p data-i18n="h.int.c1p">Predictable, repeatable logic — data syncs, notifications, record updates, scheduled reports — runs as versioned n8n workflows. Same input, same output, every single time. No surprises, no API bills for things a script can do.</p>
+      </div>
+      <div class="card glow reveal d1">
+        <div class="ico">🧠</div>
+        <h3 data-i18n="h.int.c2h">OpenClaw — agentic judgment</h3>
+        <p data-i18n="h.int.c2p">Conversations, prioritisation, drafting, edge cases — anything that needs context and judgment runs through OpenClaw agents, with guardrails enforced and every decision logged for review.</p>
+      </div>
+    </div>
+    <div class="panel bright reveal" style="margin-top:20px">
+      <div class="split" style="align-items:center">
+        <div>
+          <h3 style="font-size:1.35rem" data-i18n="h.int.h3">The two layers hand off to each other.</h3>
+          <p class="muted" style="margin:0" data-i18n="h.int.p2">A deterministic flow can summon an agent when a judgment call is needed — and an agent can trigger a deterministic flow to act reliably. The result: agentic flexibility with workflow-grade dependability, and the lowest possible running cost.</p>
+        </div>
+        <div class="chips" style="margin:0">
+          <span class="chip lit" data-i18n="h.int.chip1">⚙️ Predictable logic → n8n</span>
+          <span class="chip lit" data-i18n="h.int.chip2">🧠 Judgment calls → OpenClaw</span>
+          <span class="chip lit" data-i18n="h.int.chip3">🔁 Self-recovering handoffs</span>
+          <span class="chip lit" data-i18n="h.int.chip4">📉 Lowest running cost</span>
+        </div>
+      </div>
+    </div>
+    <p class="center" style="margin-top:26px"><a href="pricing.html#builder" class="btn btn-primary" data-i18n="h.int.cta">Build your plan →</a></p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" style="padding-top:20px">
+  <div class="container" style="max-width:860px">
+    <div class="sec-head center reveal">
+      <span class="kicker plain">FAQ</span>
+      <h2 data-i18n="h.faq.h2">The hard questions, answered straight.</h2>
+    </div>
+    <div class="acc reveal">
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="h.faq.q1">How reliable is this, really?</button>
+        <div class="acc-a"><p data-i18n="h.faq.a1">The deterministic layer is as reliable as any traditional software — same input, same output. The agentic layer is constrained by guardrails, approvals and audit logs, and monitored continuously. And when an agent is uncertain, its instruction is to escalate, not to guess. In practice that means errors get caught in the approval queue, not in front of your customers.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="h.faq.q2">What about hallucinations?</button>
+        <div class="acc-a"><p data-i18n="h.faq.a2">Agents act on live CRM data, not on the model's memory — every draft is grounded in the actual record in front of it. Outbound content passes consistency checks against that record, and high-stakes outputs (quotes, contract terms, prices) are always routed through human approval. A hallucinated discount can't be sent, because sending it isn't in the agent's permissions.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="h.faq.q3">Is my data safe?</button>
+        <div class="acc-a"><p data-i18n="h.faq.a3">Your CRM runs self-hosted or in a private cloud you control — your customer data never sits in a third-party SaaS. Agents authenticate with scoped credentials, all traffic is encrypted, and for maximum sovereignty we offer "the cage": the full stack, including local models, on your own hardware.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="h.faq.q4">What happens when an agent is unsure?</button>
+        <div class="acc-a"><p data-i18n="h.faq.a4">It stops and escalates. Low confidence, missing data, a guardrail boundary, an angry customer — all of these trigger a handoff: the agent writes up what it knows, flags the record, and notifies a human with full context. Uncertainty is treated as a signal to ask, never as a licence to improvise.</p></div>
+      </div>
+    </div>
+    <p class="center" style="margin-top:24px"><a href="contact.html" class="btn btn-ghost" data-i18n="h.faq.cta">Still got questions? Contact us →</a></p>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="kicker plain" data-i18n="h.cta.kicker">See it live</span>
+      <h2 data-i18n="h.cta.h2">Watch it run on your own workflows.</h2>
+      <p class="lead" data-i18n="h.cta.lead">Bring one real process — missed calls, quote follow-ups, inbox triage — and on a 45-minute call we'll map exactly how the loop would handle it in your business.</p>
+      <div class="pill-row" style="justify-content:center">
+        <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="h.cta.b1">Book a Discovery Call</a>
+        <a href="pricing.html#builder" class="btn btn-ghost btn-lg" data-i18n="h.cta.b2">Build your plan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+        <p data-i18n="ft.blurb">Custom CRM systems run by autonomous AI agents. Built, deployed, and handed over — systems you own forever.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.product">Product</h4>
+        <a href="crm.html" data-i18n="ft.crm">CRM Platform</a>
+        <a href="agents.html" data-i18n="ft.agents">AI Agents</a>
+        <a href="how-it-works.html" data-i18n="ft.how">How It Works</a>
+        <a href="pricing.html" data-i18n="ft.pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.agentscol">Agents</h4>
+        <a href="agents-zayn.html">Zayn · <span data-i18n="ft.a1">Sales</span></a>
+        <a href="agents-nadia.html">Nadia · <span data-i18n="ft.a2">Reception</span></a>
+        <a href="agents-sofia.html">Sofia · <span data-i18n="ft.a3">Support</span></a>
+        <a href="agents-layla.html">Layla · <span data-i18n="ft.a4">Leads</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.company">Company</h4>
+        <a href="about.html" data-i18n="ft.about">About</a>
+        <a href="industries.html" data-i18n="ft.industries">Industries</a>
+        <a href="case-studies.html" data-i18n="ft.cases">Case Studies</a>
+        <a href="contact.html" data-i18n="ft.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.resources">Resources</h4>
+        <a href="services.html" data-i18n="ft.services">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="imprint.html" data-i18n="ft.imprint">Imprint</a>
+        <a href="privacy.html" data-i18n="ft.privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="ft.copy">© 2026 WeBuild Agency. All rights reserved.</span>
+      <span class="loc">SYDNEY, AUSTRALIA · KUALA LUMPUR, MALAYSIA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.I18N = {
+ms: {
+  "nav.crm":"Platform CRM","nav.agents":"Ejen AI","nav.how":"Cara Ia Berfungsi","nav.services":"Perkhidmatan","nav.pricing":"Harga","nav.company":"Syarikat","nav.industries":"Industri","nav.cases":"Kajian Kes","nav.about":"Tentang Kami","nav.faq":"Soalan Lazim","nav.contact":"Hubungi","nav.book":"Tempah Panggilan →",
+  "nav.crm.m":"Platform CRM","nav.agents.m":"Ejen AI","nav.how.m":"Cara Ia Berfungsi","nav.services.m":"Perkhidmatan","nav.pricing.m":"Harga","nav.industries.m":"Industri","nav.cases.m":"Kajian Kes","nav.about.m":"Tentang Kami","nav.faq.m":"Soalan Lazim","nav.contact.m":"Hubungi","nav.lang.m":"Bahasa",
+  "h.hero.kicker":"Di dalam mesin",
+  "h.hero.h1":"Daripada panggilan terlepas kepada urus niaga ditutup — <span class=\"accent\">tanpa manusia di tengahnya.</span>",
+  "h.hero.lead":"Di sinilah kami membuka hud. Bagaimana ejen autonomi hidup di dalam CRM anda, bagaimana mereka memutuskan tindakan seterusnya, apa yang menghalang mereka daripada melakukan sesuatu yang tidak sepatutnya — dan bagaimana rupa syif malam sebenar, minit demi minit.",
+  "h.hero.cta1":"Temui ejen","h.hero.cta2":"Bina pelan anda →",
+  "h.loop.kicker":"Gelung ejen",
+  "h.loop.h2":"Empat rentak, diulang <span class=\"accent\">sepanjang masa.</span>",
+  "h.loop.lead":"Setiap ejen menjalankan kitaran berterusan yang sama di dalam CRM anda. Ia tidak pernah menunggu arahan — data itu sendiri adalah arahannya.",
+  "h.loop.c1h":"Melihat","h.loop.c1p":"Ejen sentiasa membaca rekod dan isyarat CRM langsung — petunjuk baharu, urus niaga terbantut, e-mel tidak berjawab, panggilan terlepas, tarikh akhir yang menghampiri. Ia tidak menunggu diberitahu; ia memerhati.",
+  "h.loop.c2h":"Menaakul","h.loop.c2p":"Model bahasa besar menimbang konteks penuh — sejarah rekod, skor petunjuk, buku panduan anda, kawalannya — dan memilih tindakan terbaik seterusnya. Bukan peraturan jika-ini-maka-itu yang kaku: pertimbangan sebenar.",
+  "h.loop.c3h":"Bertindak","h.loop.c3p":"Ia melaksanakan melalui alatnya — menghantar e-mel, menempah mesyuarat, membuat panggilan, menjana dokumen, mengemas kini rekod. Tindakan sensitif didraf dan ditahan untuk kelulusan anda.",
+  "h.loop.c4h":"Melapor","h.loop.c4p":"Setiap langkah ditulis kembali ke CRM dengan jejak audit penuh. Kelulusan beratur untuk pengesahan satu sentuhan anda, dan ringkasan harian memberitahu anda dengan tepat apa yang dilakukan pasukan digital anda — dan mengapa.",
+  "h.loop.t1":"👁️ 01 · Melihat","h.loop.t2":"🧠 02 · Menaakul","h.loop.t3":"⚡ 03 · Bertindak","h.loop.t4":"📝 04 · Melapor",
+  "h.loop.m1.t":"ISYARAT MASUK · LANGSUNG",
+  "h.loop.m1.1":"Panggilan terlepas — +61 4xx · 9:14 malam","h.loop.m1.1s":"Baharu",
+  "h.loop.m1.2":"E-mel sebut harga tidak berjawab 3 hari","h.loop.m1.2s":"Terbantut",
+  "h.loop.m1.3":"Tarikh akhir menghampiri — cadangan Acme","h.loop.m1.3s":"48j",
+  "h.loop.m2.t":"KONTEKS KEPUTUSAN · ZAYN",
+  "h.loop.m2.1":"Sejarah rekod: 4 sentuhan, dibuka dua kali","h.loop.m2.1s":"Dibaca",
+  "h.loop.m2.2":"Skor petunjuk 87/100 — panas","h.loop.m2.2s":"Keutamaan",
+  "h.loop.m2.3":"Buku panduan: susulan dalam 5 minit","h.loop.m2.3s":"Dipilih",
+  "h.loop.m3.t":"TINDAKAN · TERKAWAL",
+  "h.loop.m3.1":"Susulan diperibadikan dihantar","h.loop.m3.1s":"Dihantar",
+  "h.loop.m3.2":"3 slot kalendar ditawarkan","h.loop.m3.2s":"Disegerak",
+  "h.loop.m3.3":"Diskaun 12% → ditahan untuk kelulusan","h.loop.m3.3s":"Beratur",
+  "h.loop.m4.t":"LOG AUDIT · MALAM INI",
+  "h.loop.m4.1":"14 tindakan direkod dengan sebab","h.loop.m4.1s":"Direkod",
+  "h.loop.m4.2":"1 kelulusan menunggu sentuhan anda","h.loop.m4.2s":"Menunggu",
+  "h.loop.m4.3":"Ringkasan harian sedia untuk 7:00 pagi","h.loop.m4.3s":"Sedia",
+  "h.loop.cta":"Lihat gelung ini pada perniagaan anda →",
+  "h.an.kicker":"Anatomi ejen",
+  "h.an.h2":"Bukan prom dalam tetingkap sembang. <span class=\"accent\">Pekerja yang dikonfigurasi.</span>",
+  "h.an.p":"Setiap ejen ditempatkan seperti pekerja baharu: ia mempunyai tempat yang jelas dalam organisasi anda, keupayaan yang jelas — dan had yang ditetapkan dengan ketat. Lima perkara menjadikannya benar:",
+  "h.an.l1":"<strong>Identiti &amp; huraian kerja</strong> — nama, peranan, KPI, dan skop kerja yang jelas",
+  "h.an.l2":"<strong>Kelayakan CRM sendiri</strong> — kebenaran berskop, bukan kunci induk",
+  "h.an.l3":"<strong>Set kemahiran</strong> — alat khusus yang boleh digunakannya: e-mel, kalendar, telefon, dokumen",
+  "h.an.l4":"<strong>Kawalan &amp; peraturan eskalasi</strong> — apa yang tidak boleh dilakukannya, dan bila perlu diserahkan kepada manusia",
+  "h.an.l5":"<strong>Ingatan</strong> — ingatan penuh setiap rekod dan interaksi yang pernah dikendalikannya",
+  "h.an.mock.t":"PROFIL EJEN · ZAYN",
+  "h.an.mock.1":"Peranan: Jualan — susulan &amp; tempahan","h.an.mock.1s":"Aktif",
+  "h.an.mock.2":"Akses CRM: urus niaga &amp; kenalan sahaja","h.an.mock.2s":"Berskop",
+  "h.an.mock.3":"Kemahiran: e-mel · kalendar · dokumen","h.an.mock.3s":"3 alat",
+  "h.an.mock.4":"Kawalan: diskaun &gt;10% → kelulusan","h.an.mock.4s":"Eskalasi",
+  "h.an.mock.5":"Ingatan: 1,842 interaksi diingati","h.an.mock.5s":"Log penuh",
+  "h.an.cta":"Konfigurasikan ejen pertama anda →",
+  "h.ex.kicker":"Syif malam sebenar",
+  "h.ex.h2":"9:14 malam: panggilan terlepas. 7:00 pagi: <span class=\"accent\">mesyuarat ditempah.</span>",
+  "h.ex.lead":"Inilah aliran hujung ke hujung yang dilihat pelanggan kami setiap minggu — apa yang berlaku antara panggilan selepas waktu kerja dan pagi esoknya, dengan sifar usaha manusia di antaranya.",
+  "h.ex.s1h":"9:14 malam — Telefon berdering. Tiada siapa menjawab.",
+  "h.ex.s1p":"Seorang prospek menelefon selepas waktu kerja tentang sebut harga. Dalam kebanyakan perniagaan, petunjuk ini hilang menjelang pagi — terus ke syarikat seterusnya dalam senarai mereka. Di sini, gelung baru sahaja bermula.",
+  "h.ex.s2h":"9:14 malam — Nadia menjawab.",
+  "h.ex.s2p":"Nadia, ejen penyambut, menjawab pada deringan kedua, berbual secara semula jadi, dan menangkap dengan tepat apa yang pemanggil perlukan. Panggilan ditranskripsikan dan rekod CRM lengkap dicipta — nama, nombor, permintaan, kesegeraan.",
+  "h.ex.s3h":"9:16 malam — Layla memperkaya &amp; menskor.",
+  "h.ex.s3p":"Layla menarik data awam tentang syarikat pemanggil, mengisi saiz, industri dan niat berkemungkinan, dan menskor petunjuk itu 87/100 — panas. Rekod ditandakan untuk susulan segera dan diserahkan kepada jualan.",
+  "h.ex.s4h":"9:21 malam — Zayn membuat susulan &amp; menempah mesyuarat.",
+  "h.ex.s4p":"Zayn mendraf balasan diperibadikan yang merujuk permintaan tepat daripada panggilan itu, menghantarnya dalam lingkungan kawalannya, dan menawarkan tiga slot daripada kalendar langsung pemilik. Prospek memilih 10:30 pagi. Disahkan, disegerak, direkod.",
+  "h.ex.s5h":"7:00 pagi — Pemilik bangun dengan panggilan yang sudah ditempah.",
+  "h.ex.s5p":"Satu notifikasi: petunjuk panas baharu, mesyuarat 10:30 yang disahkan, transkrip penuh, dan log audit setiap tindakan yang diambil semalaman. Jumlah usaha manusia setakat ini: sifar.",
+  "h.ex.cta":"Jalankan ini untuk panggilan terlepas anda →",
+  "h.safe.kicker":"Keselamatan &amp; kawalan",
+  "h.safe.h2":"Autonomi tidak bermakna <span class=\"accent\">tanpa pengawasan.</span>",
+  "h.safe.lead":"Setiap penempatan disertakan dengan enam lapisan kawalan. Anda yang menentukan berapa banyak autonomi setiap ejen dapat — dan anda boleh melaraskannya pada bila-bila masa.",
+  "h.safe.c1h":"Kelulusan manusia-dalam-gelung","h.safe.c1p":"Apa-apa yang sensitif — pembayaran, kontrak, komunikasi VIP, tindakan yang tidak boleh diundur — didraf, dibariskan, dan menunggu kelulusan satu sentuhan anda sebelum ia berlaku.",
+  "h.safe.c2h":"Jejak audit penuh","h.safe.c2p":"Setiap bacaan, keputusan dan tindakan direkod pada rekod berkenaan. Anda boleh memainkan semula dengan tepat apa yang ejen lakukan dan mengapa — mana-mana rekod, bila-bila masa.",
+  "h.safe.c3h":"Kebenaran berskop","h.safe.c3p":"Setiap ejen mendapat kelayakan sendiri dengan akses minimum yang diperlukan tugasnya. Ejen jualan tidak boleh menyentuh pengebilan; ejen dokumen tidak boleh menge-mel pelanggan.",
+  "h.safe.c4h":"Kawalan","h.safe.c4p":"Peraturan keras yang model tidak boleh atasi: had perbelanjaan, topik terlarang, pencetus eskalasi wajib, dan had kadar pada mesej keluar.",
+  "h.safe.c5h":"Pengehosan berdaulat — \"sangkar\"","h.safe.c5p":"Untuk kawalan maksimum, keseluruhan stack — CRM, ejen, malah model — berjalan dihos sendiri pada perkakasan anda. Kecerdasan anda tidak pernah meninggalkan dinding anda.",
+  "h.safe.c6h":"Jeda bila-bila masa","h.safe.c6p":"Suis henti untuk setiap ejen dan untuk seluruh armada. Jeda, periksa, laraskan, sambung semula — anda sentiasa satu klik daripada kawalan manual penuh.",
+  "h.safe.cta":"Tanya kami tentang kawalan →",
+  "h.int.kicker":"Seni bina",
+  "h.int.h2":"Deterministik di mana sepatutnya. <span class=\"accent\">Pintar di mana perlu.</span>",
+  "h.int.lead":"Bukan setiap tugas memerlukan otak. Seni bina hibrid kami menyalurkan setiap kerja kepada jenis mesin yang betul — pertimbangan LLM hanya di mana pertimbangan memberi nilai, dan kebolehpercayaan yang membosankan di tempat lain.",
+  "h.int.c1h":"n8n — aliran deterministik","h.int.c1p":"Logik yang boleh diramal dan diulang — penyegerakan data, notifikasi, kemas kini rekod, laporan berjadual — berjalan sebagai aliran kerja n8n berversi. Input sama, output sama, setiap kali. Tiada kejutan, tiada bil API untuk perkara yang skrip boleh lakukan.",
+  "h.int.c2h":"OpenClaw — pertimbangan agentik","h.int.c2p":"Perbualan, pengutamaan, pendrafan, kes pinggir — apa-apa yang memerlukan konteks dan pertimbangan berjalan melalui ejen OpenClaw, dengan kawalan dikuatkuasakan dan setiap keputusan direkod untuk semakan.",
+  "h.int.h3":"Kedua-dua lapisan saling menyerahkan tugas.",
+  "h.int.p2":"Aliran deterministik boleh memanggil ejen apabila pertimbangan diperlukan — dan ejen boleh mencetuskan aliran deterministik untuk bertindak dengan boleh dipercayai. Hasilnya: fleksibiliti agentik dengan kebolehpercayaan gred aliran kerja, dan kos operasi serendah mungkin.",
+  "h.int.chip1":"⚙️ Logik boleh diramal → n8n","h.int.chip2":"🧠 Pertimbangan → OpenClaw","h.int.chip3":"🔁 Penyerahan pulih sendiri","h.int.chip4":"📉 Kos operasi terendah",
+  "h.int.cta":"Bina pelan anda →",
+  "h.faq.h2":"Soalan sukar, dijawab terus terang.",
+  "h.faq.q1":"Sejauh mana ia boleh dipercayai, sebenarnya?",
+  "h.faq.a1":"Lapisan deterministik adalah seboleh dipercayai mana-mana perisian tradisional — input sama, output sama. Lapisan agentik dikekang oleh kawalan, kelulusan dan log audit, serta dipantau berterusan. Dan apabila ejen tidak pasti, arahannya adalah untuk mengeskalasi, bukan meneka. Dalam praktiknya, ralat ditangkap dalam barisan kelulusan, bukan di hadapan pelanggan anda.",
+  "h.faq.q2":"Bagaimana dengan halusinasi?",
+  "h.faq.a2":"Ejen bertindak berdasarkan data CRM langsung, bukan ingatan model — setiap draf berasaskan rekod sebenar di hadapannya. Kandungan keluar melalui semakan konsistensi terhadap rekod itu, dan output berisiko tinggi (sebut harga, terma kontrak, harga) sentiasa disalurkan melalui kelulusan manusia. Diskaun halusinasi tidak boleh dihantar, kerana menghantarnya bukan dalam kebenaran ejen.",
+  "h.faq.q3":"Adakah data saya selamat?",
+  "h.faq.a3":"CRM anda berjalan dihos sendiri atau dalam awan peribadi yang anda kawal — data pelanggan anda tidak pernah berada dalam SaaS pihak ketiga. Ejen mengesahkan dengan kelayakan berskop, semua trafik disulitkan, dan untuk kedaulatan maksimum kami menawarkan \"sangkar\": stack penuh, termasuk model tempatan, pada perkakasan anda sendiri.",
+  "h.faq.q4":"Apa berlaku apabila ejen tidak pasti?",
+  "h.faq.a4":"Ia berhenti dan mengeskalasi. Keyakinan rendah, data hilang, sempadan kawalan, pelanggan marah — semua ini mencetuskan penyerahan: ejen menulis apa yang diketahuinya, menandakan rekod, dan memberitahu manusia dengan konteks penuh. Ketidakpastian dianggap sebagai isyarat untuk bertanya, bukan lesen untuk berimprovisasi.",
+  "h.faq.cta":"Masih ada soalan? Hubungi kami →",
+  "h.cta.kicker":"Lihat secara langsung",
+  "h.cta.h2":"Saksikan ia berjalan pada aliran kerja anda sendiri.",
+  "h.cta.lead":"Bawa satu proses sebenar — panggilan terlepas, susulan sebut harga, penyusunan peti masuk — dan dalam panggilan 45 minit kami akan memetakan dengan tepat bagaimana gelung ini mengendalikannya dalam perniagaan anda.",
+  "h.cta.b1":"Tempah Panggilan Penemuan","h.cta.b2":"Bina pelan anda",
+  "ft.blurb":"Sistem CRM tersuai yang dikendalikan oleh ejen AI autonomi. Dibina, ditempatkan, dan diserahkan — sistem milik anda selamanya.",
+  "ft.product":"Produk","ft.crm":"Platform CRM","ft.agents":"Ejen AI","ft.how":"Cara Ia Berfungsi","ft.pricing":"Harga",
+  "ft.agentscol":"Ejen","ft.a1":"Jualan","ft.a2":"Penyambut","ft.a3":"Sokongan","ft.a4":"Petunjuk",
+  "ft.company":"Syarikat","ft.about":"Tentang Kami","ft.industries":"Industri","ft.cases":"Kajian Kes","ft.contact":"Hubungi",
+  "ft.resources":"Sumber","ft.services":"Perkhidmatan","ft.imprint":"Imprin","ft.privacy":"Privasi",
+  "ft.copy":"© 2026 WeBuild Agency. Hak cipta terpelihara."
+},
+de: {
+  "nav.crm":"CRM-Plattform","nav.agents":"KI-Agenten","nav.how":"So funktioniert's","nav.services":"Leistungen","nav.pricing":"Preise","nav.company":"Unternehmen","nav.industries":"Branchen","nav.cases":"Fallstudien","nav.about":"Über uns","nav.faq":"FAQ","nav.contact":"Kontakt","nav.book":"Gespräch buchen →",
+  "nav.crm.m":"CRM-Plattform","nav.agents.m":"KI-Agenten","nav.how.m":"So funktioniert's","nav.services.m":"Leistungen","nav.pricing.m":"Preise","nav.industries.m":"Branchen","nav.cases.m":"Fallstudien","nav.about.m":"Über uns","nav.faq.m":"FAQ","nav.contact.m":"Kontakt","nav.lang.m":"Sprache",
+  "h.hero.kicker":"Ein Blick ins Innere",
+  "h.hero.h1":"Vom verpassten Anruf zum abgeschlossenen Deal — <span class=\"accent\">ohne einen Menschen dazwischen.</span>",
+  "h.hero.lead":"Hier öffnen wir die Motorhaube. Wie autonome Agenten in Ihrem CRM leben, wie sie entscheiden, was als Nächstes zu tun ist, was sie davon abhält, etwas Falsches zu tun — und wie eine echte Nachtschicht aussieht, Minute für Minute.",
+  "h.hero.cta1":"Die Agenten kennenlernen","h.hero.cta2":"Plan zusammenstellen →",
+  "h.loop.kicker":"Der Agenten-Loop",
+  "h.loop.h2":"Vier Takte, wiederholt <span class=\"accent\">rund um die Uhr.</span>",
+  "h.loop.lead":"Jeder Agent durchläuft denselben kontinuierlichen Zyklus in Ihrem CRM. Er wartet nie auf einen Befehl — die Daten selbst sind der Befehl.",
+  "h.loop.c1h":"Wahrnehmen","h.loop.c1p":"Der Agent liest kontinuierlich Live-CRM-Datensätze und Signale — neue Leads, stockende Deals, unbeantwortete E-Mails, verpasste Anrufe, nahende Fristen. Er wartet nicht auf Anweisungen; er beobachtet.",
+  "h.loop.c2h":"Denken","h.loop.c2p":"Ein großes Sprachmodell wägt den vollen Kontext ab — Datensatzhistorie, Lead-Score, Ihr Playbook, seine Leitplanken — und wählt die nächstbeste Aktion. Keine starre Wenn-dann-Regel: eine echte Abwägung.",
+  "h.loop.c3h":"Handeln","h.loop.c3p":"Er führt über seine Werkzeuge aus — sendet die E-Mail, bucht den Termin, tätigt den Anruf, erzeugt das Dokument, aktualisiert den Datensatz. Sensible Aktionen werden stattdessen entworfen und für Ihre Freigabe zurückgehalten.",
+  "h.loop.c4h":"Berichten","h.loop.c4p":"Jeder Schritt wird mit vollständigem Audit-Trail ins CRM zurückgeschrieben. Freigaben warten auf Ihre Ein-Klick-Bestätigung, und eine tägliche Zusammenfassung zeigt Ihnen genau, was Ihr digitales Team getan hat — und warum.",
+  "h.loop.t1":"👁️ 01 · Wahrnehmen","h.loop.t2":"🧠 02 · Denken","h.loop.t3":"⚡ 03 · Handeln","h.loop.t4":"📝 04 · Berichten",
+  "h.loop.m1.t":"EINGEHENDE SIGNALE · LIVE",
+  "h.loop.m1.1":"Verpasster Anruf — +61 4xx · 21:14 Uhr","h.loop.m1.1s":"Neu",
+  "h.loop.m1.2":"Angebots-E-Mail seit 3 Tagen unbeantwortet","h.loop.m1.2s":"Stockt",
+  "h.loop.m1.3":"Frist naht — Acme-Angebot","h.loop.m1.3s":"48h",
+  "h.loop.m2.t":"ENTSCHEIDUNGSKONTEXT · ZAYN",
+  "h.loop.m2.1":"Datensatzhistorie: 4 Kontakte, zweimal geöffnet","h.loop.m2.1s":"Gelesen",
+  "h.loop.m2.2":"Lead-Score 87/100 — heiß","h.loop.m2.2s":"Priorität",
+  "h.loop.m2.3":"Playbook: Follow-up innerhalb von 5 Min.","h.loop.m2.3s":"Gewählt",
+  "h.loop.m3.t":"AKTIONEN · MIT LEITPLANKEN",
+  "h.loop.m3.1":"Personalisiertes Follow-up gesendet","h.loop.m3.1s":"Gesendet",
+  "h.loop.m3.2":"3 Kalender-Slots angeboten","h.loop.m3.2s":"Synchron",
+  "h.loop.m3.3":"12 % Rabatt → zur Freigabe zurückgehalten","h.loop.m3.3s":"Wartet",
+  "h.loop.m4.t":"AUDIT-LOG · HEUTE NACHT",
+  "h.loop.m4.1":"14 Aktionen mit Begründung protokolliert","h.loop.m4.1s":"Protokolliert",
+  "h.loop.m4.2":"1 Freigabe wartet auf Ihren Klick","h.loop.m4.2s":"Offen",
+  "h.loop.m4.3":"Tageszusammenfassung bereit für 7:00 Uhr","h.loop.m4.3s":"Bereit",
+  "h.loop.cta":"Diesen Loop in Ihrem Unternehmen sehen →",
+  "h.an.kicker":"Anatomie eines Agenten",
+  "h.an.h2":"Kein Prompt in einem Chatfenster. <span class=\"accent\">Ein konfigurierter Mitarbeiter.</span>",
+  "h.an.p":"Jeder Agent wird eingesetzt wie eine neue Arbeitskraft: mit einem definierten Platz in Ihrer Organisation, definierten Fähigkeiten — und streng definierten Grenzen. Fünf Dinge machen das wahr:",
+  "h.an.l1":"<strong>Identität &amp; Stellenbeschreibung</strong> — ein Name, eine Rolle, KPIs und ein klarer Aufgabenbereich",
+  "h.an.l2":"<strong>Eigene CRM-Zugangsdaten</strong> — eingegrenzte Berechtigungen, nie ein Generalschlüssel",
+  "h.an.l3":"<strong>Ein Skill-Set</strong> — die konkreten Werkzeuge, die er nutzen darf: E-Mail, Kalender, Telefon, Dokumente",
+  "h.an.l4":"<strong>Leitplanken &amp; Eskalationsregeln</strong> — was er nie tun darf und wann er an einen Menschen übergibt",
+  "h.an.l5":"<strong>Gedächtnis</strong> — vollständige Erinnerung an jeden Datensatz und jede Interaktion, die er je bearbeitet hat",
+  "h.an.mock.t":"AGENTEN-PROFIL · ZAYN",
+  "h.an.mock.1":"Rolle: Vertrieb — Follow-ups &amp; Terminbuchung","h.an.mock.1s":"Aktiv",
+  "h.an.mock.2":"CRM-Zugriff: nur Deals &amp; Kontakte","h.an.mock.2s":"Eingegrenzt",
+  "h.an.mock.3":"Skills: E-Mail · Kalender · Dokumente","h.an.mock.3s":"3 Tools",
+  "h.an.mock.4":"Leitplanke: Rabatte &gt;10% → Freigabe","h.an.mock.4s":"Eskaliert",
+  "h.an.mock.5":"Gedächtnis: 1.842 Interaktionen abrufbar","h.an.mock.5s":"Volles Log",
+  "h.an.cta":"Ihren ersten Agenten konfigurieren lassen →",
+  "h.ex.kicker":"Eine echte Nachtschicht",
+  "h.ex.h2":"21:14 Uhr: ein verpasster Anruf. 7:00 Uhr: <span class=\"accent\">ein gebuchter Termin.</span>",
+  "h.ex.lead":"Hier ist der End-to-End-Ablauf, den unsere Kunden jede Woche sehen — genau das, was zwischen einem Anruf nach Feierabend und dem nächsten Morgen passiert, mit null menschlichem Aufwand dazwischen.",
+  "h.ex.s1h":"21:14 Uhr — Das Telefon klingelt. Niemand geht ran.",
+  "h.ex.s1p":"Ein Interessent ruft nach Feierabend wegen eines Angebots an. In den meisten Unternehmen ist dieser Lead bis zum Morgen verloren — direkt zum nächsten Anbieter auf der Liste. Hier fängt der Loop gerade erst an.",
+  "h.ex.s2h":"21:14 Uhr — Nadia nimmt ab.",
+  "h.ex.s2p":"Nadia, die Empfangs-Agentin, nimmt beim zweiten Klingeln ab, führt ein natürliches Gespräch und erfasst genau, was der Anrufer braucht. Der Anruf wird transkribiert und ein vollständiger CRM-Datensatz erstellt — Name, Nummer, Anliegen, Dringlichkeit.",
+  "h.ex.s3h":"21:16 Uhr — Layla reichert an &amp; bewertet.",
+  "h.ex.s3p":"Layla zieht öffentliche Daten zum Unternehmen des Anrufers, ergänzt Größe, Branche und wahrscheinliche Kaufabsicht und bewertet den Lead mit 87/100 — heiß. Der Datensatz wird für sofortiges Follow-up markiert und an den Vertrieb übergeben.",
+  "h.ex.s4h":"21:21 Uhr — Zayn fasst nach &amp; bucht den Termin.",
+  "h.ex.s4p":"Zayn entwirft eine personalisierte Antwort, die sich exakt auf das Anliegen aus dem Anruf bezieht, sendet sie innerhalb seiner Leitplanken und bietet drei Slots aus dem Live-Kalender des Inhabers an. Der Interessent wählt 10:30 Uhr. Bestätigt, synchronisiert, protokolliert.",
+  "h.ex.s5h":"7:00 Uhr — Der Inhaber wacht mit einem gebuchten Termin auf.",
+  "h.ex.s5p":"Eine Benachrichtigung: ein neuer heißer Lead, ein bestätigter 10:30-Uhr-Termin, das vollständige Transkript und ein Audit-Log jeder über Nacht ausgeführten Aktion. Menschlicher Aufwand bis hierhin: null.",
+  "h.ex.cta":"Das für Ihre verpassten Anrufe einrichten →",
+  "h.safe.kicker":"Sicherheit &amp; Kontrolle",
+  "h.safe.h2":"Autonom heißt nicht <span class=\"accent\">unbeaufsichtigt.</span>",
+  "h.safe.lead":"Jedes Deployment kommt mit sechs Kontrollebenen. Sie entscheiden, wie viel Autonomie jeder Agent bekommt — und können sie jederzeit hoch- oder herunterregeln.",
+  "h.safe.c1h":"Human-in-the-Loop-Freigaben","h.safe.c1p":"Alles Sensible — Zahlungen, Verträge, VIP-Kommunikation, unumkehrbare Aktionen — wird entworfen, eingereiht und wartet auf Ihre Ein-Klick-Freigabe, bevor es passiert.",
+  "h.safe.c2h":"Vollständiger Audit-Trail","h.safe.c2p":"Jeder Lesezugriff, jede Entscheidung, jede Aktion wird am Datensatz protokolliert. Sie können exakt nachvollziehen, was ein Agent getan hat und warum — jeder Datensatz, jederzeit.",
+  "h.safe.c3h":"Eingegrenzte Berechtigungen","h.safe.c3p":"Jeder Agent erhält eigene Zugangsdaten mit dem Minimum an Zugriff, das seine Aufgabe erfordert. Der Vertriebs-Agent kann die Abrechnung nicht anfassen; der Dokumenten-Agent kann keine Kunden anschreiben.",
+  "h.safe.c4h":"Leitplanken","h.safe.c4p":"Harte Regeln, die das Modell nicht übersteuern kann: Ausgabenlimits, verbotene Themen, verpflichtende Eskalations-Trigger und Ratenbegrenzungen für ausgehende Nachrichten.",
+  "h.safe.c5h":"Souveränes Hosting — „der Käfig“","h.safe.c5p":"Für maximale Kontrolle läuft der gesamte Stack — CRM, Agenten, sogar die Modelle — self-hosted auf Ihrer Hardware. Ihre Intelligenz verlässt nie Ihre Mauern.",
+  "h.safe.c6h":"Jederzeit pausieren","h.safe.c6p":"Ein Kill-Switch pro Agent und für die gesamte Flotte. Pausieren, prüfen, anpassen, fortsetzen — Sie sind immer nur einen Klick von voller manueller Kontrolle entfernt.",
+  "h.safe.cta":"Fragen Sie uns zu Leitplanken →",
+  "h.int.kicker":"Architektur",
+  "h.int.h2":"Deterministisch, wo es sein sollte. <span class=\"accent\">Intelligent, wo es sein muss.</span>",
+  "h.int.lead":"Nicht jede Aufgabe braucht ein Gehirn. Unsere Hybrid-Architektur leitet jeden Job an die richtige Art von Maschine — LLM-Urteilsvermögen nur dort, wo Urteilsvermögen Wert schafft, und langweilige Zuverlässigkeit überall sonst.",
+  "h.int.c1h":"n8n — deterministische Flows","h.int.c1p":"Vorhersehbare, wiederholbare Logik — Datensynchronisierung, Benachrichtigungen, Datensatz-Updates, geplante Reports — läuft als versionierte n8n-Workflows. Gleicher Input, gleicher Output, jedes Mal. Keine Überraschungen, keine API-Kosten für Dinge, die ein Skript erledigen kann.",
+  "h.int.c2h":"OpenClaw — agentisches Urteilsvermögen","h.int.c2p":"Gespräche, Priorisierung, Entwürfe, Sonderfälle — alles, was Kontext und Urteilsvermögen erfordert, läuft über OpenClaw-Agenten, mit durchgesetzten Leitplanken und jeder Entscheidung protokolliert zur Überprüfung.",
+  "h.int.h3":"Die beiden Ebenen übergeben einander.",
+  "h.int.p2":"Ein deterministischer Flow kann einen Agenten hinzuziehen, wenn eine Abwägung nötig ist — und ein Agent kann einen deterministischen Flow auslösen, um zuverlässig zu handeln. Das Ergebnis: agentische Flexibilität mit Workflow-Zuverlässigkeit und den geringstmöglichen Betriebskosten.",
+  "h.int.chip1":"⚙️ Vorhersehbare Logik → n8n","h.int.chip2":"🧠 Abwägungen → OpenClaw","h.int.chip3":"🔁 Selbstheilende Übergaben","h.int.chip4":"📉 Geringste Betriebskosten",
+  "h.int.cta":"Plan zusammenstellen →",
+  "h.faq.h2":"Die harten Fragen, klar beantwortet.",
+  "h.faq.q1":"Wie zuverlässig ist das wirklich?",
+  "h.faq.a1":"Die deterministische Ebene ist so zuverlässig wie jede traditionelle Software — gleicher Input, gleicher Output. Die agentische Ebene wird durch Leitplanken, Freigaben und Audit-Logs begrenzt und kontinuierlich überwacht. Und wenn ein Agent unsicher ist, lautet seine Anweisung: eskalieren, nicht raten. In der Praxis heißt das: Fehler werden in der Freigabe-Warteschlange abgefangen, nicht vor Ihren Kunden.",
+  "h.faq.q2":"Was ist mit Halluzinationen?",
+  "h.faq.a2":"Agenten handeln auf Basis von Live-CRM-Daten, nicht aus dem Gedächtnis des Modells — jeder Entwurf ist im tatsächlichen Datensatz verankert. Ausgehende Inhalte durchlaufen Konsistenzprüfungen gegen diesen Datensatz, und Hochrisiko-Ausgaben (Angebote, Vertragsbedingungen, Preise) gehen immer über menschliche Freigabe. Ein halluzinierter Rabatt kann nicht versendet werden, weil das Versenden nicht in den Berechtigungen des Agenten liegt.",
+  "h.faq.q3":"Sind meine Daten sicher?",
+  "h.faq.a3":"Ihr CRM läuft self-hosted oder in einer Private Cloud unter Ihrer Kontrolle — Ihre Kundendaten liegen nie in fremder SaaS. Agenten authentifizieren sich mit eingegrenzten Zugangsdaten, der gesamte Verkehr ist verschlüsselt, und für maximale Souveränität bieten wir „den Käfig“: den vollständigen Stack, inklusive lokaler Modelle, auf Ihrer eigenen Hardware.",
+  "h.faq.q4":"Was passiert, wenn ein Agent unsicher ist?",
+  "h.faq.a4":"Er stoppt und eskaliert. Geringe Konfidenz, fehlende Daten, eine Leitplanken-Grenze, ein verärgerter Kunde — all das löst eine Übergabe aus: Der Agent fasst zusammen, was er weiß, markiert den Datensatz und benachrichtigt einen Menschen mit vollem Kontext. Unsicherheit gilt als Signal zu fragen — nie als Freibrief zu improvisieren.",
+  "h.faq.cta":"Noch Fragen? Kontaktieren Sie uns →",
+  "h.cta.kicker":"Live erleben",
+  "h.cta.h2":"Sehen Sie es auf Ihren eigenen Workflows laufen.",
+  "h.cta.lead":"Bringen Sie einen echten Prozess mit — verpasste Anrufe, Angebots-Follow-ups, Posteingang-Triage — und in einem 45-minütigen Gespräch zeigen wir exakt, wie der Loop ihn in Ihrem Unternehmen abwickeln würde.",
+  "h.cta.b1":"Erstgespräch buchen","h.cta.b2":"Plan zusammenstellen",
+  "ft.blurb":"Individuelle CRM-Systeme, betrieben von autonomen KI-Agenten. Gebaut, deployed und übergeben — Systeme, die Ihnen für immer gehören.",
+  "ft.product":"Produkt","ft.crm":"CRM-Plattform","ft.agents":"KI-Agenten","ft.how":"So funktioniert's","ft.pricing":"Preise",
+  "ft.agentscol":"Agenten","ft.a1":"Vertrieb","ft.a2":"Empfang","ft.a3":"Support","ft.a4":"Leads",
+  "ft.company":"Unternehmen","ft.about":"Über uns","ft.industries":"Branchen","ft.cases":"Fallstudien","ft.contact":"Kontakt",
+  "ft.resources":"Ressourcen","ft.services":"Leistungen","ft.imprint":"Impressum","ft.privacy":"Datenschutz",
+  "ft.copy":"© 2026 WeBuild Agency. Alle Rechte vorbehalten."
+}
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

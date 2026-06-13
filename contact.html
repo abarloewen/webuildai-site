@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Call — WeBuildAI</title>
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:title" content="Book a Call — WeBuildAI">
+<meta property="og:description" content="Book a free 45-minute discovery call. Bring your messiest process and we'll tell you honestly what a custom CRM and autonomous AI agents can do for it.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeBuildAI">
+<meta name="description" content="Book a free 45-minute discovery call. Bring your messiest process and we'll tell you honestly what a custom CRM and autonomous AI agents can do for it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+    <nav class="nav-links">
+      <a href="crm.html" data-i18n="nav.crm">CRM Platform</a>
+      <a href="agents.html" data-i18n="nav.agents">AI Agents</a>
+      <a href="how-it-works.html" data-i18n="nav.how">How It Works</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <div class="dropdown">
+        <a tabindex="0" data-i18n="nav.company">Company</a>
+        <div class="dropdown-menu">
+          <a href="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="case-studies.html" data-i18n="nav.cases">Case Studies</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" class="active" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ms">BM</button>
+        <button data-lang="de">DE</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary js-book" data-i18n="nav.book">Book a Call →</a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="crm.html" data-i18n="nav.crm.m">CRM Platform</a>
+    <a href="agents.html" data-i18n="nav.agents.m">AI Agents</a>
+    <a href="how-it-works.html" data-i18n="nav.how.m">How It Works</a>
+    <a href="services.html" data-i18n="nav.services.m">Services</a>
+    <a href="pricing.html" data-i18n="nav.pricing.m">Pricing</a>
+    <a href="industries.html" data-i18n="nav.industries.m">Industries</a>
+    <a href="case-studies.html" data-i18n="nav.cases.m">Case Studies</a>
+    <a href="about.html" data-i18n="nav.about.m">About</a>
+    <a href="faq.html" data-i18n="nav.faq.m">FAQ</a>
+    <a href="contact.html" data-i18n="nav.contact.m">Contact</a>
+    <div class="mm-group" data-i18n="nav.lang.m">Language</div>
+    <div class="lang-switch" style="align-self:flex-start;margin-top:8px">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ms">BM</button>
+      <button data-lang="de">DE</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker"><span class="dot"></span> <span data-i18n="ct.kicker">Let's talk</span></span>
+    <h1 data-i18n="ct.h1">Book your free<br><span class="accent">discovery call.</span></h1>
+    <p class="lead" data-i18n="ct.lead">Bring your messiest process. We'll map it together and tell you honestly what a custom CRM and autonomous agents can do for it — and what they can't.</p>
+  </div>
+</section>
+
+<!-- ================= CONTACT SPLIT ================= -->
+<section class="section" style="padding-top:40px">
+  <div class="container">
+    <div class="split" style="align-items:start">
+
+      <!-- Left: what to expect + write to us -->
+      <div>
+        <div class="card reveal" style="margin-bottom:18px">
+          <h3 data-i18n="ct.exp.h">What to expect</h3>
+          <ul class="checklist" style="margin-top:14px">
+            <li data-i18n="ct.exp.l1">A 45-minute, no-pressure conversation</li>
+            <li data-i18n="ct.exp.l2">We map your workflows and where AI fits</li>
+            <li data-i18n="ct.exp.l3">A clear recommendation — plan, agents, or audit</li>
+          </ul>
+        </div>
+        <div class="card reveal d1" style="margin-bottom:18px">
+          <h3 data-i18n="ct.write.h">Prefer to write?</h3>
+          <p class="muted" data-i18n="ct.write.p">Send a note and we'll reply within one business day.</p>
+          <a href="mailto:hello@webuildai.co" class="btn btn-ghost" style="margin-top:4px">hello@webuildai.co</a>
+        </div>
+        <div class="card reveal d2">
+          <h3 data-i18n="ct.loc.h">Where we are</h3>
+          <p class="muted" style="margin:0" data-i18n="ct.loc.p">Kuala Lumpur, Malaysia<br>Sydney, Australia</p>
+        </div>
+      </div>
+
+      <!-- Right: application form -->
+      <div class="panel reveal d1">
+        <span class="kicker plain" data-i18n="ct.form.kicker">Apply for a build</span>
+        <h2 style="font-size:1.6rem" data-i18n="ct.form.h">Tell us about your business.</h2>
+        <p class="muted" style="font-size:.95rem" data-i18n="ct.form.p">We review every application personally.</p>
+
+        <!-- NOTE: wire this form to your CRM / scheduler endpoint here.
+             Replace the inline JS handler in #apply-form with a fetch() POST
+             to e.g. https://your-crm.example/api/leads or your booking tool's API. -->
+        <form id="apply-form" novalidate="">
+          <div class="field">
+            <label for="cf-name" data-i18n="ct.f.name">Your name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Jane Operator" data-i18n="ct.f.name.ph" data-i18n-attr="placeholder" required>
+          </div>
+          <div class="field">
+            <label for="cf-email" data-i18n="ct.f.email">Work email</label>
+            <input id="cf-email" name="email" type="email" placeholder="you@company.com" data-i18n="ct.f.email.ph" data-i18n-attr="placeholder" required>
+          </div>
+          <div class="field">
+            <label for="cf-interest" data-i18n="ct.f.int">What are you most interested in?</label>
+            <select id="cf-interest" name="interest">
+              <option data-i18n="ct.f.int.o1">Custom CRM build</option>
+              <option data-i18n="ct.f.int.o2">AI agents</option>
+              <option data-i18n="ct.f.int.o3">CRM + agents (full system)</option>
+              <option data-i18n="ct.f.int.o4">One-off AI Audit</option>
+              <option data-i18n="ct.f.int.o5">Marketing AI &amp; other services</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cf-msg" data-i18n="ct.f.msg">What's the messiest process you'd hand to AI?</label>
+            <textarea id="cf-msg" name="message" placeholder="The workflow eating your team's time..." data-i18n="ct.f.msg.ph" data-i18n-attr="placeholder"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center" data-i18n="ct.f.submit">Submit application</button>
+          <p class="muted" style="font-size:.8rem;margin:10px 0 0" data-i18n="ct.f.note">We reply within one business day.</p>
+        </form>
+
+        <div id="apply-thanks" style="display:none;text-align:center;padding:24px 0">
+          <div class="ico" style="width:56px;height:56px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin:0 auto 18px;border-radius:16px;background:var(--accent-soft);border:1px solid rgba(199,242,36,.3);color:var(--accent)">✓</div>
+          <h3 data-i18n="ct.thx.h">Thanks — application received.</h3>
+          <p class="muted" data-i18n="ct.thx.p">We review every one personally and will be in touch shortly.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="kicker plain" data-i18n="ct.cta.kicker">While you're here</span>
+      <h2 data-i18n="ct.cta.h">Not ready to talk yet?</h2>
+      <p class="lead" data-i18n="ct.cta.p">Build a plan in two minutes, or meet the agents who would be doing the work.</p>
+      <div class="pill-row" style="justify-content:center">
+        <a href="pricing.html" class="btn btn-ghost btn-lg" data-i18n="ct.cta.b1">Build your plan</a>
+        <a href="agents.html" class="btn btn-ghost btn-lg" data-i18n="ct.cta.b2">Meet the agents</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+        <p data-i18n="ft.blurb">Custom CRM systems run by autonomous AI agents. Built, deployed, and handed over — systems you own forever.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.product">Product</h4>
+        <a href="crm.html" data-i18n="ft.crm">CRM Platform</a>
+        <a href="agents.html" data-i18n="ft.agents">AI Agents</a>
+        <a href="how-it-works.html" data-i18n="ft.how">How It Works</a>
+        <a href="pricing.html" data-i18n="ft.pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.agentscol">Agents</h4>
+        <a href="agents-zayn.html">Zayn · <span data-i18n="ft.a1">Sales</span></a>
+        <a href="agents-nadia.html">Nadia · <span data-i18n="ft.a2">Reception</span></a>
+        <a href="agents-sofia.html">Sofia · <span data-i18n="ft.a3">Support</span></a>
+        <a href="agents-layla.html">Layla · <span data-i18n="ft.a4">Leads</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.company">Company</h4>
+        <a href="about.html" data-i18n="ft.about">About</a>
+        <a href="industries.html" data-i18n="ft.industries">Industries</a>
+        <a href="case-studies.html" data-i18n="ft.cases">Case Studies</a>
+        <a href="contact.html" data-i18n="ft.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.resources">Resources</h4>
+        <a href="services.html" data-i18n="ft.services">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="imprint.html" data-i18n="ft.imprint">Imprint</a>
+        <a href="privacy.html" data-i18n="ft.privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="ft.copy">© 2026 WeBuild Agency. All rights reserved.</span>
+      <span class="loc">SYDNEY, AUSTRALIA · KUALA LUMPUR, MALAYSIA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.I18N = {
+ms: {
+  "nav.crm":"Platform CRM","nav.agents":"Ejen AI","nav.how":"Cara Ia Berfungsi","nav.services":"Perkhidmatan","nav.pricing":"Harga","nav.company":"Syarikat","nav.industries":"Industri","nav.cases":"Kajian Kes","nav.about":"Tentang Kami","nav.faq":"Soalan Lazim","nav.contact":"Hubungi","nav.book":"Tempah Panggilan →",
+  "nav.crm.m":"Platform CRM","nav.agents.m":"Ejen AI","nav.how.m":"Cara Ia Berfungsi","nav.services.m":"Perkhidmatan","nav.pricing.m":"Harga","nav.industries.m":"Industri","nav.cases.m":"Kajian Kes","nav.about.m":"Tentang Kami","nav.faq.m":"Soalan Lazim","nav.contact.m":"Hubungi","nav.lang.m":"Bahasa",
+  "ct.kicker":"Mari berbincang",
+  "ct.h1":"Tempah panggilan penemuan<br><span class=\"accent\">percuma anda.</span>",
+  "ct.lead":"Bawa proses anda yang paling bercelaru. Kami akan memetakannya bersama dan memberitahu dengan jujur apa yang CRM tersuai dan ejen autonomi boleh lakukan untuknya — dan apa yang tidak boleh.",
+  "ct.exp.h":"Apa yang dijangka",
+  "ct.exp.l1":"Perbualan 45 minit tanpa tekanan",
+  "ct.exp.l2":"Kami memetakan aliran kerja anda dan di mana AI sesuai",
+  "ct.exp.l3":"Cadangan yang jelas — pelan, ejen, atau audit",
+  "ct.write.h":"Lebih suka menulis?",
+  "ct.write.p":"Hantar mesej dan kami akan membalas dalam satu hari bekerja.",
+  "ct.loc.h":"Di mana kami berada",
+  "ct.loc.p":"Kuala Lumpur, Malaysia<br>Sydney, Australia",
+  "ct.form.kicker":"Mohon untuk binaan",
+  "ct.form.h":"Ceritakan tentang perniagaan anda.",
+  "ct.form.p":"Kami menyemak setiap permohonan secara peribadi.",
+  "ct.f.name":"Nama anda","ct.f.name.ph":"Cth: Aisyah Rahman",
+  "ct.f.email":"E-mel kerja","ct.f.email.ph":"anda@syarikat.com",
+  "ct.f.int":"Apakah yang paling anda minati?",
+  "ct.f.int.o1":"Binaan CRM tersuai","ct.f.int.o2":"Ejen AI","ct.f.int.o3":"CRM + ejen (sistem penuh)","ct.f.int.o4":"Audit AI sekali sahaja","ct.f.int.o5":"AI pemasaran &amp; perkhidmatan lain",
+  "ct.f.msg":"Apakah proses paling bercelaru yang anda akan serahkan kepada AI?",
+  "ct.f.msg.ph":"Aliran kerja yang menghabiskan masa pasukan anda...",
+  "ct.f.submit":"Hantar permohonan",
+  "ct.f.note":"Kami membalas dalam satu hari bekerja.",
+  "ct.thx.h":"Terima kasih — permohonan diterima.",
+  "ct.thx.p":"Kami menyemak setiap satu secara peribadi dan akan menghubungi anda tidak lama lagi.",
+  "ct.cta.kicker":"Sementara anda di sini","ct.cta.h":"Belum bersedia untuk berbincang?",
+  "ct.cta.p":"Bina pelan dalam dua minit, atau temui ejen yang akan melakukan kerjanya.",
+  "ct.cta.b1":"Bina pelan anda","ct.cta.b2":"Temui ejen",
+  "ft.blurb":"Sistem CRM tersuai yang dikendalikan oleh ejen AI autonomi. Dibina, ditempatkan, dan diserahkan — sistem milik anda selamanya.",
+  "ft.product":"Produk","ft.crm":"Platform CRM","ft.agents":"Ejen AI","ft.how":"Cara Ia Berfungsi","ft.pricing":"Harga",
+  "ft.agentscol":"Ejen","ft.a1":"Jualan","ft.a2":"Penyambut","ft.a3":"Sokongan","ft.a4":"Petunjuk",
+  "ft.company":"Syarikat","ft.about":"Tentang Kami","ft.industries":"Industri","ft.cases":"Kajian Kes","ft.contact":"Hubungi",
+  "ft.resources":"Sumber","ft.services":"Perkhidmatan","ft.imprint":"Imprin","ft.privacy":"Privasi",
+  "ft.copy":"© 2026 WeBuild Agency. Hak cipta terpelihara."
+},
+de: {
+  "nav.crm":"CRM-Plattform","nav.agents":"KI-Agenten","nav.how":"So funktioniert's","nav.services":"Leistungen","nav.pricing":"Preise","nav.company":"Unternehmen","nav.industries":"Branchen","nav.cases":"Fallstudien","nav.about":"Über uns","nav.faq":"FAQ","nav.contact":"Kontakt","nav.book":"Gespräch buchen →",
+  "nav.crm.m":"CRM-Plattform","nav.agents.m":"KI-Agenten","nav.how.m":"So funktioniert's","nav.services.m":"Leistungen","nav.pricing.m":"Preise","nav.industries.m":"Branchen","nav.cases.m":"Fallstudien","nav.about.m":"Über uns","nav.faq.m":"FAQ","nav.contact.m":"Kontakt","nav.lang.m":"Sprache",
+  "ct.kicker":"Sprechen wir",
+  "ct.h1":"Buchen Sie Ihr kostenloses<br><span class=\"accent\">Erstgespräch.</span>",
+  "ct.lead":"Bringen Sie Ihren chaotischsten Prozess mit. Wir kartieren ihn gemeinsam und sagen Ihnen ehrlich, was ein individuelles CRM und autonome Agenten dafür leisten können — und was nicht.",
+  "ct.exp.h":"Was Sie erwartet",
+  "ct.exp.l1":"Ein 45-minütiges Gespräch ohne Druck",
+  "ct.exp.l2":"Wir kartieren Ihre Workflows und wo KI passt",
+  "ct.exp.l3":"Eine klare Empfehlung — Plan, Agenten oder Audit",
+  "ct.write.h":"Schreiben Sie lieber?",
+  "ct.write.p":"Senden Sie uns eine Nachricht — wir antworten innerhalb eines Werktags.",
+  "ct.loc.h":"Wo wir sind",
+  "ct.loc.p":"Kuala Lumpur, Malaysia<br>Sydney, Australien",
+  "ct.form.kicker":"Projekt anfragen",
+  "ct.form.h":"Erzählen Sie uns von Ihrem Unternehmen.",
+  "ct.form.p":"Wir prüfen jede Anfrage persönlich.",
+  "ct.f.name":"Ihr Name","ct.f.name.ph":"z. B. Anna Berger",
+  "ct.f.email":"Geschäftliche E-Mail","ct.f.email.ph":"sie@unternehmen.com",
+  "ct.f.int":"Was interessiert Sie am meisten?",
+  "ct.f.int.o1":"Individueller CRM-Aufbau","ct.f.int.o2":"KI-Agenten","ct.f.int.o3":"CRM + Agenten (Komplettsystem)","ct.f.int.o4":"Einmaliges KI-Audit","ct.f.int.o5":"Marketing-KI &amp; weitere Leistungen",
+  "ct.f.msg":"Welchen chaotischen Prozess würden Sie an KI übergeben?",
+  "ct.f.msg.ph":"Der Workflow, der die Zeit Ihres Teams frisst...",
+  "ct.f.submit":"Anfrage absenden",
+  "ct.f.note":"Wir antworten innerhalb eines Werktags.",
+  "ct.thx.h":"Danke — Anfrage erhalten.",
+  "ct.thx.p":"Wir prüfen jede einzelne persönlich und melden uns in Kürze bei Ihnen.",
+  "ct.cta.kicker":"Wo Sie schon hier sind","ct.cta.h":"Noch nicht bereit für ein Gespräch?",
+  "ct.cta.p":"Stellen Sie in zwei Minuten einen Plan zusammen, oder lernen Sie die Agenten kennen, die die Arbeit übernehmen würden.",
+  "ct.cta.b1":"Plan zusammenstellen","ct.cta.b2":"Agenten kennenlernen",
+  "ft.blurb":"Individuelle CRM-Systeme, betrieben von autonomen KI-Agenten. Gebaut, deployed und übergeben — Systeme, die Ihnen für immer gehören.",
+  "ft.product":"Produkt","ft.crm":"CRM-Plattform","ft.agents":"KI-Agenten","ft.how":"So funktioniert's","ft.pricing":"Preise",
+  "ft.agentscol":"Agenten","ft.a1":"Vertrieb","ft.a2":"Empfang","ft.a3":"Support","ft.a4":"Leads",
+  "ft.company":"Unternehmen","ft.about":"Über uns","ft.industries":"Branchen","ft.cases":"Fallstudien","ft.contact":"Kontakt",
+  "ft.resources":"Ressourcen","ft.services":"Leistungen","ft.imprint":"Impressum","ft.privacy":"Datenschutz",
+  "ft.copy":"© 2026 WeBuild Agency. Alle Rechte vorbehalten."
+}
+};
+</script>
+<script src="app.js"></script>
+<script>
+(function(){
+  var form=document.getElementById('apply-form');
+  var thanks=document.getElementById('apply-thanks');
+  if(form&&thanks){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!form.checkValidity()){form.reportValidity();return;}
+      /* TODO: send the payload to your CRM / scheduler endpoint before hiding the form */
+      form.style.display='none';
+      thanks.style.display='block';
+    });
+  }
+})();
+</script>
+</body>
+</html>

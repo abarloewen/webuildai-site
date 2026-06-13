@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theo — Documents &amp; Billing Agent — WeBuildAI</title>
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:title" content="Theo — Documents &amp; Billing Agent — WeBuildAI">
+<meta property="og:description" content="Meet Theo, the AI documents and billing agent. Drafts contracts, quotes and invoices from CRM data, files everything, and chases late payments politely and persistently.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeBuildAI">
+<meta name="description" content="Meet Theo, the AI documents and billing agent. Drafts contracts, quotes and invoices from CRM data, files everything, and chases late payments politely and persistently.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+    <nav class="nav-links">
+      <a href="crm.html" data-i18n="nav.crm">CRM Platform</a>
+      <a href="agents.html" class="active" data-i18n="nav.agents">AI Agents</a>
+      <a href="how-it-works.html" data-i18n="nav.how">How It Works</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <div class="dropdown">
+        <a tabindex="0" data-i18n="nav.company">Company</a>
+        <div class="dropdown-menu">
+          <a href="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="case-studies.html" data-i18n="nav.cases">Case Studies</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ms">BM</button>
+        <button data-lang="de">DE</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary js-book" data-i18n="nav.book">Book a Call →</a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="crm.html" data-i18n="nav.crm.m">CRM Platform</a>
+    <a href="agents.html" data-i18n="nav.agents.m">AI Agents</a>
+    <a href="how-it-works.html" data-i18n="nav.how.m">How It Works</a>
+    <a href="services.html" data-i18n="nav.services.m">Services</a>
+    <a href="pricing.html" data-i18n="nav.pricing.m">Pricing</a>
+    <a href="industries.html" data-i18n="nav.industries.m">Industries</a>
+    <a href="case-studies.html" data-i18n="nav.cases.m">Case Studies</a>
+    <a href="about.html" data-i18n="nav.about.m">About</a>
+    <a href="faq.html" data-i18n="nav.faq.m">FAQ</a>
+    <a href="contact.html" data-i18n="nav.contact.m">Contact</a>
+    <div class="mm-group" data-i18n="nav.lang.m">Language</div>
+    <div class="lang-switch" style="align-self:flex-start;margin-top:8px">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ms">BM</button>
+      <button data-lang="de">DE</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <div class="agent-avatar" style="width:96px;height:96px;font-size:2.9rem;border-radius:24px;margin-bottom:24px">📄<span class="live"></span></div>
+    <span class="kicker"><span class="dot"></span> <span data-i18n="a.kicker">Documents &amp; Billing Agent</span></span>
+    <h1 data-i18n="a.h1">Theo. Paperwork done.<br><span class="accent">Payments collected.</span></h1>
+    <p class="lead" data-i18n="a.lead">Theo turns CRM data into contracts, quotes and invoices — correct the first time. He checks every document, files it where it's findable in seconds, and chases late payments politely and persistently, so cash flow stops depending on whoever remembered.</p>
+    <div class="hero-cta">
+      <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="a.cta1">Book a Discovery Call</a>
+      <a href="pricing.html" class="btn btn-ghost btn-lg" data-i18n="a.cta2">Add Theo to a plan →</a>
+    </div>
+    <div class="stat-strip reveal">
+      <div class="stat"><div class="num">&lt;10min</div><div class="lbl" data-i18n="a.s1">From won deal to drafted invoice</div></div>
+      <div class="stat"><div class="num">100%</div><div class="lbl" data-i18n="a.s2">Of documents filed and findable</div></div>
+      <div class="stat"><div class="num">1·7·14</div><div class="lbl" data-i18n="a.s3">Day-by-day reminder ladder</div></div>
+      <div class="stat"><div class="num">0</div><div class="lbl" data-i18n="a.s4">Invoices forgotten</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= JOB DESCRIPTION ================= -->
+<section class="section">
+  <div class="container">
+    <div class="panel split reveal">
+      <div>
+        <span class="kicker plain" data-i18n="jd.kicker">Job description</span>
+        <h2 data-i18n="jd.h2">What Theo owns, end to end.</h2>
+        <p class="muted" data-i18n="jd.p">A specialist, not a generalist. Theo's entire job is the paper trail between a handshake and the money in your account — drafted fast, checked properly, chased politely.</p>
+      </div>
+      <ul class="checklist">
+        <li data-i18n="jd.l1">Drafts contracts, quotes and invoices from CRM data — correct names, numbers and terms, first time</li>
+        <li data-i18n="jd.l2">Cross-checks every document against the deal record: amounts, dates, line items, tax</li>
+        <li data-i18n="jd.l3">Sends documents for e-signature and chases unsigned contracts before they stall the project</li>
+        <li data-i18n="jd.l4">Files every document against the right contact and deal — findable in seconds, years later</li>
+        <li data-i18n="jd.l5">Chases late payments on your escalation ladder — friendly on day 1, firm by day 14</li>
+        <li data-i18n="jd.l6">Keeps a live receivables view: what's owed, by whom, and how overdue</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= A SHIFT IN THE LIFE ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container" style="max-width:860px">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="sh.kicker">A shift in the life</span>
+      <h2 data-i18n="sh.h2">One day on Theo's desk.</h2>
+      <p class="lead" data-i18n="sh.lead">A realistic 24 hours, exactly as it appears in your CRM's activity feed.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-num">1</div><div><h3 data-i18n="sh.1h">09:05 — Zayn marks a deal as won</h3><p class="muted" data-i18n="sh.1p">Within ten minutes Theo has drafted the contract and the deposit invoice straight from the deal record — and queued both for your one-tap approval. Nothing is sent until you say so.</p></div></div>
+      <div class="step reveal"><div class="step-num">2</div><div><h3 data-i18n="sh.2h">11:40 — A contract is sitting unsigned</h3><p class="muted" data-i18n="sh.2p">Three days, no signature. Theo drafts a courteous reminder with the signing link, holds it for your sign-off, and notes on the deal that kickoff is waiting on the ink.</p></div></div>
+      <div class="step reveal"><div class="step-num">3</div><div><h3 data-i18n="sh.3h">14:15 — An invoice hits day 7 overdue</h3><p class="muted" data-i18n="sh.3p">The second rung of your ladder: a firm but friendly reminder, invoice reattached, payment options listed — sent after your approval and logged on the customer's record.</p></div></div>
+      <div class="step reveal"><div class="step-num">4</div><div><h3 data-i18n="sh.4h">16:50 — The receivables snapshot updates</h3><p class="muted" data-i18n="sh.4p">Two payments came in today and are matched against their invoices. The dashboard shows exactly what's outstanding, who's at day 14, and which account now needs a phone call from a human.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORKS WITH + GUARDRAILS ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="grid grid-2">
+      <div class="panel reveal">
+        <span class="kicker plain" data-i18n="tw.kicker">Works with</span>
+        <h3 style="font-size:1.5rem" data-i18n="tw.h">Plugged into your paperwork stack.</h3>
+        <p class="muted" data-i18n="tw.p">Theo pulls clean data from the CRM and pushes finished documents into the tools your accountant already trusts.</p>
+        <div class="chips">
+          <span class="chip lit" data-i18n="tw.c1">Invoicing</span>
+          <span class="chip" data-i18n="tw.c2">E-signature</span>
+          <span class="chip" data-i18n="tw.c3">Accounting</span>
+          <span class="chip">CRM</span>
+          <span class="chip" data-i18n="tw.c4">Document templates</span>
+          <span class="chip" data-i18n="tw.c5">Payment links</span>
+        </div>
+      </div>
+      <div class="panel bright reveal d1">
+        <span class="kicker plain" data-i18n="gr.kicker">Guardrails</span>
+        <h3 style="font-size:1.5rem" data-i18n="gr.h">Theo drafts everything. You send everything.</h3>
+        <p class="muted" data-i18n="gr.p">Documents and money are where trust is won or lost — so here the rule is absolute: no exceptions, no auto-send.</p>
+        <ul class="checklist">
+          <li data-i18n="gr.l1">Nothing — no contract, quote, invoice or reminder — goes to a client without your one-tap approval</li>
+          <li data-i18n="gr.l2">Payment reminders follow your escalation ladder exactly; the tone never goes beyond what you've set</li>
+          <li data-i18n="gr.l3">Disputed invoices and write-offs go straight to a human — Theo briefs, you decide</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PAIRS WELL WITH ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="pw.kicker">Pairs well with</span>
+      <h2 data-i18n="pw.h2">Theo bills faster with teammates.</h2>
+    </div>
+    <div class="grid grid-3">
+      <a class="agent-card reveal" href="agents-zayn.html"><div class="agent-avatar">💰<span class="live"></span></div><div class="role" data-i18n="pw.1r">Sales</div><h3>Zayn</h3><p data-i18n="pw.1p">The moment Zayn closes, Theo turns the won deal into contract and invoice.</p><span class="more" data-i18n="pw.m">Profile</span></a>
+      <a class="agent-card reveal d1" href="agents-adam.html"><div class="agent-avatar">🗂️<span class="live"></span></div><div class="role" data-i18n="pw.2r">Operations</div><h3>Adam</h3><p data-i18n="pw.2p">Adam confirms the milestone is delivered; Theo bills it the same day.</p><span class="more" data-i18n="pw.m2">Profile</span></a>
+      <a class="agent-card reveal d2" href="agents-sofia.html"><div class="agent-avatar">🛡️<span class="live"></span></div><div class="role" data-i18n="pw.3r">Customer Support</div><h3>Sofia</h3><p data-i18n="pw.3p">When a customer questions a charge, Sofia answers with Theo's paper trail at hand.</p><span class="more" data-i18n="pw.m3">Profile</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AVAILABILITY ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="panel bright center reveal" style="max-width:760px;margin:0 auto">
+      <span class="badge" data-i18n="av.badge">Plus · Pro · Tailored</span>
+      <h3 style="font-size:1.5rem" data-i18n="av.h">Hire Theo on any plan.</h3>
+      <p class="muted" style="max-width:560px;margin-inline:auto" data-i18n="av.p">Plus includes one agent of your choice. Pro includes three. Want Theo alongside the whole team — or a billing agent built around your exact templates, tax rules and escalation ladder? That's the tailored plan.</p>
+      <a href="pricing.html" class="btn btn-primary" style="margin-top:10px" data-i18n="av.cta">See pricing →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="kicker plain" data-i18n="cta.kicker">Get started</span>
+      <h2 data-i18n="cta.h2">Put Theo on your paperwork this month.</h2>
+      <p class="lead" data-i18n="cta.lead">A 45-minute call. We map your document and billing flow, show you exactly what Theo would have drafted and chased last month, and give you a straight answer on fit.</p>
+      <div class="pill-row" style="justify-content:center">
+        <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="cta.b1">Book a Discovery Call</a>
+        <a href="agents.html" class="btn btn-ghost btn-lg" data-i18n="cta.b2">Meet the rest of the team</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+        <p data-i18n="ft.blurb">Custom CRM systems run by autonomous AI agents. Built, deployed, and handed over — systems you own forever.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.product">Product</h4>
+        <a href="crm.html" data-i18n="ft.crm">CRM Platform</a>
+        <a href="agents.html" data-i18n="ft.agents">AI Agents</a>
+        <a href="how-it-works.html" data-i18n="ft.how">How It Works</a>
+        <a href="pricing.html" data-i18n="ft.pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.agentscol">Agents</h4>
+        <a href="agents-zayn.html">Zayn · <span data-i18n="ft.a1">Sales</span></a>
+        <a href="agents-nadia.html">Nadia · <span data-i18n="ft.a2">Reception</span></a>
+        <a href="agents-sofia.html">Sofia · <span data-i18n="ft.a3">Support</span></a>
+        <a href="agents-layla.html">Layla · <span data-i18n="ft.a4">Leads</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.company">Company</h4>
+        <a href="about.html" data-i18n="ft.about">About</a>
+        <a href="industries.html" data-i18n="ft.industries">Industries</a>
+        <a href="case-studies.html" data-i18n="ft.cases">Case Studies</a>
+        <a href="contact.html" data-i18n="ft.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.resources">Resources</h4>
+        <a href="services.html" data-i18n="ft.services">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="imprint.html" data-i18n="ft.imprint">Imprint</a>
+        <a href="privacy.html" data-i18n="ft.privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="ft.copy">© 2026 WeBuild Agency. All rights reserved.</span>
+      <span class="loc">SYDNEY, AUSTRALIA · KUALA LUMPUR, MALAYSIA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.I18N = {
+ms: {
+  "nav.crm":"Platform CRM","nav.agents":"Ejen AI","nav.how":"Cara Ia Berfungsi","nav.services":"Perkhidmatan","nav.pricing":"Harga","nav.company":"Syarikat","nav.industries":"Industri","nav.cases":"Kajian Kes","nav.about":"Tentang Kami","nav.faq":"Soalan Lazim","nav.contact":"Hubungi","nav.book":"Tempah Panggilan →",
+  "nav.crm.m":"Platform CRM","nav.agents.m":"Ejen AI","nav.how.m":"Cara Ia Berfungsi","nav.services.m":"Perkhidmatan","nav.pricing.m":"Harga","nav.industries.m":"Industri","nav.cases.m":"Kajian Kes","nav.about.m":"Tentang Kami","nav.faq.m":"Soalan Lazim","nav.contact.m":"Hubungi","nav.lang.m":"Bahasa",
+  "a.kicker":"Ejen Dokumen &amp; Pengebilan",
+  "a.h1":"Theo. Kertas kerja siap.<br><span class=\"accent\">Bayaran dikutip.</span>",
+  "a.lead":"Theo menukar data CRM kepada kontrak, sebut harga dan invois — betul pada kali pertama. Dia menyemak setiap dokumen, memfailkannya supaya boleh dijumpai dalam beberapa saat, dan mengejar bayaran lewat dengan sopan dan gigih — supaya aliran tunai tidak lagi bergantung pada siapa yang teringat.",
+  "a.cta1":"Tempah Panggilan Penemuan","a.cta2":"Tambah Theo ke pelan →",
+  "a.s1":"Dari urus niaga menang ke draf invois","a.s2":"Dokumen difailkan dan boleh dijumpai","a.s3":"Tangga peringatan hari demi hari","a.s4":"Invois yang dilupakan",
+  "jd.kicker":"Huraian kerja","jd.h2":"Apa yang Theo miliki, dari hujung ke hujung.",
+  "jd.p":"Seorang pakar, bukan generalis. Seluruh tugas Theo ialah jejak dokumen antara jabat tangan dan wang dalam akaun anda — didraf pantas, disemak dengan teliti, dikejar dengan sopan.",
+  "jd.l1":"Mendraf kontrak, sebut harga dan invois daripada data CRM — nama, angka dan terma yang betul pada kali pertama",
+  "jd.l2":"Menyemak silang setiap dokumen dengan rekod urus niaga: jumlah, tarikh, item baris, cukai",
+  "jd.l3":"Menghantar dokumen untuk tandatangan elektronik dan mengejar kontrak belum ditandatangani sebelum ia melambatkan projek",
+  "jd.l4":"Memfailkan setiap dokumen pada kenalan dan urus niaga yang betul — boleh dijumpai dalam beberapa saat, bertahun-tahun kemudian",
+  "jd.l5":"Mengejar bayaran lewat mengikut tangga peningkatan anda — mesra pada hari 1, tegas menjelang hari 14",
+  "jd.l6":"Mengekalkan paparan langsung akaun belum terima: apa yang terhutang, oleh siapa, dan berapa lama tertunggak",
+  "sh.kicker":"Satu syif dalam kehidupan","sh.h2":"Satu hari di meja Theo.",
+  "sh.lead":"24 jam yang realistik, tepat seperti yang dipaparkan dalam suapan aktiviti CRM anda.",
+  "sh.1h":"09:05 — Zayn menandakan urus niaga sebagai menang",
+  "sh.1p":"Dalam masa sepuluh minit Theo telah mendraf kontrak dan invois deposit terus daripada rekod urus niaga — dan membariskan kedua-duanya untuk kelulusan satu sentuhan anda. Tiada apa yang dihantar sehingga anda berkata ya.",
+  "sh.2h":"11:40 — Kontrak masih belum ditandatangani",
+  "sh.2p":"Tiga hari, tiada tandatangan. Theo mendraf peringatan sopan dengan pautan tandatangan, menahannya untuk kelulusan anda, dan mencatat pada urus niaga bahawa permulaan projek menunggu tandatangan itu.",
+  "sh.3h":"14:15 — Invois mencecah hari ke-7 tertunggak",
+  "sh.3p":"Anak tangga kedua dalam tangga anda: peringatan tegas tetapi mesra, invois dilampirkan semula, pilihan pembayaran disenaraikan — dihantar selepas kelulusan anda dan direkod pada rekod pelanggan.",
+  "sh.4h":"16:50 — Gambaran akaun belum terima dikemas kini",
+  "sh.4p":"Dua bayaran masuk hari ini dan dipadankan dengan invoisnya. Papan pemuka menunjukkan dengan tepat apa yang belum dijelaskan, siapa berada pada hari ke-14, dan akaun mana yang kini memerlukan panggilan telefon daripada manusia.",
+  "tw.kicker":"Berfungsi dengan","tw.h":"Disambungkan ke timbunan kertas kerja anda.",
+  "tw.p":"Theo menarik data bersih daripada CRM dan menghantar dokumen siap ke alat yang sudah dipercayai akauntan anda.",
+  "tw.c1":"Penginvoisan","tw.c2":"Tandatangan elektronik","tw.c3":"Perakaunan","tw.c4":"Templat dokumen","tw.c5":"Pautan pembayaran",
+  "gr.kicker":"Kawalan","gr.h":"Theo mendraf semuanya. Anda menghantar semuanya.",
+  "gr.p":"Dokumen dan wang adalah tempat kepercayaan dimenangi atau hilang — maka di sini peraturannya mutlak: tiada pengecualian, tiada penghantaran automatik.",
+  "gr.l1":"Tiada apa-apa — kontrak, sebut harga, invois atau peringatan — dihantar kepada pelanggan tanpa kelulusan satu sentuhan anda",
+  "gr.l2":"Peringatan pembayaran mengikut tangga peningkatan anda dengan tepat; nadanya tidak pernah melampaui apa yang anda tetapkan",
+  "gr.l3":"Invois dipertikai dan hapus kira pergi terus kepada manusia — Theo memberi taklimat, anda memutuskan",
+  "pw.kicker":"Sepadan dengan","pw.h2":"Theo mengebil lebih pantas dengan rakan sepasukan.",
+  "pw.1r":"Jualan","pw.1p":"Sebaik sahaja Zayn menutup, Theo menukar urus niaga menang kepada kontrak dan invois.","pw.m":"Profil",
+  "pw.2r":"Operasi","pw.2p":"Adam mengesahkan pencapaian diserahkan; Theo mengebilnya pada hari yang sama.","pw.m2":"Profil",
+  "pw.3r":"Sokongan Pelanggan","pw.3p":"Apabila pelanggan mempersoalkan caj, Sofia menjawab dengan jejak dokumen Theo di tangan.","pw.m3":"Profil",
+  "av.badge":"Plus · Pro · Tersuai","av.h":"Upah Theo pada mana-mana pelan.",
+  "av.p":"Plus merangkumi satu ejen pilihan anda. Pro merangkumi tiga. Mahukan Theo bersama seluruh pasukan — atau ejen pengebilan yang dibina mengikut templat, peraturan cukai dan tangga peningkatan anda yang sebenar? Itulah pelan tersuai.",
+  "av.cta":"Lihat harga →",
+  "cta.kicker":"Mula sekarang","cta.h2":"Letakkan Theo pada kertas kerja anda bulan ini.",
+  "cta.lead":"Panggilan 45 minit. Kami memetakan aliran dokumen dan pengebilan anda, menunjukkan dengan tepat apa yang Theo akan draf dan kejar bulan lepas, dan memberi jawapan jujur tentang kesesuaian.",
+  "cta.b1":"Tempah Panggilan Penemuan","cta.b2":"Temui ahli pasukan yang lain",
+  "ft.blurb":"Sistem CRM tersuai yang dikendalikan oleh ejen AI autonomi. Dibina, ditempatkan, dan diserahkan — sistem milik anda selamanya.",
+  "ft.product":"Produk","ft.crm":"Platform CRM","ft.agents":"Ejen AI","ft.how":"Cara Ia Berfungsi","ft.pricing":"Harga",
+  "ft.agentscol":"Ejen","ft.a1":"Jualan","ft.a2":"Penyambut","ft.a3":"Sokongan","ft.a4":"Petunjuk",
+  "ft.company":"Syarikat","ft.about":"Tentang Kami","ft.industries":"Industri","ft.cases":"Kajian Kes","ft.contact":"Hubungi",
+  "ft.resources":"Sumber","ft.services":"Perkhidmatan","ft.imprint":"Imprin","ft.privacy":"Privasi",
+  "ft.copy":"© 2026 WeBuild Agency. Hak cipta terpelihara."
+},
+de: {
+  "nav.crm":"CRM-Plattform","nav.agents":"KI-Agenten","nav.how":"So funktioniert's","nav.services":"Leistungen","nav.pricing":"Preise","nav.company":"Unternehmen","nav.industries":"Branchen","nav.cases":"Fallstudien","nav.about":"Über uns","nav.faq":"FAQ","nav.contact":"Kontakt","nav.book":"Gespräch buchen →",
+  "nav.crm.m":"CRM-Plattform","nav.agents.m":"KI-Agenten","nav.how.m":"So funktioniert's","nav.services.m":"Leistungen","nav.pricing.m":"Preise","nav.industries.m":"Branchen","nav.cases.m":"Fallstudien","nav.about.m":"Über uns","nav.faq.m":"FAQ","nav.contact.m":"Kontakt","nav.lang.m":"Sprache",
+  "a.kicker":"Dokumente- &amp; Abrechnungs-Agent",
+  "a.h1":"Theo. Papierkram erledigt.<br><span class=\"accent\">Zahlungen eingetrieben.</span>",
+  "a.lead":"Theo macht aus CRM-Daten Verträge, Angebote und Rechnungen — korrekt beim ersten Mal. Er prüft jedes Dokument, legt es so ab, dass es in Sekunden auffindbar ist, und mahnt überfällige Zahlungen höflich und beharrlich an — damit Ihr Cashflow nicht mehr davon abhängt, wer gerade daran gedacht hat.",
+  "a.cta1":"Erstgespräch buchen","a.cta2":"Theo zum Plan hinzufügen →",
+  "a.s1":"Vom gewonnenen Deal zur Rechnungsvorlage","a.s2":"Aller Dokumente abgelegt und auffindbar","a.s3":"Mahnstufen, Tag für Tag","a.s4":"Vergessene Rechnungen",
+  "jd.kicker":"Stellenbeschreibung","jd.h2":"Was Theo verantwortet — von Anfang bis Ende.",
+  "jd.p":"Ein Spezialist, kein Generalist. Theos ganze Aufgabe ist die Papierspur zwischen Handschlag und Geldeingang auf Ihrem Konto — schnell entworfen, gründlich geprüft, höflich angemahnt.",
+  "jd.l1":"Entwirft Verträge, Angebote und Rechnungen aus CRM-Daten — richtige Namen, Zahlen und Konditionen, beim ersten Mal",
+  "jd.l2":"Gleicht jedes Dokument mit dem Deal-Datensatz ab: Beträge, Daten, Positionen, Steuern",
+  "jd.l3":"Versendet Dokumente zur E-Signatur und hakt bei unsignierten Verträgen nach, bevor sie das Projekt aufhalten",
+  "jd.l4":"Legt jedes Dokument beim richtigen Kontakt und Deal ab — in Sekunden auffindbar, auch Jahre später",
+  "jd.l5":"Mahnt überfällige Zahlungen nach Ihrer Eskalationsleiter an — freundlich an Tag 1, bestimmt ab Tag 14",
+  "jd.l6":"Führt eine Live-Übersicht der Forderungen: was offen ist, bei wem, und wie lange schon",
+  "sh.kicker":"Eine Schicht im Leben","sh.h2":"Ein Tag an Theos Schreibtisch.",
+  "sh.lead":"Realistische 24 Stunden — genau so, wie sie im Aktivitäten-Feed Ihres CRM erscheinen.",
+  "sh.1h":"09:05 — Zayn markiert einen Deal als gewonnen",
+  "sh.1p":"Binnen zehn Minuten hat Theo den Vertrag und die Anzahlungsrechnung direkt aus dem Deal-Datensatz entworfen — und beides für Ihre Ein-Klick-Freigabe bereitgelegt. Nichts wird versendet, bis Sie es sagen.",
+  "sh.2h":"11:40 — Ein Vertrag liegt unsigniert",
+  "sh.2p":"Drei Tage, keine Unterschrift. Theo entwirft eine höfliche Erinnerung mit dem Signatur-Link, hält sie für Ihre Freigabe zurück und vermerkt am Deal, dass der Projektstart auf die Unterschrift wartet.",
+  "sh.3h":"14:15 — Eine Rechnung erreicht Tag 7 überfällig",
+  "sh.3p":"Die zweite Stufe Ihrer Leiter: eine bestimmte, aber freundliche Erinnerung, Rechnung erneut im Anhang, Zahlungsoptionen aufgelistet — versendet nach Ihrer Freigabe und im Kundendatensatz protokolliert.",
+  "sh.4h":"16:50 — Die Forderungsübersicht aktualisiert sich",
+  "sh.4p":"Zwei Zahlungen sind heute eingegangen und ihren Rechnungen zugeordnet. Das Dashboard zeigt genau, was offen ist, wer bei Tag 14 steht — und welcher Account jetzt einen Anruf von einem Menschen braucht.",
+  "tw.kicker":"Arbeitet mit","tw.h":"Verbunden mit Ihrem Papierkram-Stack.",
+  "tw.p":"Theo zieht saubere Daten aus dem CRM und übergibt fertige Dokumente an die Tools, denen Ihr Buchhalter bereits vertraut.",
+  "tw.c1":"Rechnungsstellung","tw.c2":"E-Signatur","tw.c3":"Buchhaltung","tw.c4":"Dokumentvorlagen","tw.c5":"Zahlungslinks",
+  "gr.kicker":"Leitplanken","gr.h":"Theo entwirft alles. Sie versenden alles.",
+  "gr.p":"Bei Dokumenten und Geld wird Vertrauen gewonnen oder verloren — deshalb gilt hier die Regel absolut: keine Ausnahmen, kein automatischer Versand.",
+  "gr.l1":"Nichts — kein Vertrag, kein Angebot, keine Rechnung, keine Mahnung — geht ohne Ihre Ein-Klick-Freigabe an einen Kunden",
+  "gr.l2":"Zahlungserinnerungen folgen exakt Ihrer Eskalationsleiter; der Ton geht nie über das hinaus, was Sie festgelegt haben",
+  "gr.l3":"Strittige Rechnungen und Abschreibungen gehen direkt an einen Menschen — Theo brieft, Sie entscheiden",
+  "pw.kicker":"Passt gut zu","pw.h2":"Theo rechnet schneller ab mit Kollegen.",
+  "pw.1r":"Vertrieb","pw.1p":"Sobald Zayn abschließt, macht Theo aus dem gewonnenen Deal Vertrag und Rechnung.","pw.m":"Profil",
+  "pw.2r":"Operations","pw.2p":"Adam bestätigt die Lieferung des Meilensteins; Theo stellt ihn noch am selben Tag in Rechnung.","pw.m2":"Profil",
+  "pw.3r":"Kundensupport","pw.3p":"Stellt ein Kunde eine Abbuchung infrage, antwortet Sofia mit Theos Belegkette zur Hand.","pw.m3":"Profil",
+  "av.badge":"Plus · Pro · Individuell","av.h":"Stellen Sie Theo in jedem Plan ein.",
+  "av.p":"Plus enthält einen Agenten Ihrer Wahl. Pro enthält drei. Sie möchten Theo samt dem ganzen Team — oder einen Abrechnungs-Agenten, gebaut um genau Ihre Vorlagen, Steuerregeln und Mahnstufen? Dafür gibt es den individuellen Plan.",
+  "av.cta":"Preise ansehen →",
+  "cta.kicker":"Loslegen","cta.h2":"Setzen Sie Theo diesen Monat auf Ihren Papierkram an.",
+  "cta.lead":"Ein 45-minütiges Gespräch. Wir kartieren Ihren Dokumenten- und Abrechnungsfluss, zeigen Ihnen genau, was Theo letzten Monat entworfen und angemahnt hätte, und geben Ihnen eine ehrliche Einschätzung.",
+  "cta.b1":"Erstgespräch buchen","cta.b2":"Den Rest des Teams kennenlernen",
+  "ft.blurb":"Individuelle CRM-Systeme, betrieben von autonomen KI-Agenten. Gebaut, deployed und übergeben — Systeme, die Ihnen für immer gehören.",
+  "ft.product":"Produkt","ft.crm":"CRM-Plattform","ft.agents":"KI-Agenten","ft.how":"So funktioniert's","ft.pricing":"Preise",
+  "ft.agentscol":"Agenten","ft.a1":"Vertrieb","ft.a2":"Empfang","ft.a3":"Support","ft.a4":"Leads",
+  "ft.company":"Unternehmen","ft.about":"Über uns","ft.industries":"Branchen","ft.cases":"Fallstudien","ft.contact":"Kontakt",
+  "ft.resources":"Ressourcen","ft.services":"Leistungen","ft.imprint":"Impressum","ft.privacy":"Datenschutz",
+  "ft.copy":"© 2026 WeBuild Agency. Alle Rechte vorbehalten."
+}
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

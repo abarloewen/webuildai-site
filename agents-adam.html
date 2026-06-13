@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adam — Operations Agent — WeBuildAI</title>
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:title" content="Adam — Operations Agent — WeBuildAI">
+<meta property="og:description" content="Meet Adam, the AI operations agent. Chases overdue tasks, keeps statuses current, flags blockers early, and compiles the weekly report nobody else wants to write.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeBuildAI">
+<meta name="description" content="Meet Adam, the AI operations agent. Chases overdue tasks, keeps statuses current, flags blockers early, and compiles the weekly report nobody else wants to write.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+    <nav class="nav-links">
+      <a href="crm.html" data-i18n="nav.crm">CRM Platform</a>
+      <a href="agents.html" class="active" data-i18n="nav.agents">AI Agents</a>
+      <a href="how-it-works.html" data-i18n="nav.how">How It Works</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <div class="dropdown">
+        <a tabindex="0" data-i18n="nav.company">Company</a>
+        <div class="dropdown-menu">
+          <a href="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="case-studies.html" data-i18n="nav.cases">Case Studies</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ms">BM</button>
+        <button data-lang="de">DE</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary js-book" data-i18n="nav.book">Book a Call →</a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="crm.html" data-i18n="nav.crm.m">CRM Platform</a>
+    <a href="agents.html" data-i18n="nav.agents.m">AI Agents</a>
+    <a href="how-it-works.html" data-i18n="nav.how.m">How It Works</a>
+    <a href="services.html" data-i18n="nav.services.m">Services</a>
+    <a href="pricing.html" data-i18n="nav.pricing.m">Pricing</a>
+    <a href="industries.html" data-i18n="nav.industries.m">Industries</a>
+    <a href="case-studies.html" data-i18n="nav.cases.m">Case Studies</a>
+    <a href="about.html" data-i18n="nav.about.m">About</a>
+    <a href="faq.html" data-i18n="nav.faq.m">FAQ</a>
+    <a href="contact.html" data-i18n="nav.contact.m">Contact</a>
+    <div class="mm-group" data-i18n="nav.lang.m">Language</div>
+    <div class="lang-switch" style="align-self:flex-start;margin-top:8px">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ms">BM</button>
+      <button data-lang="de">DE</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <div class="agent-avatar" style="width:96px;height:96px;font-size:2.9rem;border-radius:24px;margin-bottom:24px">🗂️<span class="live"></span></div>
+    <span class="kicker"><span class="dot"></span> <span data-i18n="a.kicker">Operations Agent</span></span>
+    <h1 data-i18n="a.h1">Adam. The one who keeps<br><span class="accent">every project honest.</span></h1>
+    <p class="lead" data-i18n="a.lead">Adam runs the operational drumbeat of your business. He chases overdue tasks politely and persistently, keeps every status current across your tools, flags blockers before they become missed deadlines — and compiles the weekly report nobody else wants to write.</p>
+    <div class="hero-cta">
+      <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="a.cta1">Book a Discovery Call</a>
+      <a href="pricing.html" class="btn btn-ghost btn-lg" data-i18n="a.cta2">Add Adam to a plan →</a>
+    </div>
+    <div class="stat-strip reveal">
+      <div class="stat"><div class="num">100%</div><div class="lbl" data-i18n="a.s1">Of overdue tasks chased</div></div>
+      <div class="stat"><div class="num">24/7</div><div class="lbl" data-i18n="a.s2">Status tracking across projects</div></div>
+      <div class="stat"><div class="num">Fri 5pm</div><div class="lbl" data-i18n="a.s3">Weekly report, before you ask</div></div>
+      <div class="stat"><div class="num">0</div><div class="lbl" data-i18n="a.s4">Deadlines slipping silently</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= JOB DESCRIPTION ================= -->
+<section class="section">
+  <div class="container">
+    <div class="panel split reveal">
+      <div>
+        <span class="kicker plain" data-i18n="jd.kicker">Job description</span>
+        <h2 data-i18n="jd.h2">What Adam owns, end to end.</h2>
+        <p class="muted" data-i18n="jd.p">A specialist, not a generalist. Adam's entire job is to make sure the work that was promised actually happens — on time, visible to everyone, with no status update ever older than the truth.</p>
+      </div>
+      <ul class="checklist">
+        <li data-i18n="jd.l1">Chases every overdue task — politely, persistently — until it's done or formally rescheduled</li>
+        <li data-i18n="jd.l2">Keeps statuses current across CRM, project boards and calendars — one source of truth</li>
+        <li data-i18n="jd.l3">Spots blockers early: a task that slips twice gets flagged before the deadline does</li>
+        <li data-i18n="jd.l4">Compiles the weekly ops report nobody wants to write — done, stuck, at risk, decisions needed</li>
+        <li data-i18n="jd.l5">Preps your meetings: agenda, open items and pending decisions, posted before you walk in</li>
+        <li data-i18n="jd.l6">Turns meeting action items into tracked tasks — and follows up until they're real work, done</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= A SHIFT IN THE LIFE ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container" style="max-width:860px">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="sh.kicker">A shift in the life</span>
+      <h2 data-i18n="sh.h2">One day on Adam's watch.</h2>
+      <p class="lead" data-i18n="sh.lead">A realistic 24 hours, exactly as it appears in your CRM's activity feed.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-num">1</div><div><h3 data-i18n="sh.1h">07:40 — The overnight sweep is done</h3><p class="muted" data-i18n="sh.1p">Adam has reconciled the project boards with the CRM: three tasks moved to done, two quietly overdue. Both owners get a friendly nudge in Slack — before standup, not after the deadline.</p></div></div>
+      <div class="step reveal"><div class="step-num">2</div><div><h3 data-i18n="sh.2h">11:25 — A deadline starts to wobble</h3><p class="muted" data-i18n="sh.2p">A task blocking the client launch has slipped twice. Adam flags it, drafts a proposed new timeline with the knock-on effects mapped — and parks it for your approval, because deadline changes are your call.</p></div></div>
+      <div class="step reveal"><div class="step-num">3</div><div><h3 data-i18n="sh.3h">15:00 — Meeting ends, actions captured</h3><p class="muted" data-i18n="sh.3p">Five action items from the project call become tracked tasks with owners and due dates within minutes. Adam will chase every one of them — so the meeting actually changed something.</p></div></div>
+      <div class="step reveal"><div class="step-num">4</div><div><h3 data-i18n="sh.4h">Friday 16:30 — The weekly report writes itself</h3><p class="muted" data-i18n="sh.4p">Done, stuck, at risk, decisions needed — compiled from real activity data, not memory. It's in your inbox before you'd have remembered to ask anyone for it.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORKS WITH + GUARDRAILS ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="grid grid-2">
+      <div class="panel reveal">
+        <span class="kicker plain" data-i18n="tw.kicker">Works with</span>
+        <h3 style="font-size:1.5rem" data-i18n="tw.h">Plugged into your operations stack.</h3>
+        <p class="muted" data-i18n="tw.p">Adam reads and writes across the tools where your work already lives — so the truth is in one place instead of five tabs.</p>
+        <div class="chips">
+          <span class="chip lit">CRM</span>
+          <span class="chip">Slack / Teams</span>
+          <span class="chip" data-i18n="tw.c1">Calendar</span>
+          <span class="chip" data-i18n="tw.c2">Project boards</span>
+          <span class="chip" data-i18n="tw.c3">Task lists</span>
+          <span class="chip" data-i18n="tw.c4">Meeting notes</span>
+        </div>
+      </div>
+      <div class="panel bright reveal d1">
+        <span class="kicker plain" data-i18n="gr.kicker">Guardrails</span>
+        <h3 style="font-size:1.5rem" data-i18n="gr.h">Adam chases. You make the calls.</h3>
+        <p class="muted" data-i18n="gr.p">Adam keeps the machine moving, but the steering wheel stays with you. Anything that changes commitments pauses for a human.</p>
+        <ul class="checklist">
+          <li data-i18n="gr.l1">Deadline and scope changes are proposed, never made — they wait for your approval</li>
+          <li data-i18n="gr.l2">Any message that goes to a client is drafted and held for your one-tap sign-off</li>
+          <li data-i18n="gr.l3">Nudges follow your tone rules — firmer by day three, never rude on day one</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PAIRS WELL WITH ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="pw.kicker">Pairs well with</span>
+      <h2 data-i18n="pw.h2">Adam runs tighter with teammates.</h2>
+    </div>
+    <div class="grid grid-3">
+      <a class="agent-card reveal" href="agents-theo.html"><div class="agent-avatar">📄<span class="live"></span></div><div class="role" data-i18n="pw.1r">Docs &amp; Billing</div><h3>Theo</h3><p data-i18n="pw.1p">The moment Adam confirms a milestone delivered, Theo raises the invoice.</p><span class="more" data-i18n="pw.m">Profile</span></a>
+      <a class="agent-card reveal d1" href="agents-maria.html"><div class="agent-avatar">✨<span class="live"></span></div><div class="role" data-i18n="pw.2r">Marketing</div><h3>Maria</h3><p data-i18n="pw.2p">Maria runs the campaigns; Adam makes sure the launch tasks behind them ship.</p><span class="more" data-i18n="pw.m2">Profile</span></a>
+      <a class="agent-card reveal d2" href="agents-zayn.html"><div class="agent-avatar">💰<span class="live"></span></div><div class="role" data-i18n="pw.3r">Sales</div><h3>Zayn</h3><p data-i18n="pw.3p">Zayn wins the deal; Adam makes sure delivery starts on time and stays on track.</p><span class="more" data-i18n="pw.m3">Profile</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AVAILABILITY ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="panel bright center reveal" style="max-width:760px;margin:0 auto">
+      <span class="badge" data-i18n="av.badge">Plus · Pro · Tailored</span>
+      <h3 style="font-size:1.5rem" data-i18n="av.h">Hire Adam on any plan.</h3>
+      <p class="muted" style="max-width:560px;margin-inline:auto" data-i18n="av.p">Plus includes one agent of your choice. Pro includes three. Want Adam alongside the whole team — or an operations agent built around your exact workflows and reporting cadence? That's the tailored plan.</p>
+      <a href="pricing.html" class="btn btn-primary" style="margin-top:10px" data-i18n="av.cta">See pricing →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="kicker plain" data-i18n="cta.kicker">Get started</span>
+      <h2 data-i18n="cta.h2">Put Adam on your operations this month.</h2>
+      <p class="lead" data-i18n="cta.lead">A 45-minute call. We map how work flows through your business, show you exactly what Adam would have chased last week, and give you a straight answer on fit.</p>
+      <div class="pill-row" style="justify-content:center">
+        <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="cta.b1">Book a Discovery Call</a>
+        <a href="agents.html" class="btn btn-ghost btn-lg" data-i18n="cta.b2">Meet the rest of the team</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+        <p data-i18n="ft.blurb">Custom CRM systems run by autonomous AI agents. Built, deployed, and handed over — systems you own forever.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.product">Product</h4>
+        <a href="crm.html" data-i18n="ft.crm">CRM Platform</a>
+        <a href="agents.html" data-i18n="ft.agents">AI Agents</a>
+        <a href="how-it-works.html" data-i18n="ft.how">How It Works</a>
+        <a href="pricing.html" data-i18n="ft.pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.agentscol">Agents</h4>
+        <a href="agents-zayn.html">Zayn · <span data-i18n="ft.a1">Sales</span></a>
+        <a href="agents-nadia.html">Nadia · <span data-i18n="ft.a2">Reception</span></a>
+        <a href="agents-sofia.html">Sofia · <span data-i18n="ft.a3">Support</span></a>
+        <a href="agents-layla.html">Layla · <span data-i18n="ft.a4">Leads</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.company">Company</h4>
+        <a href="about.html" data-i18n="ft.about">About</a>
+        <a href="industries.html" data-i18n="ft.industries">Industries</a>
+        <a href="case-studies.html" data-i18n="ft.cases">Case Studies</a>
+        <a href="contact.html" data-i18n="ft.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.resources">Resources</h4>
+        <a href="services.html" data-i18n="ft.services">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="imprint.html" data-i18n="ft.imprint">Imprint</a>
+        <a href="privacy.html" data-i18n="ft.privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="ft.copy">© 2026 WeBuild Agency. All rights reserved.</span>
+      <span class="loc">SYDNEY, AUSTRALIA · KUALA LUMPUR, MALAYSIA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.I18N = {
+ms: {
+  "nav.crm":"Platform CRM","nav.agents":"Ejen AI","nav.how":"Cara Ia Berfungsi","nav.services":"Perkhidmatan","nav.pricing":"Harga","nav.company":"Syarikat","nav.industries":"Industri","nav.cases":"Kajian Kes","nav.about":"Tentang Kami","nav.faq":"Soalan Lazim","nav.contact":"Hubungi","nav.book":"Tempah Panggilan →",
+  "nav.crm.m":"Platform CRM","nav.agents.m":"Ejen AI","nav.how.m":"Cara Ia Berfungsi","nav.services.m":"Perkhidmatan","nav.pricing.m":"Harga","nav.industries.m":"Industri","nav.cases.m":"Kajian Kes","nav.about.m":"Tentang Kami","nav.faq.m":"Soalan Lazim","nav.contact.m":"Hubungi","nav.lang.m":"Bahasa",
+  "a.kicker":"Ejen Operasi",
+  "a.h1":"Adam. Yang memastikan<br><span class=\"accent\">setiap projek jujur.</span>",
+  "a.lead":"Adam menjalankan rentak operasi perniagaan anda. Dia mengejar tugasan tertunggak dengan sopan dan gigih, memastikan setiap status terkini merentas alat anda, menandakan penghalang sebelum ia menjadi tarikh akhir yang terlepas — dan menyusun laporan mingguan yang tiada siapa mahu tulis.",
+  "a.cta1":"Tempah Panggilan Penemuan","a.cta2":"Tambah Adam ke pelan →",
+  "a.s1":"Tugasan tertunggak dikejar","a.s2":"Penjejakan status merentas projek","a.s3":"Laporan mingguan, sebelum anda minta","a.s4":"Tarikh akhir tergelincir secara senyap",
+  "jd.kicker":"Huraian kerja","jd.h2":"Apa yang Adam miliki, dari hujung ke hujung.",
+  "jd.p":"Seorang pakar, bukan generalis. Seluruh tugas Adam adalah memastikan kerja yang dijanjikan benar-benar berlaku — tepat pada masa, kelihatan kepada semua, dan tiada kemas kini status yang lebih lama daripada kebenaran.",
+  "jd.l1":"Mengejar setiap tugasan tertunggak — dengan sopan, dengan gigih — sehingga selesai atau dijadualkan semula secara rasmi",
+  "jd.l2":"Memastikan status terkini merentas CRM, papan projek dan kalendar — satu sumber kebenaran",
+  "jd.l3":"Mengesan penghalang lebih awal: tugasan yang tergelincir dua kali ditandakan sebelum tarikh akhirnya",
+  "jd.l4":"Menyusun laporan operasi mingguan yang tiada siapa mahu tulis — selesai, tersekat, berisiko, keputusan diperlukan",
+  "jd.l5":"Menyediakan mesyuarat anda: agenda, perkara terbuka dan keputusan tertunda, dihantar sebelum anda masuk",
+  "jd.l6":"Menukar tindakan mesyuarat kepada tugasan yang dijejak — dan menyusulinya sehingga menjadi kerja sebenar yang siap",
+  "sh.kicker":"Satu syif dalam kehidupan","sh.h2":"Satu hari di bawah pengawasan Adam.",
+  "sh.lead":"24 jam yang realistik, tepat seperti yang dipaparkan dalam suapan aktiviti CRM anda.",
+  "sh.1h":"07:40 — Sapuan semalaman selesai",
+  "sh.1p":"Adam telah menyelaraskan papan projek dengan CRM: tiga tugasan beralih ke selesai, dua tertunggak secara senyap. Kedua-dua pemilik menerima rangsangan mesra di Slack — sebelum standup, bukan selepas tarikh akhir.",
+  "sh.2h":"11:25 — Tarikh akhir mula goyah",
+  "sh.2p":"Tugasan yang menghalang pelancaran pelanggan telah tergelincir dua kali. Adam menandakannya, mendraf cadangan garis masa baharu dengan kesan susulan dipetakan — dan menyimpannya untuk kelulusan anda, kerana perubahan tarikh akhir adalah keputusan anda.",
+  "sh.3h":"15:00 — Mesyuarat tamat, tindakan ditangkap",
+  "sh.3p":"Lima tindakan daripada panggilan projek menjadi tugasan yang dijejak dengan pemilik dan tarikh akhir dalam beberapa minit. Adam akan mengejar setiap satunya — supaya mesyuarat itu benar-benar mengubah sesuatu.",
+  "sh.4h":"Jumaat 16:30 — Laporan mingguan menulis dirinya sendiri",
+  "sh.4p":"Selesai, tersekat, berisiko, keputusan diperlukan — disusun daripada data aktiviti sebenar, bukan ingatan. Ia berada dalam peti masuk anda sebelum anda sempat teringat untuk memintanya.",
+  "tw.kicker":"Berfungsi dengan","tw.h":"Disambungkan ke timbunan operasi anda.",
+  "tw.p":"Adam membaca dan menulis merentas alat di mana kerja anda sudah berada — supaya kebenaran berada di satu tempat dan bukannya lima tab.",
+  "tw.c1":"Kalendar","tw.c2":"Papan projek","tw.c3":"Senarai tugasan","tw.c4":"Nota mesyuarat",
+  "gr.kicker":"Kawalan","gr.h":"Adam mengejar. Anda membuat keputusan.",
+  "gr.p":"Adam memastikan jentera terus bergerak, tetapi stereng kekal pada anda. Apa-apa yang mengubah komitmen berhenti seketika untuk manusia.",
+  "gr.l1":"Perubahan tarikh akhir dan skop hanya dicadangkan, tidak pernah dibuat — ia menunggu kelulusan anda",
+  "gr.l2":"Sebarang mesej kepada pelanggan didraf dan ditahan untuk kelulusan satu sentuhan anda",
+  "gr.l3":"Rangsangan mengikut peraturan nada anda — lebih tegas menjelang hari ketiga, tidak pernah kasar pada hari pertama",
+  "pw.kicker":"Sepadan dengan","pw.h2":"Adam berjalan lebih kemas dengan rakan sepasukan.",
+  "pw.1r":"Dokumen &amp; Pengebilan","pw.1p":"Sebaik sahaja Adam mengesahkan pencapaian diserahkan, Theo mengeluarkan invois.","pw.m":"Profil",
+  "pw.2r":"Pemasaran","pw.2p":"Maria menjalankan kempen; Adam memastikan tugasan pelancaran di belakangnya benar-benar siap.","pw.m2":"Profil",
+  "pw.3r":"Jualan","pw.3p":"Zayn memenangi urus niaga; Adam memastikan penyerahan bermula tepat pada masa dan kekal di landasan.","pw.m3":"Profil",
+  "av.badge":"Plus · Pro · Tersuai","av.h":"Upah Adam pada mana-mana pelan.",
+  "av.p":"Plus merangkumi satu ejen pilihan anda. Pro merangkumi tiga. Mahukan Adam bersama seluruh pasukan — atau ejen operasi yang dibina mengikut aliran kerja dan irama pelaporan anda yang sebenar? Itulah pelan tersuai.",
+  "av.cta":"Lihat harga →",
+  "cta.kicker":"Mula sekarang","cta.h2":"Letakkan Adam pada operasi anda bulan ini.",
+  "cta.lead":"Panggilan 45 minit. Kami memetakan bagaimana kerja mengalir melalui perniagaan anda, menunjukkan dengan tepat apa yang Adam akan kejar minggu lepas, dan memberi jawapan jujur tentang kesesuaian.",
+  "cta.b1":"Tempah Panggilan Penemuan","cta.b2":"Temui ahli pasukan yang lain",
+  "ft.blurb":"Sistem CRM tersuai yang dikendalikan oleh ejen AI autonomi. Dibina, ditempatkan, dan diserahkan — sistem milik anda selamanya.",
+  "ft.product":"Produk","ft.crm":"Platform CRM","ft.agents":"Ejen AI","ft.how":"Cara Ia Berfungsi","ft.pricing":"Harga",
+  "ft.agentscol":"Ejen","ft.a1":"Jualan","ft.a2":"Penyambut","ft.a3":"Sokongan","ft.a4":"Petunjuk",
+  "ft.company":"Syarikat","ft.about":"Tentang Kami","ft.industries":"Industri","ft.cases":"Kajian Kes","ft.contact":"Hubungi",
+  "ft.resources":"Sumber","ft.services":"Perkhidmatan","ft.imprint":"Imprin","ft.privacy":"Privasi",
+  "ft.copy":"© 2026 WeBuild Agency. Hak cipta terpelihara."
+},
+de: {
+  "nav.crm":"CRM-Plattform","nav.agents":"KI-Agenten","nav.how":"So funktioniert's","nav.services":"Leistungen","nav.pricing":"Preise","nav.company":"Unternehmen","nav.industries":"Branchen","nav.cases":"Fallstudien","nav.about":"Über uns","nav.faq":"FAQ","nav.contact":"Kontakt","nav.book":"Gespräch buchen →",
+  "nav.crm.m":"CRM-Plattform","nav.agents.m":"KI-Agenten","nav.how.m":"So funktioniert's","nav.services.m":"Leistungen","nav.pricing.m":"Preise","nav.industries.m":"Branchen","nav.cases.m":"Fallstudien","nav.about.m":"Über uns","nav.faq.m":"FAQ","nav.contact.m":"Kontakt","nav.lang.m":"Sprache",
+  "a.kicker":"Operations-Agent",
+  "a.h1":"Adam. Der dafür sorgt, dass<br><span class=\"accent\">jedes Projekt ehrlich bleibt.</span>",
+  "a.lead":"Adam gibt den operativen Takt Ihres Unternehmens vor. Er fasst bei überfälligen Aufgaben höflich und beharrlich nach, hält jeden Status über alle Tools aktuell, meldet Blockaden, bevor daraus verpasste Fristen werden — und erstellt den Wochenbericht, den sonst niemand schreiben will.",
+  "a.cta1":"Erstgespräch buchen","a.cta2":"Adam zum Plan hinzufügen →",
+  "a.s1":"Aller überfälligen Aufgaben nachverfolgt","a.s2":"Status-Tracking über alle Projekte","a.s3":"Wochenbericht, bevor Sie fragen","a.s4":"Fristen, die still verstreichen",
+  "jd.kicker":"Stellenbeschreibung","jd.h2":"Was Adam verantwortet — von Anfang bis Ende.",
+  "jd.p":"Ein Spezialist, kein Generalist. Adams ganze Aufgabe ist es, dafür zu sorgen, dass zugesagte Arbeit wirklich passiert — pünktlich, für alle sichtbar, und kein Status-Update jemals älter als die Wahrheit.",
+  "jd.l1":"Fasst bei jeder überfälligen Aufgabe nach — höflich, beharrlich — bis sie erledigt oder offiziell neu terminiert ist",
+  "jd.l2":"Hält Status über CRM, Projektboards und Kalender aktuell — eine einzige Quelle der Wahrheit",
+  "jd.l3":"Erkennt Blockaden früh: Eine Aufgabe, die zweimal rutscht, wird gemeldet, bevor die Frist es tut",
+  "jd.l4":"Erstellt den Wochenbericht, den niemand schreiben will — erledigt, blockiert, gefährdet, Entscheidungen nötig",
+  "jd.l5":"Bereitet Ihre Meetings vor: Agenda, offene Punkte und anstehende Entscheidungen, gepostet bevor Sie den Raum betreten",
+  "jd.l6":"Macht aus Meeting-Beschlüssen nachverfolgte Aufgaben — und hakt nach, bis sie wirklich erledigt sind",
+  "sh.kicker":"Eine Schicht im Leben","sh.h2":"Ein Tag unter Adams Aufsicht.",
+  "sh.lead":"Realistische 24 Stunden — genau so, wie sie im Aktivitäten-Feed Ihres CRM erscheinen.",
+  "sh.1h":"07:40 — Der Nacht-Durchlauf ist fertig",
+  "sh.1p":"Adam hat die Projektboards mit dem CRM abgeglichen: drei Aufgaben auf erledigt verschoben, zwei still überfällig. Beide Verantwortliche bekommen einen freundlichen Anstoß in Slack — vor dem Standup, nicht nach der Frist.",
+  "sh.2h":"11:25 — Eine Frist beginnt zu wackeln",
+  "sh.2p":"Eine Aufgabe, die den Kunden-Launch blockiert, ist zweimal gerutscht. Adam meldet sie und entwirft einen neuen Zeitplan samt Folgewirkungen — und legt ihn für Ihre Freigabe bereit, denn Friständerungen sind Ihre Entscheidung.",
+  "sh.3h":"15:00 — Meeting vorbei, Beschlüsse erfasst",
+  "sh.3p":"Fünf Punkte aus dem Projektcall werden binnen Minuten zu nachverfolgten Aufgaben mit Verantwortlichen und Fristen. Adam hakt bei jedem einzelnen nach — damit das Meeting wirklich etwas verändert hat.",
+  "sh.4h":"Freitag 16:30 — Der Wochenbericht schreibt sich von selbst",
+  "sh.4p":"Erledigt, blockiert, gefährdet, Entscheidungen nötig — zusammengestellt aus echten Aktivitätsdaten, nicht aus dem Gedächtnis. Er liegt in Ihrem Posteingang, bevor Sie daran gedacht hätten, jemanden danach zu fragen.",
+  "tw.kicker":"Arbeitet mit","tw.h":"Verbunden mit Ihrem Operations-Stack.",
+  "tw.p":"Adam liest und schreibt über die Tools hinweg, in denen Ihre Arbeit bereits lebt — damit die Wahrheit an einem Ort steht statt in fünf Tabs.",
+  "tw.c1":"Kalender","tw.c2":"Projektboards","tw.c3":"Aufgabenlisten","tw.c4":"Meeting-Notizen",
+  "gr.kicker":"Leitplanken","gr.h":"Adam hakt nach. Sie entscheiden.",
+  "gr.p":"Adam hält die Maschine in Bewegung, aber das Lenkrad bleibt bei Ihnen. Alles, was Zusagen verändert, pausiert für einen Menschen.",
+  "gr.l1":"Frist- und Umfangsänderungen werden vorgeschlagen, nie vorgenommen — sie warten auf Ihre Freigabe",
+  "gr.l2":"Jede Nachricht an einen Kunden wird entworfen und für Ihre Ein-Klick-Freigabe zurückgehalten",
+  "gr.l3":"Erinnerungen folgen Ihren Tonregeln — bestimmter ab Tag drei, niemals unhöflich an Tag eins",
+  "pw.kicker":"Passt gut zu","pw.h2":"Adam läuft runder mit Kollegen.",
+  "pw.1r":"Dokumente &amp; Abrechnung","pw.1p":"Sobald Adam einen Meilenstein als geliefert bestätigt, erstellt Theo die Rechnung.","pw.m":"Profil",
+  "pw.2r":"Marketing","pw.2p":"Maria fährt die Kampagnen; Adam sorgt dafür, dass die Launch-Aufgaben dahinter wirklich fertig werden.","pw.m2":"Profil",
+  "pw.3r":"Vertrieb","pw.3p":"Zayn gewinnt den Deal; Adam sorgt dafür, dass die Lieferung pünktlich startet und auf Kurs bleibt.","pw.m3":"Profil",
+  "av.badge":"Plus · Pro · Individuell","av.h":"Stellen Sie Adam in jedem Plan ein.",
+  "av.p":"Plus enthält einen Agenten Ihrer Wahl. Pro enthält drei. Sie möchten Adam samt dem ganzen Team — oder einen Operations-Agenten, gebaut um genau Ihre Abläufe und Ihren Berichtsrhythmus? Dafür gibt es den individuellen Plan.",
+  "av.cta":"Preise ansehen →",
+  "cta.kicker":"Loslegen","cta.h2":"Setzen Sie Adam diesen Monat auf Ihre Abläufe an.",
+  "cta.lead":"Ein 45-minütiges Gespräch. Wir kartieren, wie Arbeit durch Ihr Unternehmen fließt, zeigen Ihnen genau, was Adam letzte Woche nachverfolgt hätte, und geben Ihnen eine ehrliche Einschätzung.",
+  "cta.b1":"Erstgespräch buchen","cta.b2":"Den Rest des Teams kennenlernen",
+  "ft.blurb":"Individuelle CRM-Systeme, betrieben von autonomen KI-Agenten. Gebaut, deployed und übergeben — Systeme, die Ihnen für immer gehören.",
+  "ft.product":"Produkt","ft.crm":"CRM-Plattform","ft.agents":"KI-Agenten","ft.how":"So funktioniert's","ft.pricing":"Preise",
+  "ft.agentscol":"Agenten","ft.a1":"Vertrieb","ft.a2":"Empfang","ft.a3":"Support","ft.a4":"Leads",
+  "ft.company":"Unternehmen","ft.about":"Über uns","ft.industries":"Branchen","ft.cases":"Fallstudien","ft.contact":"Kontakt",
+  "ft.resources":"Ressourcen","ft.services":"Leistungen","ft.imprint":"Impressum","ft.privacy":"Datenschutz",
+  "ft.copy":"© 2026 WeBuild Agency. Alle Rechte vorbehalten."
+}
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

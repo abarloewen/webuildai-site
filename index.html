@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeBuildAI — Custom CRM Systems Run by Autonomous AI Agents</title>
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:title" content="WeBuildAI — Custom CRM Systems Run by Autonomous AI Agents">
+<meta property="og:description" content="We build custom CRM systems for SMEs and mid-size companies, fully integrated with autonomous AI agents that run sales, support and operations 24/7. You own the system. The agents do the work.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeBuildAI">
+<meta name="description" content="We build custom CRM systems for SMEs and mid-size companies, fully integrated with autonomous AI agents that run sales, support and operations 24/7. You own the system. The agents do the work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+    <nav class="nav-links">
+      <a href="crm.html" data-i18n="nav.crm">CRM Platform</a>
+      <a href="agents.html" data-i18n="nav.agents">AI Agents</a>
+      <a href="how-it-works.html" data-i18n="nav.how">How It Works</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <div class="dropdown">
+        <a tabindex="0" data-i18n="nav.company">Company</a>
+        <div class="dropdown-menu">
+          <a href="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="case-studies.html" data-i18n="nav.cases">Case Studies</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ms">BM</button>
+        <button data-lang="de">DE</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary js-book" data-i18n="nav.book">Book a Call →</a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="crm.html" data-i18n="nav.crm.m">CRM Platform</a>
+    <a href="agents.html" data-i18n="nav.agents.m">AI Agents</a>
+    <a href="how-it-works.html" data-i18n="nav.how.m">How It Works</a>
+    <a href="services.html" data-i18n="nav.services.m">Services</a>
+    <a href="pricing.html" data-i18n="nav.pricing.m">Pricing</a>
+    <a href="industries.html" data-i18n="nav.industries.m">Industries</a>
+    <a href="case-studies.html" data-i18n="nav.cases.m">Case Studies</a>
+    <a href="about.html" data-i18n="nav.about.m">About</a>
+    <a href="faq.html" data-i18n="nav.faq.m">FAQ</a>
+    <a href="contact.html" data-i18n="nav.contact.m">Contact</a>
+    <div class="mm-group" data-i18n="nav.lang.m">Language</div>
+    <div class="lang-switch" style="align-self:flex-start;margin-top:8px">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ms">BM</button>
+      <button data-lang="de">DE</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="container">
+    <span class="kicker"><span class="dot"></span> <span data-i18n="hero.kicker">Custom CRM · Autonomous AI Agents</span></span>
+    <h1 data-i18n="hero.h1">Your CRM, run by a<br><span class="accent">tireless AI workforce.</span></h1>
+    <p class="lead" data-i18n="hero.lead">We build custom CRM systems for SMEs and mid-size companies — then wire in autonomous AI agents that capture leads, update records, follow up, and close the loop around the clock. You own the system. The agents do the work.</p>
+    <div class="hero-cta">
+      <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="hero.cta1">Book a Discovery Call</a>
+      <a href="crm.html" class="btn btn-ghost btn-lg" data-i18n="hero.cta2">See How the CRM Works</a>
+    </div>
+    <p class="hero-note" data-i18n="hero.note">No outsourcing · No junior devs · Systems you own forever</p>
+
+    <div class="stat-strip reveal">
+      <div class="stat"><div class="num" data-num="50+">50+</div><div class="lbl" data-i18n="stat.1">Hours saved / week</div></div>
+      <div class="stat"><div class="num">24/7</div><div class="lbl" data-i18n="stat.2">Agent uptime</div></div>
+      <div class="stat"><div class="num" data-num="10x">10x</div><div class="lbl" data-i18n="stat.3">Average ROI</div></div>
+      <div class="stat"><div class="num" data-num="5min">5min</div><div class="lbl" data-i18n="stat.4">Avg. response time</div></div>
+      <div class="stat"><div class="num" data-num="100%">100%</div><div class="lbl" data-i18n="stat.5">System ownership</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Real Estate</span><span>Law Firms</span><span>Trades</span><span>Accounting</span><span>Medical Practices</span><span>Agencies</span><span>E-commerce</span><span>Professional Services</span>
+    <span>Real Estate</span><span>Law Firms</span><span>Trades</span><span>Accounting</span><span>Medical Practices</span><span>Agencies</span><span>E-commerce</span><span>Professional Services</span>
+  </div>
+</div>
+
+<!-- ================= THE SHIFT ================= -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="shift.kicker">The shift</span>
+      <h2 data-i18n="shift.h2">Software that stores your data is table stakes.<br>Software that <span class="accent">acts on it</span> is the edge.</h2>
+      <p class="lead center" data-i18n="shift.lead">Most CRMs are filing cabinets — they wait for a human to type. We deliver a CRM where autonomous agents live inside the data: reading it, reasoning over it, and taking the next action without being asked.</p>
+    </div>
+    <div class="tabs reveal" style="justify-content:center">
+      <button class="tab" data-tab="shift-old" data-i18n="shift.t1">🗂️ The old way</button>
+      <button class="tab" data-tab="shift-auto" data-i18n="shift.t2">⚙️ The automation way</button>
+      <button class="tab active" data-tab="shift-agent" data-i18n="shift.t3">🤖 The agentic way</button>
+    </div>
+    <div class="tab-pane" id="shift-old">
+      <div class="panel" style="max-width:760px;margin:0 auto">
+        <p class="muted" data-i18n="shift.c1p">A team pays monthly seat fees to type data into a system that never acts on it. The CRM only knows what someone remembered to enter.</p>
+        <ul class="checklist">
+          <li data-i18n="shift.c1l1">Leads cool off while humans catch up</li>
+          <li data-i18n="shift.c1l2">Evenings lost to manual data entry</li>
+          <li data-i18n="shift.c1l3">Knowledge walks out with every resignation</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tab-pane" id="shift-auto">
+      <div class="panel" style="max-width:760px;margin:0 auto">
+        <p class="muted" data-i18n="shift.c2p">Brittle Zapier/Make flows push data A→B. They break on a field change, fail silently, and still can't hold a conversation or make a judgment call.</p>
+        <ul class="checklist">
+          <li data-i18n="shift.c2l1">Breaks the moment a field changes</li>
+          <li data-i18n="shift.c2l2">Fails silently — you find out from customers</li>
+          <li data-i18n="shift.c2l3">No judgment: every edge case still lands on you</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tab-pane active" id="shift-agent">
+      <div class="panel bright" style="max-width:760px;margin:0 auto">
+        <p class="muted" data-i18n="shift.c3p">A custom CRM where AI agents qualify, converse, update, draft, and escalate — end to end, with guardrails and human-in-the-loop where it matters.</p>
+        <ul class="checklist">
+          <li data-i18n="shift.c3l1">Agents act on data the moment it lands</li>
+          <li data-i18n="shift.c3l2">Guardrails + one-tap approvals on anything sensitive</li>
+          <li data-i18n="shift.c3l3">Every action logged in a full audit trail</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary js-book" style="margin-top:20px" data-i18n="shift.c3cta">See it on your workflows →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THREE PILLARS ================= -->
+<section class="section" style="padding-top:30px">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="pillars.kicker">What we build</span>
+      <h2 data-i18n="pillars.h2">Three things, built to work as one.</h2>
+      <p class="lead" data-i18n="pillars.lead">A CRM tailored to how you actually operate, an autonomous agent layer that runs on top of it, and a roster of digital employees you can mix to match your business.</p>
+    </div>
+
+    <div class="grid" style="gap:22px">
+
+      <!-- Pillar 1: CRM -->
+      <div class="panel split reveal">
+        <div>
+          <span class="kicker plain">01 — <span data-i18n="p1.tag">Foundation</span></span>
+          <h3 style="font-size:1.7rem;margin-bottom:12px" data-i18n="p1.h">Custom-built CRM for SMEs &amp; mid-size companies</h3>
+          <p class="muted" data-i18n="p1.p">No forcing your business into someone else's rigid SaaS. We design the pipelines, fields, automations, and dashboards around your real workflow — sales, service, operations, billing — and you own the whole thing.</p>
+          <ul class="checklist">
+            <li data-i18n="p1.l1">Modelled on your pipeline, not a generic template</li>
+            <li data-i18n="p1.l2">Self-hosted or private cloud — your data stays yours</li>
+            <li data-i18n="p1.l3">Connects to the tools you already run</li>
+          </ul>
+          <a href="crm.html" class="btn btn-ghost" style="margin-top:22px" data-i18n="p1.cta">Explore the CRM →</a>
+        </div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="p1.mock.t">YOUR-CRM.COM · LIVE PIPELINE</span></div>
+          <div class="mock-body">
+            <div class="mock-row">🟢 <span data-i18n="p1.mock.1">New lead — Mahmoud Trading Sdn Bhd</span><span class="st" data-i18n="p1.mock.1s">Enriched &amp; scored</span></div>
+            <div class="mock-row">💬 <span data-i18n="p1.mock.2">Qualified — follow-up drafted</span><span class="st" data-i18n="p1.mock.2s">In 4 min</span></div>
+            <div class="mock-row">📅 <span data-i18n="p1.mock.3">Meeting booked — calendar synced</span><span class="st b" data-i18n="p1.mock.3s">Auto</span></div>
+            <div class="mock-row">🏆 <span data-i18n="p1.mock.4">Won — invoice &amp; onboarding triggered</span><span class="st" data-i18n="p1.mock.4s">No human input</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pillar 2: Agent layer -->
+      <div class="panel split rev reveal">
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="p2.mock.t">AGENT LOOP · RUNNING</span></div>
+          <div class="mock-body">
+            <div class="mock-row">👁️ <span data-i18n="p2.mock.1"><strong>Perceive</strong> — reads the live CRM record</span><span class="st b">24/7</span></div>
+            <div class="mock-row">🧠 <span data-i18n="p2.mock.2"><strong>Reason</strong> — picks the next best action</span><span class="st b">LLM</span></div>
+            <div class="mock-row">⚡ <span data-i18n="p2.mock.3"><strong>Act</strong> — drafts, sends, books, updates</span><span class="st" data-i18n="p2.mock.3s">Guardrailed</span></div>
+            <div class="mock-row">📝 <span data-i18n="p2.mock.4"><strong>Report</strong> — full audit log, approvals queued</span><span class="st" data-i18n="p2.mock.4s">Human-in-loop</span></div>
+          </div>
+        </div>
+        <div>
+          <span class="kicker plain">02 — <span data-i18n="p2.tag">Intelligence</span></span>
+          <h3 style="font-size:1.7rem;margin-bottom:12px" data-i18n="p2.h">Fully integrated autonomous AI agents</h3>
+          <p class="muted" data-i18n="p2.p">Agents aren't chatbots bolted on the side. They live inside your CRM with their own credentials and permissions, running a continuous perceive → reason → act → report loop. Risky actions pause for your one-tap approval.</p>
+          <ul class="checklist">
+            <li data-i18n="p2.l1">Native access to records, calendars, inboxes and phones</li>
+            <li data-i18n="p2.l2">Every action logged with a full audit trail</li>
+            <li data-i18n="p2.l3">Human-in-the-loop on anything sensitive</li>
+          </ul>
+          <a href="how-it-works.html" class="btn btn-ghost" style="margin-top:22px" data-i18n="p2.cta">See how it works →</a>
+        </div>
+      </div>
+
+      <!-- Pillar 3: Roster -->
+      <div class="panel split reveal">
+        <div>
+          <span class="kicker plain">03 — <span data-i18n="p3.tag">Workforce</span></span>
+          <h3 style="font-size:1.7rem;margin-bottom:12px" data-i18n="p3.h">Prebuilt &amp; custom agents for every role</h3>
+          <p class="muted" data-i18n="p3.p">Eight named specialists — sales, support, email, reception and more — ready to deploy in days. Need something they don't cover? We author custom agents with bespoke skills for your exact tools and processes.</p>
+          <ul class="checklist">
+            <li data-i18n="p3.l1">Pick one, three, or the whole team</li>
+            <li data-i18n="p3.l2">Each agent has a name, a job description, and KPIs</li>
+            <li data-i18n="p3.l3">Custom agents built for anything you can describe</li>
+          </ul>
+          <a href="agents.html" class="btn btn-ghost" style="margin-top:22px" data-i18n="p3.cta">Meet the team →</a>
+        </div>
+        <div class="grid grid-2" style="gap:12px">
+          <div class="card" style="padding:18px"><div style="font-size:1.5rem">💰</div><strong style="color:var(--text)">Zayn</strong><p style="font-size:.82rem" data-i18n="p3.a1">Sales</p></div>
+          <div class="card" style="padding:18px"><div style="font-size:1.5rem">📞</div><strong style="color:var(--text)">Nadia</strong><p style="font-size:.82rem" data-i18n="p3.a2">Reception</p></div>
+          <div class="card" style="padding:18px"><div style="font-size:1.5rem">🛡️</div><strong style="color:var(--text)">Sofia</strong><p style="font-size:.82rem" data-i18n="p3.a3">Support</p></div>
+          <div class="card" style="padding:18px"><div style="font-size:1.5rem">✉️</div><strong style="color:var(--text)">Elias</strong><p style="font-size:.82rem" data-i18n="p3.a4">Email</p></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= AGENT VS HIRE ================= -->
+<section class="section" style="background:var(--bg-soft);border-block:1px solid var(--border)">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="vs.kicker">Why an agent</span>
+      <h2 data-i18n="vs.h2">What you get when the new hire <span class="accent">is software.</span></h2>
+      <p class="lead center" data-i18n="vs.lead">An agent doesn't replace your judgment or your relationships. It replaces the repetitive 80% of a role — at a fraction of the cost, without sick days, and with perfect memory.</p>
+    </div>
+    <div class="table-wrap reveal">
+      <table class="cmp-table">
+        <thead><tr><th></th><th data-i18n="vs.t.c1">Human hire</th><th class="hl">WeBuildAI Agent</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="vs.r1.0">Availability</td><td data-i18n="vs.r1.1">~40 hrs/week, holidays, sick days</td><td class="hl" data-i18n="vs.r1.2">24/7/365 — answers at 3 a.m.</td></tr>
+          <tr><td data-i18n="vs.r2.0">Cost</td><td data-i18n="vs.r2.1">Salary + benefits + onboarding + churn</td><td class="hl" data-i18n="vs.r2.2">A flat monthly fraction of one salary</td></tr>
+          <tr><td data-i18n="vs.r3.0">Response time</td><td data-i18n="vs.r3.1">Hours to days</td><td class="hl" data-i18n="vs.r3.2">Under 5 minutes, every time</td></tr>
+          <tr><td data-i18n="vs.r4.0">Consistency</td><td data-i18n="vs.r4.1">Varies with mood, workload, turnover</td><td class="hl" data-i18n="vs.r4.2">Same process, perfectly logged, every time</td></tr>
+          <tr><td data-i18n="vs.r5.0">Memory</td><td data-i18n="vs.r5.1">Forgets, leaves, takes knowledge along</td><td class="hl" data-i18n="vs.r5.2">Perfect recall of every record &amp; interaction</td></tr>
+          <tr><td data-i18n="vs.r6.0">Scaling</td><td data-i18n="vs.r6.1">Months to recruit and train</td><td class="hl" data-i18n="vs.r6.2">Clone in minutes when volume doubles</td></tr>
+          <tr><td data-i18n="vs.r7.0">Oversight</td><td data-i18n="vs.r7.1">Performance reviews, management overhead</td><td class="hl" data-i18n="vs.r7.2">Full audit log + approvals on sensitive actions</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="center" style="margin-top:26px"><span data-i18n="vs.tease">Curious what that's worth for your team?</span> <a href="pricing.html#roi" style="color:var(--accent);font-weight:600" data-i18n="vs.teasecta">Calculate your saving →</a></p>
+    <p class="center" style="margin-top:16px"><a href="agents.html" class="btn btn-primary" data-i18n="vs.cta">See every agent's job description →</a></p>
+  </div>
+</section>
+
+<!-- ================= AGENT GRID TEASER ================= -->
+<section class="section">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="team.kicker">Your digital team</span>
+      <h2 data-i18n="team.h2">Eight agents. Each with a name and a job.</h2>
+      <p class="lead center" data-i18n="team.lead">Choose one with Plus, three with Pro, or the whole team on a tailored plan. Every one of them works inside your custom CRM.</p>
+    </div>
+    <div class="grid grid-4">
+      <a class="agent-card reveal" href="agents-zayn.html" data-agent="zayn"><div class="agent-avatar">💰<span class="live"></span></div><div class="role" data-i18n="team.a1.r">Sales</div><h3>Zayn</h3><p data-i18n="team.a1.p">Follows up, books calls, and keeps revenue moving.</p><span class="more" data-i18n="team.a1.m">Quick view</span></a>
+      <a class="agent-card reveal d1" href="agents-maria.html" data-agent="maria"><div class="agent-avatar">✨<span class="live"></span></div><div class="role" data-i18n="team.a2.r">Marketing</div><h3>Maria</h3><p data-i18n="team.a2.p">Campaigns, content, and nurture that feed the pipeline.</p><span class="more" data-i18n="team.a2.m">Quick view</span></a>
+      <a class="agent-card reveal d2" href="agents-layla.html" data-agent="layla"><div class="agent-avatar">🧭<span class="live"></span></div><div class="role" data-i18n="team.a3.r">Lead Generation</div><h3>Layla</h3><p data-i18n="team.a3.p">Finds, enriches, and qualifies your next customers.</p><span class="more" data-i18n="team.a3.m">Quick view</span></a>
+      <a class="agent-card reveal d3" href="agents-elias.html" data-agent="elias"><div class="agent-avatar">✉️<span class="live"></span></div><div class="role" data-i18n="team.a4.r">Email</div><h3>Elias</h3><p data-i18n="team.a4.p">Triages the inbox and drafts replies in your voice.</p><span class="more" data-i18n="team.a4.m">Quick view</span></a>
+      <a class="agent-card reveal" href="agents-sofia.html" data-agent="sofia"><div class="agent-avatar">🛡️<span class="live"></span></div><div class="role" data-i18n="team.a5.r">Customer Support</div><h3>Sofia</h3><p data-i18n="team.a5.p">The friendly first responder — resolves, escalates, logs.</p><span class="more" data-i18n="team.a5.m">Quick view</span></a>
+      <a class="agent-card reveal d1" href="agents-adam.html" data-agent="adam"><div class="agent-avatar">🗂️<span class="live"></span></div><div class="role" data-i18n="team.a6.r">Operations</div><h3>Adam</h3><p data-i18n="team.a6.p">Chases tasks, updates status, writes the weekly report.</p><span class="more" data-i18n="team.a6.m">Quick view</span></a>
+      <a class="agent-card reveal d2" href="agents-theo.html" data-agent="theo"><div class="agent-avatar">📄<span class="live"></span></div><div class="role" data-i18n="team.a7.r">Docs &amp; Billing</div><h3>Theo</h3><p data-i18n="team.a7.p">Drafts contracts and invoices, checks them, files them.</p><span class="more" data-i18n="team.a7.m">Quick view</span></a>
+      <a class="agent-card reveal d3" href="agents-nadia.html" data-agent="nadia"><div class="agent-avatar">📞<span class="live"></span></div><div class="role" data-i18n="team.a8.r">Receptionist</div><h3>Nadia</h3><p data-i18n="team.a8.p">Answers every call, books meetings, routes the urgent.</p><span class="more" data-i18n="team.a8.m">Quick view</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AGENT QUICK-VIEW MODAL ================= -->
+<div class="wb-overlay" id="agent-qv">
+  <div class="wb-modal" role="dialog" aria-modal="true" style="max-width:480px">
+    <button class="wb-close" aria-label="Close">✕</button>
+    <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px">
+      <div class="qv-emoji" style="font-size:2.4rem;line-height:1"></div>
+      <div><h3 class="qv-name" style="margin:0"></h3><p class="qv-role sub" style="margin:0"></p></div>
+    </div>
+    <ul class="checklist qv-bullets" style="margin-bottom:22px"></ul>
+    <div class="pill-row">
+      <a class="btn btn-primary qv-profile" href="#" data-i18n="qv.profile">Full profile →</a>
+      <a class="btn btn-ghost js-book qv-book" href="contact.html" data-i18n="qv.book">Book a call</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SECONDARY SERVICES ================= -->
+<section class="section" style="padding-top:30px">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="svc.kicker">Beyond the core</span>
+      <h2 data-i18n="svc.h2">The engineering practice around the build.</h2>
+      <p class="lead" data-i18n="svc.lead">The CRM and the agents are the core. Around them sits a full engineering practice — OpenClaw customisation, hybrid architectures, secure deployment, and marketing AI.</p>
+    </div>
+    <div class="grid grid-3">
+      <a class="card glow reveal" href="services.html#openclaw"><div class="ico">🧩</div><h3 data-i18n="svc.c1h">Custom OpenClaw skills</h3><p data-i18n="svc.c1p">Bespoke TypeScript &amp; Go skills that give your agents control over your specific internal tools.</p></a>
+      <a class="card glow reveal d1" href="services.html#hybrid"><div class="ico">🔗</div><h3 data-i18n="svc.c2h">Hybrid architectures</h3><p data-i18n="svc.c2p">n8n for deterministic logic, OpenClaw for judgment — multi-agent swarms with self-recovery.</p></a>
+      <a class="card glow reveal d2" href="services.html#setup"><div class="ico">🛰️</div><h3 data-i18n="svc.c3h">Remote &amp; on-site setup</h3><p data-i18n="svc.c3p">Deployment, configuration and team enablement — remote, or in person across SEA &amp; Australia.</p></a>
+      <a class="card glow reveal" href="services.html#marketing"><div class="ico">📣</div><h3 data-i18n="svc.c4h">Marketing AI services</h3><p data-i18n="svc.c4p">Lead-nurture sequences, outreach agents and content engines wired straight into your funnel.</p></a>
+      <a class="card glow reveal d1" href="services.html#cage"><div class="ico">🛡️</div><h3 data-i18n="svc.c5h">Secure deployment — "the cage"</h3><p data-i18n="svc.c5p">Self-hosted, sovereign setups. Your intelligence stays on your hardware, not a third-party cloud.</p></a>
+      <a class="card glow reveal d2" href="services.html#retainer"><div class="ico">🔧</div><h3 data-i18n="svc.c6h">Maintenance retainer</h3><p data-i18n="svc.c6p">APIs change and models update — we keep everything secure, current, and improving.</p></a>
+    </div>
+    <p style="margin-top:26px"><a href="services.html" class="btn btn-ghost" data-i18n="svc.cta">All services →</a></p>
+  </div>
+</section>
+
+<!-- ================= PROOF / NUMBERS ================= -->
+<section class="section" style="background:var(--bg-soft);border-block:1px solid var(--border)">
+  <div class="container">
+    <div class="split">
+      <div class="reveal">
+        <span class="kicker plain" data-i18n="proof.kicker">In practice</span>
+        <h2 data-i18n="proof.h2">What this looks like in a real business.</h2>
+        <p class="lead" data-i18n="proof.lead">A trades company wired Nadia (reception) and Zayn (sales) into their custom CRM. Every missed call became a logged lead with a drafted follow-up — before the owner even saw the notification.</p>
+        <a href="case-studies.html" class="btn btn-ghost" style="margin-top:10px" data-i18n="proof.cta">Read the case studies →</a>
+      </div>
+      <div class="grid grid-2 reveal d1">
+        <div class="card center"><div class="num-xl" data-num="0">0</div><p style="margin-top:8px" data-i18n="proof.n1">Missed calls unanswered</p></div>
+        <div class="card center"><div class="num-xl" data-num="38%">38%</div><p style="margin-top:8px" data-i18n="proof.n2">More booked jobs in 90 days</p></div>
+        <div class="card center"><div class="num-xl" data-num="22h">22h</div><p style="margin-top:8px" data-i18n="proof.n3">Admin hours saved weekly</p></div>
+        <div class="card center"><div class="num-xl" data-num="5min">5min</div><p style="margin-top:8px" data-i18n="proof.n4">Median first response</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ TEASER ================= -->
+<section class="section">
+  <div class="container" style="max-width:860px">
+    <div class="sec-head center reveal">
+      <span class="kicker plain">FAQ</span>
+      <h2 data-i18n="faq.h2">Questions owners ask first.</h2>
+    </div>
+    <div class="acc reveal">
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="faq.q1">Will agents make mistakes with my customers?</button>
+        <div class="acc-a"><p data-i18n="faq.a1">Sensitive actions — sending money, emailing VIPs, anything irreversible — are drafted and wait for your one-tap approval. Guardrails and a full audit log are built into every deployment.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="faq.q2">Do I need a technical team to run this?</button>
+        <div class="acc-a"><p data-i18n="faq.a2">No. We document everything in plain language and train your team until the system is truly theirs. An optional retainer covers anything technical after handover.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="faq.q3">Who owns the system and the data?</button>
+        <div class="acc-a"><p data-i18n="faq.a3">You do — outright. Source, infrastructure, documentation. Self-hosted or private cloud, your data never sits in someone else's SaaS. No per-seat tax, no vendor lock-in.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="faq.q4">How fast can we go live?</button>
+        <div class="acc-a"><p data-i18n="faq.a4">A prebuilt agent inside a scoped CRM typically goes live in days, not months. Full custom builds depend on scope — we give you a concrete timeline on the discovery call.</p></div>
+      </div>
+    </div>
+    <p class="center" style="margin-top:24px"><a href="faq.html" class="btn btn-ghost" data-i18n="faq.cta">All questions →</a></p>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="kicker plain" data-i18n="cta.kicker">Get started</span>
+      <h2 data-i18n="cta.h2">Bring your messiest process.</h2>
+      <p class="lead" data-i18n="cta.lead">A 45-minute, no-pressure call. We map your workflows, tell you honestly where agents fit — and where they don't — and give you a clear recommendation.</p>
+      <div class="pill-row" style="justify-content:center">
+        <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="cta.b1">Book a Discovery Call</a>
+        <a href="pricing.html" class="btn btn-ghost btn-lg" data-i18n="cta.b2">Build your plan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+        <p data-i18n="ft.blurb">Custom CRM systems run by autonomous AI agents. Built, deployed, and handed over — systems you own forever.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.product">Product</h4>
+        <a href="crm.html" data-i18n="ft.crm">CRM Platform</a>
+        <a href="agents.html" data-i18n="ft.agents">AI Agents</a>
+        <a href="how-it-works.html" data-i18n="ft.how">How It Works</a>
+        <a href="pricing.html" data-i18n="ft.pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.agentscol">Agents</h4>
+        <a href="agents-zayn.html">Zayn · <span data-i18n="ft.a1">Sales</span></a>
+        <a href="agents-nadia.html">Nadia · <span data-i18n="ft.a2">Reception</span></a>
+        <a href="agents-sofia.html">Sofia · <span data-i18n="ft.a3">Support</span></a>
+        <a href="agents-layla.html">Layla · <span data-i18n="ft.a4">Leads</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.company">Company</h4>
+        <a href="about.html" data-i18n="ft.about">About</a>
+        <a href="industries.html" data-i18n="ft.industries">Industries</a>
+        <a href="case-studies.html" data-i18n="ft.cases">Case Studies</a>
+        <a href="contact.html" data-i18n="ft.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.resources">Resources</h4>
+        <a href="services.html" data-i18n="ft.services">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="imprint.html" data-i18n="ft.imprint">Imprint</a>
+        <a href="privacy.html" data-i18n="ft.privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="ft.copy">© 2026 WeBuild Agency. All rights reserved.</span>
+      <span class="loc">SYDNEY, AUSTRALIA · KUALA LUMPUR, MALAYSIA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.I18N = {
+ms: {
+  "nav.crm":"Platform CRM","nav.agents":"Ejen AI","nav.how":"Cara Ia Berfungsi","nav.services":"Perkhidmatan","nav.pricing":"Harga","nav.company":"Syarikat","nav.industries":"Industri","nav.cases":"Kajian Kes","nav.about":"Tentang Kami","nav.faq":"Soalan Lazim","nav.contact":"Hubungi","nav.book":"Tempah Panggilan →",
+  "nav.crm.m":"Platform CRM","nav.agents.m":"Ejen AI","nav.how.m":"Cara Ia Berfungsi","nav.services.m":"Perkhidmatan","nav.pricing.m":"Harga","nav.industries.m":"Industri","nav.cases.m":"Kajian Kes","nav.about.m":"Tentang Kami","nav.faq.m":"Soalan Lazim","nav.contact.m":"Hubungi","nav.lang.m":"Bahasa",
+  "hero.kicker":"CRM Tersuai · Ejen AI Autonomi",
+  "hero.h1":"CRM anda, dikendalikan oleh<br><span class=\"accent\">tenaga kerja AI tanpa henti.</span>",
+  "hero.lead":"Kami membina sistem CRM tersuai untuk PKS dan syarikat bersaiz sederhana — kemudian memasang ejen AI autonomi yang menangkap petunjuk, mengemas kini rekod, membuat susulan, dan melengkapkan kitaran sepanjang masa. Anda memiliki sistemnya. Ejen yang melakukan kerjanya.",
+  "hero.cta1":"Tempah Panggilan Penemuan","hero.cta2":"Lihat Cara CRM Berfungsi",
+  "hero.note":"Tiada penyumberan luar · Tiada pemaju junior · Sistem milik anda selamanya",
+  "stat.1":"Jam dijimatkan / minggu","stat.2":"Masa operasi ejen","stat.3":"Purata ROI","stat.4":"Purata masa respons","stat.5":"Pemilikan sistem",
+  "shift.kicker":"Anjakan",
+  "shift.h2":"Perisian yang menyimpan data anda adalah perkara asas.<br>Perisian yang <span class=\"accent\">bertindak ke atasnya</span> adalah kelebihan.",
+  "shift.lead":"Kebanyakan CRM hanyalah kabinet fail — menunggu manusia menaip. Kami menyediakan CRM di mana ejen autonomi hidup di dalam data: membacanya, menaakulnya, dan mengambil tindakan seterusnya tanpa diminta.",
+  "shift.t1":"🗂️ Cara lama","shift.t2":"⚙️ Cara automasi","shift.t3":"🤖 Cara agentik",
+  "shift.c1p":"Pasukan membayar yuran bulanan untuk menaip data ke dalam sistem yang tidak pernah bertindak. CRM hanya tahu apa yang seseorang ingat untuk masukkan.",
+  "shift.c1l1":"Petunjuk menjadi sejuk sementara manusia mengejar","shift.c1l2":"Malam hilang untuk kemasukan data manual","shift.c1l3":"Pengetahuan hilang dengan setiap perletakan jawatan",
+  "shift.c2p":"Aliran Zapier/Make yang rapuh menolak data A→B. Ia rosak apabila medan berubah, gagal secara senyap, dan masih tidak boleh berbual atau membuat pertimbangan.",
+  "shift.c2l1":"Rosak sebaik sahaja medan berubah","shift.c2l2":"Gagal secara senyap — anda tahu daripada pelanggan","shift.c2l3":"Tiada pertimbangan: setiap kes pinggir kembali kepada anda",
+  "shift.c3p":"CRM tersuai di mana ejen AI melayakkan, berbual, mengemas kini, mendraf, dan mengeskalasi — hujung ke hujung, dengan kawalan dan manusia-dalam-gelung di tempat yang penting.",
+  "shift.c3l1":"Ejen bertindak sebaik sahaja data tiba","shift.c3l2":"Kawalan + kelulusan satu sentuhan untuk yang sensitif","shift.c3l3":"Setiap tindakan direkod dalam jejak audit penuh",
+  "shift.c3cta":"Lihat pada aliran kerja anda →",
+  "pillars.kicker":"Apa yang kami bina","pillars.h2":"Tiga perkara, dibina untuk berfungsi sebagai satu.",
+  "pillars.lead":"CRM yang disesuaikan dengan cara anda beroperasi, lapisan ejen autonomi yang berjalan di atasnya, dan barisan pekerja digital yang boleh anda gabungkan mengikut perniagaan anda.",
+  "p1.tag":"Asas","p1.h":"CRM dibina khas untuk PKS &amp; syarikat sederhana",
+  "p1.p":"Tiada lagi memaksa perniagaan anda ke dalam SaaS kaku orang lain. Kami mereka bentuk saluran, medan, automasi dan papan pemuka mengikut aliran kerja sebenar anda — jualan, perkhidmatan, operasi, pengebilan — dan anda memiliki semuanya.",
+  "p1.l1":"Dimodelkan pada saluran anda, bukan templat generik","p1.l2":"Dihos sendiri atau awan peribadi — data anda kekal milik anda","p1.l3":"Bersambung dengan alat yang anda sudah gunakan","p1.cta":"Terokai CRM →",
+  "p1.mock.t":"CRM-ANDA.COM · SALURAN LANGSUNG","p1.mock.1":"Petunjuk baharu — Mahmoud Trading Sdn Bhd","p1.mock.1s":"Diperkaya &amp; diskor","p1.mock.2":"Layak — susulan didraf","p1.mock.2s":"Dalam 4 min","p1.mock.3":"Mesyuarat ditempah — kalendar disegerak","p1.mock.3s":"Auto","p1.mock.4":"Menang — invois &amp; onboarding dicetus","p1.mock.4s":"Tanpa input manusia",
+  "p2.tag":"Kecerdasan","p2.h":"Ejen AI autonomi bersepadu sepenuhnya",
+  "p2.p":"Ejen bukan chatbot yang ditampal di tepi. Mereka hidup di dalam CRM anda dengan kelayakan dan kebenaran tersendiri, menjalankan gelung berterusan: melihat → menaakul → bertindak → melapor. Tindakan berisiko menunggu kelulusan satu sentuhan anda.",
+  "p2.l1":"Akses asli kepada rekod, kalendar, peti masuk dan telefon","p2.l2":"Setiap tindakan direkod dengan jejak audit penuh","p2.l3":"Manusia-dalam-gelung untuk apa-apa yang sensitif","p2.cta":"Lihat cara ia berfungsi →",
+  "p2.mock.t":"GELUNG EJEN · BERJALAN","p2.mock.1":"<strong>Melihat</strong> — membaca rekod CRM langsung","p2.mock.2":"<strong>Menaakul</strong> — memilih tindakan terbaik seterusnya","p2.mock.3":"<strong>Bertindak</strong> — mendraf, menghantar, menempah, mengemas kini","p2.mock.3s":"Terkawal","p2.mock.4":"<strong>Melapor</strong> — log audit penuh, kelulusan menunggu","p2.mock.4s":"Manusia-dalam-gelung",
+  "p3.tag":"Tenaga kerja","p3.h":"Ejen prabina &amp; tersuai untuk setiap peranan",
+  "p3.p":"Lapan pakar bernama — jualan, sokongan, e-mel, penyambut tetamu dan banyak lagi — sedia digunakan dalam beberapa hari. Perlukan sesuatu yang tidak diliputi? Kami membina ejen tersuai dengan kemahiran khusus untuk alat dan proses anda.",
+  "p3.l1":"Pilih satu, tiga, atau seluruh pasukan","p3.l2":"Setiap ejen ada nama, huraian kerja, dan KPI","p3.l3":"Ejen tersuai dibina untuk apa sahaja yang anda boleh huraikan","p3.cta":"Temui pasukan →",
+  "p3.a1":"Jualan","p3.a2":"Penyambut","p3.a3":"Sokongan","p3.a4":"E-mel",
+  "vs.kicker":"Mengapa ejen","vs.h2":"Apa yang anda dapat apabila pekerja baharu <span class=\"accent\">adalah perisian.</span>",
+  "vs.lead":"Ejen tidak menggantikan pertimbangan atau hubungan anda. Ia menggantikan 80% kerja berulang sesuatu peranan — pada sebahagian kecil kos, tanpa cuti sakit, dan dengan ingatan sempurna.",
+  "vs.t.c1":"Pekerja manusia",
+  "vs.r1.0":"Ketersediaan","vs.r1.1":"~40 jam/minggu, cuti, sakit","vs.r1.2":"24/7/365 — menjawab pada 3 pagi",
+  "vs.r2.0":"Kos","vs.r2.1":"Gaji + faedah + onboarding + pusing ganti","vs.r2.2":"Yuran bulanan tetap, sebahagian kecil satu gaji",
+  "vs.r3.0":"Masa respons","vs.r3.1":"Berjam-jam hingga berhari-hari","vs.r3.2":"Bawah 5 minit, setiap kali",
+  "vs.r4.0":"Konsistensi","vs.r4.1":"Berubah ikut mood, beban kerja, pusing ganti","vs.r4.2":"Proses sama, direkod sempurna, setiap kali",
+  "vs.r5.0":"Ingatan","vs.r5.1":"Lupa, berhenti, bawa pengetahuan bersama","vs.r5.2":"Ingatan sempurna setiap rekod &amp; interaksi",
+  "vs.r6.0":"Penskalaan","vs.r6.1":"Berbulan-bulan untuk merekrut dan melatih","vs.r6.2":"Klon dalam beberapa minit apabila volum berganda",
+  "vs.r7.0":"Pengawasan","vs.r7.1":"Penilaian prestasi, overhed pengurusan","vs.r7.2":"Log audit penuh + kelulusan untuk tindakan sensitif",
+  "vs.tease":"Ingin tahu nilainya untuk pasukan anda?","vs.teasecta":"Kira penjimatan anda →",
+  "vs.cta":"Lihat huraian kerja setiap ejen →",
+  "team.kicker":"Pasukan digital anda","team.h2":"Lapan ejen. Setiap satu dengan nama dan tugas.",
+  "team.lead":"Pilih satu dengan Plus, tiga dengan Pro, atau seluruh pasukan dengan pelan tersuai. Setiap satu bekerja di dalam CRM tersuai anda.",
+  "team.a1.r":"Jualan","team.a1.p":"Membuat susulan, menempah panggilan, dan memastikan hasil terus bergerak.","team.a1.m":"Lihat pantas",
+  "team.a2.r":"Pemasaran","team.a2.p":"Kempen, kandungan, dan nurturan yang mengisi saluran.","team.a2.m":"Lihat pantas",
+  "team.a3.r":"Penjanaan Petunjuk","team.a3.p":"Mencari, memperkaya, dan melayakkan pelanggan anda yang seterusnya.","team.a3.m":"Lihat pantas",
+  "team.a4.r":"E-mel","team.a4.p":"Menyusun peti masuk dan mendraf balasan dengan gaya anda.","team.a4.m":"Lihat pantas",
+  "team.a5.r":"Sokongan Pelanggan","team.a5.p":"Responden pertama yang mesra — menyelesaikan, mengeskalasi, merekod.","team.a5.m":"Lihat pantas",
+  "team.a6.r":"Operasi","team.a6.p":"Mengejar tugasan, mengemas kini status, menulis laporan mingguan.","team.a6.m":"Lihat pantas",
+  "team.a7.r":"Dokumen &amp; Pengebilan","team.a7.p":"Mendraf kontrak dan invois, menyemaknya, memfailkannya.","team.a7.m":"Lihat pantas",
+  "team.a8.r":"Penyambut Tetamu","team.a8.p":"Menjawab setiap panggilan, menempah mesyuarat, menyalurkan yang segera.","team.a8.m":"Lihat pantas",
+  "qv.profile":"Profil penuh →","qv.book":"Tempah panggilan",
+  "svc.kicker":"Melangkaui teras","svc.h2":"Amalan kejuruteraan di sekeliling binaan.",
+  "svc.lead":"CRM dan ejen adalah teras. Di sekelilingnya terdapat amalan kejuruteraan penuh — penyesuaian OpenClaw, seni bina hibrid, penempatan selamat, dan AI pemasaran.",
+  "svc.c1h":"Kemahiran OpenClaw tersuai","svc.c1p":"Kemahiran TypeScript &amp; Go khusus yang memberi ejen anda kawalan ke atas alat dalaman anda.",
+  "svc.c2h":"Seni bina hibrid","svc.c2p":"n8n untuk logik deterministik, OpenClaw untuk pertimbangan — kawanan berbilang ejen dengan pemulihan sendiri.",
+  "svc.c3h":"Pemasangan jarak jauh &amp; di lokasi","svc.c3p":"Penempatan, konfigurasi dan latihan pasukan — jarak jauh, atau secara langsung di seluruh Asia Tenggara &amp; Australia.",
+  "svc.c4h":"Perkhidmatan AI pemasaran","svc.c4p":"Jujukan nurturan petunjuk, ejen jangkauan dan enjin kandungan terus ke dalam corong anda.",
+  "svc.c5h":"Penempatan selamat — \"sangkar\"","svc.c5p":"Pemasangan dihos sendiri dan berdaulat. Kecerdasan anda kekal pada perkakasan anda, bukan awan pihak ketiga.",
+  "svc.c6h":"Retainer penyelenggaraan","svc.c6p":"API berubah dan model dikemas kini — kami pastikan semuanya selamat, terkini, dan bertambah baik.",
+  "svc.cta":"Semua perkhidmatan →",
+  "proof.kicker":"Dalam praktik","proof.h2":"Beginilah rupanya dalam perniagaan sebenar.",
+  "proof.lead":"Sebuah syarikat tukang memasang Nadia (penyambut) dan Zayn (jualan) ke dalam CRM tersuai mereka. Setiap panggilan terlepas menjadi petunjuk berekod dengan susulan didraf — sebelum pemilik melihat notifikasi pun.",
+  "proof.cta":"Baca kajian kes →",
+  "proof.n1":"Panggilan terlepas tanpa jawapan","proof.n2":"Lebih banyak kerja ditempah dalam 90 hari","proof.n3":"Jam admin dijimatkan setiap minggu","proof.n4":"Respons pertama median",
+  "faq.h2":"Soalan yang pemilik tanya dahulu.",
+  "faq.q1":"Adakah ejen akan membuat kesilapan dengan pelanggan saya?",
+  "faq.a1":"Tindakan sensitif — menghantar wang, menge-mel VIP, apa-apa yang tidak boleh diundur — didraf dan menunggu kelulusan satu sentuhan anda. Kawalan dan log audit penuh dibina dalam setiap penempatan.",
+  "faq.q2":"Adakah saya perlukan pasukan teknikal untuk menjalankannya?",
+  "faq.a2":"Tidak. Kami mendokumentasikan segalanya dalam bahasa mudah dan melatih pasukan anda sehingga sistem itu benar-benar milik mereka. Retainer pilihan meliputi apa-apa yang teknikal selepas penyerahan.",
+  "faq.q3":"Siapa yang memiliki sistem dan data?",
+  "faq.a3":"Anda — sepenuhnya. Kod sumber, infrastruktur, dokumentasi. Dihos sendiri atau awan peribadi, data anda tidak pernah berada dalam SaaS orang lain. Tiada cukai per kerusi, tiada penguncian vendor.",
+  "faq.q4":"Berapa pantas kami boleh beroperasi?",
+  "faq.a4":"Ejen prabina dalam CRM berskop biasanya beroperasi dalam beberapa hari, bukan bulan. Binaan tersuai penuh bergantung pada skop — kami beri garis masa konkrit dalam panggilan penemuan.",
+  "faq.cta":"Semua soalan →",
+  "cta.kicker":"Mula sekarang","cta.h2":"Bawa proses anda yang paling bercelaru.",
+  "cta.lead":"Panggilan 45 minit tanpa tekanan. Kami memetakan aliran kerja anda, memberitahu dengan jujur di mana ejen sesuai — dan di mana tidak — serta memberi cadangan yang jelas.",
+  "cta.b1":"Tempah Panggilan Penemuan","cta.b2":"Bina pelan anda",
+  "ft.blurb":"Sistem CRM tersuai yang dikendalikan oleh ejen AI autonomi. Dibina, ditempatkan, dan diserahkan — sistem milik anda selamanya.",
+  "ft.product":"Produk","ft.crm":"Platform CRM","ft.agents":"Ejen AI","ft.how":"Cara Ia Berfungsi","ft.pricing":"Harga",
+  "ft.agentscol":"Ejen","ft.a1":"Jualan","ft.a2":"Penyambut","ft.a3":"Sokongan","ft.a4":"Petunjuk",
+  "ft.company":"Syarikat","ft.about":"Tentang Kami","ft.industries":"Industri","ft.cases":"Kajian Kes","ft.contact":"Hubungi",
+  "ft.resources":"Sumber","ft.services":"Perkhidmatan","ft.imprint":"Imprin","ft.privacy":"Privasi",
+  "ft.copy":"© 2026 WeBuild Agency. Hak cipta terpelihara."
+},
+de: {
+  "nav.crm":"CRM-Plattform","nav.agents":"KI-Agenten","nav.how":"So funktioniert's","nav.services":"Leistungen","nav.pricing":"Preise","nav.company":"Unternehmen","nav.industries":"Branchen","nav.cases":"Fallstudien","nav.about":"Über uns","nav.faq":"FAQ","nav.contact":"Kontakt","nav.book":"Gespräch buchen →",
+  "nav.crm.m":"CRM-Plattform","nav.agents.m":"KI-Agenten","nav.how.m":"So funktioniert's","nav.services.m":"Leistungen","nav.pricing.m":"Preise","nav.industries.m":"Branchen","nav.cases.m":"Fallstudien","nav.about.m":"Über uns","nav.faq.m":"FAQ","nav.contact.m":"Kontakt","nav.lang.m":"Sprache",
+  "hero.kicker":"Individuelles CRM · Autonome KI-Agenten",
+  "hero.h1":"Ihr CRM, betrieben von einer<br><span class=\"accent\">unermüdlichen KI-Belegschaft.</span>",
+  "hero.lead":"Wir bauen individuelle CRM-Systeme für KMU und mittelständische Unternehmen — und integrieren autonome KI-Agenten, die Leads erfassen, Datensätze pflegen, nachfassen und rund um die Uhr den Kreislauf schließen. Das System gehört Ihnen. Die Agenten erledigen die Arbeit.",
+  "hero.cta1":"Erstgespräch buchen","hero.cta2":"So funktioniert das CRM",
+  "hero.note":"Kein Outsourcing · Keine Junior-Entwickler · Systeme, die Ihnen für immer gehören",
+  "stat.1":"Gesparte Stunden / Woche","stat.2":"Agenten-Verfügbarkeit","stat.3":"Durchschnittlicher ROI","stat.4":"Ø Reaktionszeit","stat.5":"System-Eigentum",
+  "shift.kicker":"Der Wandel",
+  "shift.h2":"Software, die Ihre Daten speichert, ist Standard.<br>Software, die <span class=\"accent\">darauf handelt</span>, ist der Vorsprung.",
+  "shift.lead":"Die meisten CRMs sind Aktenschränke — sie warten darauf, dass ein Mensch tippt. Wir liefern ein CRM, in dem autonome Agenten in den Daten leben: Sie lesen, denken mit und führen den nächsten Schritt aus, ohne gefragt zu werden.",
+  "shift.t1":"🗂️ Der alte Weg","shift.t2":"⚙️ Der Automatisierungs-Weg","shift.t3":"🤖 Der agentische Weg",
+  "shift.c1p":"Ein Team zahlt monatliche Lizenzgebühren, um Daten in ein System zu tippen, das nie darauf handelt. Das CRM weiß nur, was jemand eingetragen hat.",
+  "shift.c1l1":"Leads kühlen ab, während Menschen hinterherkommen","shift.c1l2":"Abende gehen für manuelle Dateneingabe verloren","shift.c1l3":"Wissen geht mit jeder Kündigung verloren",
+  "shift.c2p":"Fragile Zapier/Make-Flows schieben Daten von A nach B. Sie brechen bei jeder Feldänderung, scheitern lautlos und können weder ein Gespräch führen noch Urteilsvermögen zeigen.",
+  "shift.c2l1":"Bricht, sobald sich ein Feld ändert","shift.c2l2":"Scheitert lautlos — Sie erfahren es von Kunden","shift.c2l3":"Kein Urteilsvermögen: jeder Sonderfall landet bei Ihnen",
+  "shift.c3p":"Ein individuelles CRM, in dem KI-Agenten qualifizieren, kommunizieren, aktualisieren, entwerfen und eskalieren — Ende zu Ende, mit Leitplanken und Human-in-the-Loop, wo es darauf ankommt.",
+  "shift.c3l1":"Agenten handeln, sobald Daten eintreffen","shift.c3l2":"Leitplanken + Ein-Klick-Freigaben bei allem Sensiblen","shift.c3l3":"Jede Aktion im vollständigen Audit-Trail protokolliert",
+  "shift.c3cta":"Auf Ihren Workflows ansehen →",
+  "pillars.kicker":"Was wir bauen","pillars.h2":"Drei Dinge, gebaut, um als eines zu funktionieren.",
+  "pillars.lead":"Ein CRM, zugeschnitten auf Ihre tatsächlichen Abläufe, eine autonome Agenten-Ebene darüber und ein Team digitaler Mitarbeiter, das Sie passend zu Ihrem Unternehmen zusammenstellen.",
+  "p1.tag":"Fundament","p1.h":"Individuelles CRM für KMU &amp; Mittelstand",
+  "p1.p":"Kein Zwängen Ihres Unternehmens in fremde, starre SaaS-Lösungen. Wir gestalten Pipelines, Felder, Automationen und Dashboards rund um Ihren echten Workflow — Vertrieb, Service, Betrieb, Abrechnung — und das Ganze gehört Ihnen.",
+  "p1.l1":"Modelliert nach Ihrer Pipeline, nicht nach einer Vorlage","p1.l2":"Self-hosted oder Private Cloud — Ihre Daten bleiben Ihre","p1.l3":"Verbindet sich mit den Tools, die Sie bereits nutzen","p1.cta":"CRM entdecken →",
+  "p1.mock.t":"IHR-CRM.COM · LIVE-PIPELINE","p1.mock.1":"Neuer Lead — Mahmoud Trading Sdn Bhd","p1.mock.1s":"Angereichert &amp; bewertet","p1.mock.2":"Qualifiziert — Follow-up entworfen","p1.mock.2s":"In 4 Min.","p1.mock.3":"Termin gebucht — Kalender synchronisiert","p1.mock.3s":"Auto","p1.mock.4":"Gewonnen — Rechnung &amp; Onboarding ausgelöst","p1.mock.4s":"Ohne menschliches Zutun",
+  "p2.tag":"Intelligenz","p2.h":"Vollständig integrierte autonome KI-Agenten",
+  "p2.p":"Agenten sind keine seitlich angeschraubten Chatbots. Sie leben in Ihrem CRM mit eigenen Zugängen und Berechtigungen und durchlaufen kontinuierlich: Wahrnehmen → Denken → Handeln → Berichten. Riskante Aktionen warten auf Ihre Ein-Klick-Freigabe.",
+  "p2.l1":"Nativer Zugriff auf Datensätze, Kalender, Postfächer und Telefonie","p2.l2":"Jede Aktion protokolliert, mit vollständigem Audit-Trail","p2.l3":"Human-in-the-Loop bei allem Sensiblen","p2.cta":"So funktioniert es →",
+  "p2.mock.t":"AGENTEN-LOOP · AKTIV","p2.mock.1":"<strong>Wahrnehmen</strong> — liest den Live-CRM-Datensatz","p2.mock.2":"<strong>Denken</strong> — wählt die nächstbeste Aktion","p2.mock.3":"<strong>Handeln</strong> — entwirft, sendet, bucht, aktualisiert","p2.mock.3s":"Mit Leitplanken","p2.mock.4":"<strong>Berichten</strong> — volles Audit-Log, Freigaben in Warteschlange","p2.mock.4s":"Human-in-the-Loop",
+  "p3.tag":"Belegschaft","p3.h":"Vorgefertigte &amp; maßgeschneiderte Agenten für jede Rolle",
+  "p3.p":"Acht benannte Spezialisten — Vertrieb, Support, E-Mail, Empfang und mehr — in Tagen einsatzbereit. Brauchen Sie etwas, das sie nicht abdecken? Wir entwickeln maßgeschneiderte Agenten mit speziellen Skills für Ihre Tools und Prozesse.",
+  "p3.l1":"Wählen Sie einen, drei oder das ganze Team","p3.l2":"Jeder Agent hat einen Namen, eine Stellenbeschreibung und KPIs","p3.l3":"Maßgeschneiderte Agenten für alles, was Sie beschreiben können","p3.cta":"Team kennenlernen →",
+  "p3.a1":"Vertrieb","p3.a2":"Empfang","p3.a3":"Support","p3.a4":"E-Mail",
+  "vs.kicker":"Warum ein Agent","vs.h2":"Was Sie bekommen, wenn die neue Arbeitskraft <span class=\"accent\">Software ist.</span>",
+  "vs.lead":"Ein Agent ersetzt weder Ihr Urteilsvermögen noch Ihre Beziehungen. Er ersetzt die repetitiven 80 % einer Rolle — zu einem Bruchteil der Kosten, ohne Krankheitstage und mit perfektem Gedächtnis.",
+  "vs.t.c1":"Menschliche Arbeitskraft",
+  "vs.r1.0":"Verfügbarkeit","vs.r1.1":"~40 Std./Woche, Urlaub, Krankheit","vs.r1.2":"24/7/365 — antwortet auch um 3 Uhr morgens",
+  "vs.r2.0":"Kosten","vs.r2.1":"Gehalt + Nebenkosten + Einarbeitung + Fluktuation","vs.r2.2":"Fester Monatsbetrag, Bruchteil eines Gehalts",
+  "vs.r3.0":"Reaktionszeit","vs.r3.1":"Stunden bis Tage","vs.r3.2":"Unter 5 Minuten, jedes Mal",
+  "vs.r4.0":"Konsistenz","vs.r4.1":"Schwankt mit Stimmung, Auslastung, Fluktuation","vs.r4.2":"Gleicher Prozess, perfekt protokolliert, jedes Mal",
+  "vs.r5.0":"Gedächtnis","vs.r5.1":"Vergisst, kündigt, nimmt Wissen mit","vs.r5.2":"Perfekte Erinnerung an jeden Datensatz &amp; jede Interaktion",
+  "vs.r6.0":"Skalierung","vs.r6.1":"Monate für Recruiting und Training","vs.r6.2":"In Minuten geklont, wenn sich das Volumen verdoppelt",
+  "vs.r7.0":"Kontrolle","vs.r7.1":"Leistungsbeurteilungen, Management-Aufwand","vs.r7.2":"Volles Audit-Log + Freigaben bei sensiblen Aktionen",
+  "vs.tease":"Neugierig, was das für Ihr Team wert ist?","vs.teasecta":"Ersparnis berechnen →",
+  "vs.cta":"Jede Agenten-Stellenbeschreibung ansehen →",
+  "team.kicker":"Ihr digitales Team","team.h2":"Acht Agenten. Jeder mit Namen und Aufgabe.",
+  "team.lead":"Wählen Sie einen mit Plus, drei mit Pro oder das ganze Team im individuellen Plan. Jeder von ihnen arbeitet in Ihrem maßgeschneiderten CRM.",
+  "team.a1.r":"Vertrieb","team.a1.p":"Fasst nach, bucht Termine und hält den Umsatz in Bewegung.","team.a1.m":"Schnellansicht",
+  "team.a2.r":"Marketing","team.a2.p":"Kampagnen, Content und Nurturing, die die Pipeline füllen.","team.a2.m":"Schnellansicht",
+  "team.a3.r":"Leadgenerierung","team.a3.p":"Findet, reichert an und qualifiziert Ihre nächsten Kunden.","team.a3.m":"Schnellansicht",
+  "team.a4.r":"E-Mail","team.a4.p":"Sortiert das Postfach und entwirft Antworten in Ihrem Ton.","team.a4.m":"Schnellansicht",
+  "team.a5.r":"Kundensupport","team.a5.p":"Die freundliche erste Anlaufstelle — löst, eskaliert, protokolliert.","team.a5.m":"Schnellansicht",
+  "team.a6.r":"Betrieb","team.a6.p":"Verfolgt Aufgaben, aktualisiert Status, schreibt den Wochenbericht.","team.a6.m":"Schnellansicht",
+  "team.a7.r":"Dokumente &amp; Abrechnung","team.a7.p":"Entwirft Verträge und Rechnungen, prüft sie, legt sie ab.","team.a7.m":"Schnellansicht",
+  "team.a8.r":"Empfang","team.a8.p":"Nimmt jeden Anruf an, bucht Termine, leitet Dringendes weiter.","team.a8.m":"Schnellansicht",
+  "qv.profile":"Vollständiges Profil →","qv.book":"Gespräch buchen",
+  "svc.kicker":"Über den Kern hinaus","svc.h2":"Die Engineering-Praxis rund um den Build.",
+  "svc.lead":"CRM und Agenten sind der Kern. Drumherum liegt eine vollständige Engineering-Praxis — OpenClaw-Anpassung, Hybrid-Architekturen, sicheres Deployment und Marketing-KI.",
+  "svc.c1h":"Individuelle OpenClaw-Skills","svc.c1p":"Maßgeschneiderte TypeScript- &amp; Go-Skills, die Ihren Agenten Kontrolle über Ihre internen Tools geben.",
+  "svc.c2h":"Hybrid-Architekturen","svc.c2p":"n8n für deterministische Logik, OpenClaw für Urteilsvermögen — Multi-Agenten-Schwärme mit Selbstheilung.",
+  "svc.c3h":"Remote- &amp; Vor-Ort-Setup","svc.c3p":"Deployment, Konfiguration und Team-Schulung — remote oder persönlich in Südostasien &amp; Australien.",
+  "svc.c4h":"Marketing-KI-Services","svc.c4p":"Lead-Nurturing-Sequenzen, Outreach-Agenten und Content-Engines direkt in Ihren Funnel.",
+  "svc.c5h":"Sicheres Deployment — „der Käfig“","svc.c5p":"Self-hosted, souveräne Setups. Ihre Intelligenz bleibt auf Ihrer Hardware, nicht in fremden Clouds.",
+  "svc.c6h":"Wartungs-Retainer","svc.c6p":"APIs ändern sich, Modelle werden aktualisiert — wir halten alles sicher, aktuell und im Fortschritt.",
+  "svc.cta":"Alle Leistungen →",
+  "proof.kicker":"In der Praxis","proof.h2":"So sieht das in einem echten Unternehmen aus.",
+  "proof.lead":"Ein Handwerksbetrieb hat Nadia (Empfang) und Zayn (Vertrieb) in sein individuelles CRM integriert. Jeder verpasste Anruf wurde zum protokollierten Lead mit fertigem Follow-up-Entwurf — bevor der Inhaber überhaupt die Benachrichtigung sah.",
+  "proof.cta":"Fallstudien lesen →",
+  "proof.n1":"Unbeantwortete verpasste Anrufe","proof.n2":"Mehr gebuchte Aufträge in 90 Tagen","proof.n3":"Gesparte Admin-Stunden pro Woche","proof.n4":"Mediane erste Reaktion",
+  "faq.h2":"Fragen, die Inhaber zuerst stellen.",
+  "faq.q1":"Machen Agenten Fehler bei meinen Kunden?",
+  "faq.a1":"Sensible Aktionen — Geld senden, VIPs anschreiben, alles Unumkehrbare — werden entworfen und warten auf Ihre Ein-Klick-Freigabe. Leitplanken und ein vollständiges Audit-Log sind in jedes Deployment eingebaut.",
+  "faq.q2":"Brauche ich ein technisches Team dafür?",
+  "faq.a2":"Nein. Wir dokumentieren alles in klarer Sprache und schulen Ihr Team, bis das System wirklich ihm gehört. Ein optionaler Retainer deckt alles Technische nach der Übergabe ab.",
+  "faq.q3":"Wem gehören System und Daten?",
+  "faq.a3":"Ihnen — vollständig. Quellcode, Infrastruktur, Dokumentation. Self-hosted oder Private Cloud, Ihre Daten liegen nie in fremder SaaS. Keine Sitzplatz-Gebühren, kein Vendor-Lock-in.",
+  "faq.q4":"Wie schnell können wir live gehen?",
+  "faq.a4":"Ein vorgefertigter Agent in einem klar umrissenen CRM geht typischerweise in Tagen live, nicht in Monaten. Komplette Custom-Builds hängen vom Umfang ab — einen konkreten Zeitplan gibt es im Erstgespräch.",
+  "faq.cta":"Alle Fragen →",
+  "cta.kicker":"Loslegen","cta.h2":"Bringen Sie Ihren chaotischsten Prozess mit.",
+  "cta.lead":"Ein 45-minütiges Gespräch ohne Druck. Wir kartieren Ihre Workflows, sagen Ihnen ehrlich, wo Agenten passen — und wo nicht — und geben eine klare Empfehlung.",
+  "cta.b1":"Erstgespräch buchen","cta.b2":"Plan zusammenstellen",
+  "ft.blurb":"Individuelle CRM-Systeme, betrieben von autonomen KI-Agenten. Gebaut, deployed und übergeben — Systeme, die Ihnen für immer gehören.",
+  "ft.product":"Produkt","ft.crm":"CRM-Plattform","ft.agents":"KI-Agenten","ft.how":"So funktioniert's","ft.pricing":"Preise",
+  "ft.agentscol":"Agenten","ft.a1":"Vertrieb","ft.a2":"Empfang","ft.a3":"Support","ft.a4":"Leads",
+  "ft.company":"Unternehmen","ft.about":"Über uns","ft.industries":"Branchen","ft.cases":"Fallstudien","ft.contact":"Kontakt",
+  "ft.resources":"Ressourcen","ft.services":"Leistungen","ft.imprint":"Impressum","ft.privacy":"Datenschutz",
+  "ft.copy":"© 2026 WeBuild Agency. Alle Rechte vorbehalten."
+}
+};
+</script>
+<script>
+/* Agent quick-view popup (trilingual, reads wb-lang) */
+(function(){
+  var QV={
+    zayn:{e:"💰",n:"Zayn",h:"agents-zayn.html",r:{en:"Sales",ms:"Jualan",de:"Vertrieb"},b:{
+      en:["Follows up every lead within 5 minutes","Books calls straight into your calendar","Sends proposals and nudges deals forward"],
+      ms:["Membuat susulan setiap petunjuk dalam 5 minit","Menempah panggilan terus ke kalendar anda","Menghantar cadangan dan menggerakkan urus niaga"],
+      de:["Fasst bei jedem Lead innerhalb von 5 Minuten nach","Bucht Termine direkt in Ihren Kalender","Versendet Angebote und hält Deals in Bewegung"]}},
+    maria:{e:"✨",n:"Maria",h:"agents-maria.html",r:{en:"Marketing",ms:"Pemasaran",de:"Marketing"},b:{
+      en:["Plans and drafts campaigns in your voice","Runs nurture sequences that feed the pipeline","Turns CRM data into content that converts"],
+      ms:["Merancang dan mendraf kempen dengan gaya anda","Menjalankan jujukan nurturan yang mengisi saluran","Menukar data CRM kepada kandungan yang menukar"],
+      de:["Plant und entwirft Kampagnen in Ihrem Ton","Betreibt Nurturing-Sequenzen, die die Pipeline füllen","Macht aus CRM-Daten Content, der konvertiert"]}},
+    layla:{e:"🧭",n:"Layla",h:"agents-layla.html",r:{en:"Lead Generation",ms:"Penjanaan Petunjuk",de:"Leadgenerierung"},b:{
+      en:["Finds and enriches prospects that fit your profile","Scores every lead so sales sees the hottest first","Keeps your pipeline topped up automatically"],
+      ms:["Mencari dan memperkaya prospek yang sesuai","Menskor setiap petunjuk supaya jualan nampak yang paling panas dahulu","Memastikan saluran anda sentiasa penuh secara automatik"],
+      de:["Findet und reichert passende Prospects an","Bewertet jeden Lead, damit der Vertrieb die heißesten zuerst sieht","Hält Ihre Pipeline automatisch gefüllt"]}},
+    elias:{e:"✉️",n:"Elias",h:"agents-elias.html",r:{en:"Email",ms:"E-mel",de:"E-Mail"},b:{
+      en:["Triages the inbox and flags what matters","Drafts replies in your tone for one-tap send","Never lets a thread go cold"],
+      ms:["Menyusun peti masuk dan menandakan yang penting","Mendraf balasan dengan nada anda untuk hantaran satu sentuhan","Tidak pernah membiarkan urutan menjadi sejuk"],
+      de:["Sortiert das Postfach und markiert Wichtiges","Entwirft Antworten in Ihrem Ton zum Ein-Klick-Versand","Lässt keinen Thread erkalten"]}},
+    sofia:{e:"🛡️",n:"Sofia",h:"agents-sofia.html",r:{en:"Customer Support",ms:"Sokongan Pelanggan",de:"Kundensupport"},b:{
+      en:["Answers tickets 24/7 with a friendly tone","Resolves the routine, escalates the rest","Logs every interaction against the record"],
+      ms:["Menjawab tiket 24/7 dengan nada mesra","Menyelesaikan yang rutin, mengeskalasi yang lain","Merekod setiap interaksi pada rekod berkenaan"],
+      de:["Beantwortet Tickets 24/7 in freundlichem Ton","Löst Routinefälle, eskaliert den Rest","Protokolliert jede Interaktion am Datensatz"]}},
+    adam:{e:"🗂️",n:"Adam",h:"agents-adam.html",r:{en:"Operations",ms:"Operasi",de:"Betrieb"},b:{
+      en:["Chases overdue tasks and updates statuses","Keeps projects and handoffs on track","Compiles the weekly report automatically"],
+      ms:["Mengejar tugasan tertunggak dan mengemas kini status","Memastikan projek dan penyerahan berjalan lancar","Menyusun laporan mingguan secara automatik"],
+      de:["Verfolgt überfällige Aufgaben und aktualisiert Status","Hält Projekte und Übergaben auf Kurs","Erstellt den Wochenbericht automatisch"]}},
+    theo:{e:"📄",n:"Theo",h:"agents-theo.html",r:{en:"Docs & Billing",ms:"Dokumen & Pengebilan",de:"Dokumente & Abrechnung"},b:{
+      en:["Drafts contracts and invoices from CRM data","Checks every document before it goes out","Files everything and chases payment"],
+      ms:["Mendraf kontrak dan invois daripada data CRM","Menyemak setiap dokumen sebelum dihantar","Memfailkan semuanya dan mengejar pembayaran"],
+      de:["Entwirft Verträge und Rechnungen aus CRM-Daten","Prüft jedes Dokument vor dem Versand","Legt alles ab und mahnt Zahlungen an"]}},
+    nadia:{e:"📞",n:"Nadia",h:"agents-nadia.html",r:{en:"Reception",ms:"Penyambut Tetamu",de:"Empfang"},b:{
+      en:["Answers every call, 24/7, on the second ring","Transcribes and logs a complete CRM record","Books meetings and routes urgent matters"],
+      ms:["Menjawab setiap panggilan, 24/7, pada deringan kedua","Mentranskripsi dan merekod rekod CRM lengkap","Menempah mesyuarat dan menyalurkan hal segera"],
+      de:["Nimmt jeden Anruf 24/7 beim zweiten Klingeln an","Transkribiert und legt einen vollständigen CRM-Datensatz an","Bucht Termine und leitet Dringendes weiter"]}}
+  };
+  var ov=document.getElementById('agent-qv');
+  if(!ov)return;
+  function lang(){try{return localStorage.getItem('wb-lang')||'en';}catch(e){return 'en';}}
+  function close(){ov.classList.remove('open');document.body.style.overflow='';}
+  document.querySelectorAll('[data-agent]').forEach(function(card){
+    card.addEventListener('click',function(ev){
+      var a=QV[card.getAttribute('data-agent')];if(!a)return;
+      ev.preventDefault();
+      var L=lang();
+      ov.querySelector('.qv-emoji').textContent=a.e;
+      ov.querySelector('.qv-name').textContent=a.n;
+      ov.querySelector('.qv-role').textContent=a.r[L]||a.r.en;
+      ov.querySelector('.qv-bullets').innerHTML=(a.b[L]||a.b.en).map(function(x){return '<li>'+x+'</li>';}).join('');
+      ov.querySelector('.qv-profile').setAttribute('href',a.h);
+      ov.classList.add('open');document.body.style.overflow='hidden';
+    });
+  });
+  ov.addEventListener('click',function(e){if(e.target===ov)close();});
+  ov.querySelector('.wb-close').addEventListener('click',close);
+  ov.querySelector('.qv-book').addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+<script src="app.js"></script>
+</body>
+</html>

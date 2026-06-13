@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — Build Your Plan — WeBuildAI</title>
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:title" content="Pricing — Build Your Plan — WeBuildAI">
+<meta property="og:description" content="Build your WeBuildAI plan: custom CRM from $189/mo, add AI agents with Plus or Pro, save 20% annually. Use the ROI calculator, or start with an AI Audit from $497 — money-back guaranteed.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeBuildAI">
+<meta name="description" content="Build your WeBuildAI plan: custom CRM from $189/mo, add AI agents with Plus or Pro, save 20% annually. Use the ROI calculator, or start with an AI Audit from $497 — money-back guaranteed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<style>
+.builder-cols{display:grid;grid-template-columns:1.55fr 1fr;gap:26px;align-items:start;margin-top:26px}
+.agent-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pick-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin:30px 0 14px;flex-wrap:wrap}
+.pick-head h3{margin:0;font-size:1.15rem}
+.pick-count{font-size:.86rem;color:var(--muted);font-weight:600}
+.pick-count b{color:var(--accent)}
+.sum-line{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--border);font-size:.93rem;color:var(--muted)}
+.sum-line>span:last-child{color:var(--text);font-weight:600;text-align:right}
+.sum-line.save>span:last-child{color:var(--accent)}
+/* explainer tab panes */
+.xp-pane{display:grid;grid-template-columns:1.06fr .94fr;gap:40px;align-items:center}
+.xp-pane h3{font-size:1.45rem}
+.xp-pane .checklist li{font-size:.93rem}
+/* plan card expanders */
+.bf-line{font-size:.85rem;color:var(--muted);margin:14px 0 0}
+.bf-line b{color:var(--text)}
+.plan .acc{background:var(--surface-2);margin-top:16px}
+.plan .acc-q{padding:13px 16px;font-size:.9rem}
+.plan .acc .checklist{margin:0;padding:0 16px 16px;gap:9px}
+.plan .acc .checklist li{font-size:.85rem}
+/* ROI calculator */
+.roi-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+.roi-stat{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px solid var(--border)}
+.roi-stat .lbl{font-size:.92rem;color:var(--muted)}
+.roi-stat .val{font-family:var(--display);font-weight:700;font-size:1.45rem;color:var(--text);white-space:nowrap}
+.roi-stat.big .val{font-size:2rem;color:var(--accent)}
+.roi-minmax{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted-2);margin-top:8px}
+/* comparison table */
+.cmp-table tbody tr{transition:background .18s var(--ease)}
+.cmp-table tbody tr:hover td{background:rgba(255,255,255,.035)}
+@media(max-width:900px){.builder-cols{grid-template-columns:1fr}.summary{position:static}.xp-pane{grid-template-columns:1fr;gap:26px}.roi-grid{grid-template-columns:1fr;gap:28px}}
+@media(max-width:520px){.agent-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+    <nav class="nav-links">
+      <a href="crm.html" data-i18n="nav.crm">CRM Platform</a>
+      <a href="agents.html" data-i18n="nav.agents">AI Agents</a>
+      <a href="how-it-works.html" data-i18n="nav.how">How It Works</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="pricing.html" class="active" data-i18n="nav.pricing">Pricing</a>
+      <div class="dropdown">
+        <a tabindex="0" data-i18n="nav.company">Company</a>
+        <div class="dropdown-menu">
+          <a href="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="case-studies.html" data-i18n="nav.cases">Case Studies</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ms">BM</button>
+        <button data-lang="de">DE</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary js-book" data-i18n="nav.book">Book a Call →</a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="crm.html" data-i18n="nav.crm.m">CRM Platform</a>
+    <a href="agents.html" data-i18n="nav.agents.m">AI Agents</a>
+    <a href="how-it-works.html" data-i18n="nav.how.m">How It Works</a>
+    <a href="services.html" data-i18n="nav.services.m">Services</a>
+    <a href="pricing.html" data-i18n="nav.pricing.m">Pricing</a>
+    <a href="industries.html" data-i18n="nav.industries.m">Industries</a>
+    <a href="case-studies.html" data-i18n="nav.cases.m">Case Studies</a>
+    <a href="about.html" data-i18n="nav.about.m">About</a>
+    <a href="faq.html" data-i18n="nav.faq.m">FAQ</a>
+    <a href="contact.html" data-i18n="nav.contact.m">Contact</a>
+    <div class="mm-group" data-i18n="nav.lang.m">Language</div>
+    <div class="lang-switch" style="align-self:flex-start;margin-top:8px">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ms">BM</button>
+      <button data-lang="de">DE</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container" style="text-align:center">
+    <span class="kicker"><span class="dot"></span> <span data-i18n="ph.kicker">Build your plan in 20 seconds</span></span>
+    <h1 data-i18n="ph.h1">Pick a plan. Pick your agents.<br><span class="accent">Watch the price update live.</span></h1>
+    <p class="lead center" data-i18n="ph.lead">Start with the custom CRM at the core, add the agents your business needs, and see exactly what you'll pay — monthly or annual. No hidden fees, no per-seat tax.</p>
+    <div class="pill-row" style="justify-content:center;margin-top:28px">
+      <a href="#builder" class="btn btn-primary btn-lg" data-i18n="ph.cta1">Build my plan</a>
+      <a href="contact.html" class="btn btn-ghost btn-lg js-book" data-i18n="ph.cta2">Book a call</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHAT AM I PAYING FOR? (TABS) ================= -->
+<section class="section" id="explainer" style="padding-top:46px;padding-bottom:30px">
+  <div class="container" style="max-width:1020px">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="wx.kicker">No black box</span>
+      <h2 data-i18n="wx.h2">What exactly am I paying for?</h2>
+      <p class="lead center" data-i18n="wx.lead">Three things, in plain language: the system, the staff, and the build. Click through.</p>
+    </div>
+
+    <div class="reveal">
+      <div class="tabs" role="tablist" style="justify-content:center">
+        <button type="button" class="tab active" data-tab="pane-crm" data-i18n="wx.t1">The CRM</button>
+        <button type="button" class="tab" data-tab="pane-agents" data-i18n="wx.t2">The agents</button>
+        <button type="button" class="tab" data-tab="pane-build" data-i18n="wx.t3">The build process</button>
+      </div>
+
+      <!-- TAB 1: CRM -->
+      <div class="tab-pane active" id="pane-crm">
+        <div class="xp-pane">
+          <div>
+            <h3 data-i18n="wx.crm.h">One system that runs your whole customer side.</h3>
+            <p class="muted" data-i18n="wx.crm.p">We build a CRM around how your business actually works — your pipeline stages, your follow-up rhythm, your invoices. You own the code and the data outright; the subscription covers hosting, upkeep and improvements.</p>
+            <ul class="checklist">
+              <li data-i18n="wx.crm.l1">Pipelines, contacts, deals &amp; billing — modelled on your workflow</li>
+              <li data-i18n="wx.crm.l2">Hosting, security updates &amp; maintenance included</li>
+              <li data-i18n="wx.crm.l3">Unlimited users — no per-seat pricing, ever</li>
+              <li data-i18n="wx.crm.l4">100% yours: code, data and system, even if you leave</li>
+            </ul>
+            <a href="crm.html" class="btn btn-ghost" style="margin-top:22px" data-i18n="wx.crm.cta">Explore the CRM →</a>
+          </div>
+          <div class="mock">
+            <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="wx.crm.mt">yourcompany-crm</span></div>
+            <div class="mock-body">
+              <div class="mock-row"><span data-i18n="wx.crm.r1">Aisha Rahman — proposal stage</span><span class="st" data-i18n="wx.crm.s1">Deal $4,200</span></div>
+              <div class="mock-row"><span data-i18n="wx.crm.r2">Invoice #1042 — generated &amp; sent</span><span class="st" data-i18n="wx.crm.s2">Paid</span></div>
+              <div class="mock-row"><span data-i18n="wx.crm.r3">Follow-up task — due today</span><span class="st b" data-i18n="wx.crm.s3">Assigned</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: AGENTS -->
+      <div class="tab-pane" id="pane-agents">
+        <div class="xp-pane">
+          <div>
+            <h3 data-i18n="wx.ag.h">Named digital employees with real jobs.</h3>
+            <p class="muted" data-i18n="wx.ag.p">Each agent owns one function — sales, support, email — and works inside your CRM around the clock. Anything sensitive is drafted first and waits for your one-tap approval.</p>
+            <ul class="checklist">
+              <li data-i18n="wx.ag.l1">Pick from 8 specialists; swap them anytime</li>
+              <li data-i18n="wx.ag.l2">Each agent is tuned to your tone, rules and data</li>
+              <li data-i18n="wx.ag.l3">Guardrails &amp; approvals on every sensitive action</li>
+              <li data-i18n="wx.ag.l4">Full audit log — see everything an agent did, and why</li>
+            </ul>
+            <div class="chips" style="margin-top:18px">
+              <a class="chip" href="agents-zayn.html">💰 Zayn</a>
+              <a class="chip" href="agents-maria.html">✨ Maria</a>
+              <a class="chip" href="agents-layla.html">🧭 Layla</a>
+              <a class="chip" href="agents-elias.html">✉️ Elias</a>
+              <a class="chip" href="agents-sofia.html">🛡️ Sofia</a>
+              <a class="chip" href="agents-adam.html">🗂️ Adam</a>
+              <a class="chip" href="agents-theo.html">📄 Theo</a>
+              <a class="chip" href="agents-nadia.html">📞 Nadia</a>
+            </div>
+            <a href="agents.html" class="btn btn-ghost" style="margin-top:22px" data-i18n="wx.ag.cta">Meet all 8 agents →</a>
+          </div>
+          <div class="mock">
+            <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="wx.ag.mt">agent-activity — last night</span></div>
+            <div class="mock-body">
+              <div class="mock-row"><span data-i18n="wx.ag.r1">💰 Zayn — followed up 6 warm leads</span><span class="st" data-i18n="wx.ag.s1">Done</span></div>
+              <div class="mock-row"><span data-i18n="wx.ag.r2">🛡️ Sofia — answered 12 tickets overnight</span><span class="st" data-i18n="wx.ag.s2">Auto</span></div>
+              <div class="mock-row"><span data-i18n="wx.ag.r3">✉️ Elias — drafted reply to a VIP client</span><span class="st b" data-i18n="wx.ag.s3">Needs your OK</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: BUILD PROCESS -->
+      <div class="tab-pane" id="pane-build">
+        <div class="xp-pane">
+          <div>
+            <h3 data-i18n="wx.bp.h">Built, deployed and handed over in weeks.</h3>
+            <p class="muted" data-i18n="wx.bp.p">No long IT project. We map your workflows, build the system, plug in your agents, then train your team until it's truly theirs — documented in plain language.</p>
+            <ul class="checklist">
+              <li data-i18n="wx.bp.l1">Week 1: audit — we map workflows &amp; bottlenecks</li>
+              <li data-i18n="wx.bp.l2">Weeks 2–3: build, integrate &amp; test with your data</li>
+              <li data-i18n="wx.bp.l3">Week 4: team training &amp; plain-language documentation</li>
+              <li data-i18n="wx.bp.l4">After handover: support &amp; improvements stay in the plan</li>
+            </ul>
+            <a href="how-it-works.html" class="btn btn-ghost" style="margin-top:22px" data-i18n="wx.bp.cta">See the full process →</a>
+          </div>
+          <div class="mock">
+            <div class="mock-bar"><i></i><i></i><i></i><span data-i18n="wx.bp.mt">your-build — timeline</span></div>
+            <div class="mock-body">
+              <div class="mock-row"><span data-i18n="wx.bp.r1">Week 1 — audit &amp; workflow mapping</span><span class="st" data-i18n="wx.bp.s1">Done</span></div>
+              <div class="mock-row"><span data-i18n="wx.bp.r2">Weeks 2–3 — build &amp; integrate</span><span class="st b" data-i18n="wx.bp.s2">In progress</span></div>
+              <div class="mock-row"><span data-i18n="wx.bp.r3">Week 4 — training &amp; handover</span><span class="st" data-i18n="wx.bp.s3">Scheduled</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="center" style="margin-top:34px"><a href="#builder" class="btn btn-primary" data-i18n="wx.cta">Got it — show me the numbers ↓</a></p>
+  </div>
+</section>
+
+<!-- ================= PLAN BUILDER ================= -->
+<section class="section" id="builder" style="padding-top:40px">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="b.kicker">Plan builder</span>
+      <h2 data-i18n="b.h2">Build your plan.</h2>
+      <p class="lead center" data-i18n="b.lead">Three tiers, one custom CRM at the core. Toggle your billing, pick a tier, then choose your specialists.</p>
+    </div>
+
+    <div class="reveal" style="text-align:center;margin-bottom:28px">
+      <div class="billing-toggle" role="group" aria-label="Billing period">
+        <button type="button" data-mode="monthly" class="active" data-i18n="b.monthly">Monthly</button>
+        <button type="button" data-mode="annual" data-i18n="b.annual">Annual −20%</button>
+      </div>
+    </div>
+
+    <div class="plan-grid reveal">
+      <div class="plan" data-plan="base" role="button" tabindex="0" aria-pressed="false">
+        <h3 style="margin-bottom:8px">Base</h3>
+        <div class="price">$<span class="amt">189</span><small>/mo</small></div>
+        <p class="muted" style="margin-top:12px;font-size:.92rem" data-i18n="b.base.p">The custom CRM, built around your business. No agents — add them whenever you're ready.</p>
+        <p class="bf-line"><b data-i18n="b.bf">Best for:</b> <span data-i18n="b.base.bft">teams that want the system first and agents later.</span></p>
+        <div class="acc plan-inc">
+          <div class="acc-item">
+            <button type="button" class="acc-q" data-i18n="b.inc">What's included</button>
+            <div class="acc-a">
+              <ul class="checklist">
+                <li data-i18n="b.base.i1">Full custom CRM build — pipelines, deals, billing</li>
+                <li data-i18n="b.base.i2">Hosting, maintenance &amp; updates</li>
+                <li data-i18n="b.base.i3">Plain-language docs &amp; team training</li>
+                <li data-i18n="b.base.i4">100% ownership of code &amp; data</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="plan" data-plan="plus" role="button" tabindex="0" aria-pressed="false">
+        <h3 style="margin-bottom:8px">Plus</h3>
+        <div class="price">$<span class="amt">249</span><small>/mo</small></div>
+        <p class="muted" style="margin-top:12px;font-size:.92rem" data-i18n="b.plus.p">The CRM plus <strong>1 AI agent</strong> of your choice from the eight specialists.</p>
+        <p class="bf-line"><b data-i18n="b.bf">Best for:</b> <span data-i18n="b.plus.bft">teams with one clear bottleneck to automate.</span></p>
+        <div class="acc plan-inc">
+          <div class="acc-item">
+            <button type="button" class="acc-q" data-i18n="b.inc">What's included</button>
+            <div class="acc-a">
+              <ul class="checklist">
+                <li data-i18n="b.plus.i1">Everything in Base</li>
+                <li data-i18n="b.plus.i2">1 agent of your choice — swap anytime</li>
+                <li data-i18n="b.plus.i3">Agent tuned to your tone, rules &amp; data</li>
+                <li data-i18n="b.plus.i4">Guardrails &amp; one-tap approvals</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="plan selected" data-plan="pro" role="button" tabindex="0" aria-pressed="true">
+        <div class="tag" data-i18n="b.pro.tag">Best value</div>
+        <h3 style="margin-bottom:8px">Pro</h3>
+        <div class="price">$<span class="amt">299</span><small>/mo</small></div>
+        <p class="muted" style="margin-top:12px;font-size:.92rem" data-i18n="b.pro.p">The CRM plus <strong>3 AI agents</strong> of your choice — and multi-agent workflows.</p>
+        <p class="bf-line"><b data-i18n="b.bf">Best for:</b> <span data-i18n="b.pro.bft">teams automating a whole function end-to-end.</span></p>
+        <div class="acc plan-inc">
+          <div class="acc-item">
+            <button type="button" class="acc-q" data-i18n="b.inc">What's included</button>
+            <div class="acc-a">
+              <ul class="checklist">
+                <li data-i18n="b.pro.i1">Everything in Plus</li>
+                <li data-i18n="b.pro.i2">3 agents working as a team</li>
+                <li data-i18n="b.pro.i3">Multi-agent workflows — agents hand off to each other</li>
+                <li data-i18n="b.pro.i4">Priority onboarding &amp; support</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="builder-cols reveal d1">
+      <div>
+        <div class="pick-head">
+          <h3 data-i18n="b.pick.h">Pick your agents</h3>
+          <span class="pick-count"><span data-i18n="b.sel">Selected</span> <b id="sel-count">0</b> / <b id="sel-max">3</b></span>
+        </div>
+        <div class="agent-grid">
+          <div class="agent-pick" data-agent="zayn" role="button" tabindex="0"><span aria-hidden="true">💰</span><span>Zayn</span><span style="margin-left:auto;font-size:.78rem;color:var(--muted)" data-i18n="b.role.zayn">Sales</span></div>
+          <div class="agent-pick" data-agent="maria" role="button" tabindex="0"><span aria-hidden="true">✨</span><span>Maria</span><span style="margin-left:auto;font-size:.78rem;color:var(--muted)" data-i18n="b.role.maria">Marketing</span></div>
+          <div class="agent-pick" data-agent="layla" role="button" tabindex="0"><span aria-hidden="true">🧭</span><span>Layla</span><span style="margin-left:auto;font-size:.78rem;color:var(--muted)" data-i18n="b.role.layla">Leads</span></div>
+          <div class="agent-pick" data-agent="elias" role="button" tabindex="0"><span aria-hidden="true">✉️</span><span>Elias</span><span style="margin-left:auto;font-size:.78rem;color:var(--muted)" data-i18n="b.role.elias">Email</span></div>
+          <div class="agent-pick" data-agent="sofia" role="button" tabindex="0"><span aria-hidden="true">🛡️</span><span>Sofia</span><span style="margin-left:auto;font-size:.78rem;color:var(--muted)" data-i18n="b.role.sofia">Support</span></div>
+          <div class="agent-pick" data-agent="adam" role="button" tabindex="0"><span aria-hidden="true">🗂️</span><span>Adam</span><span style="margin-left:auto;font-size:.78rem;color:var(--muted)" data-i18n="b.role.adam">Operations</span></div>
+          <div class="agent-pick" data-agent="theo" role="button" tabindex="0"><span aria-hidden="true">📄</span><span>Theo</span><span style="margin-left:auto;font-size:.78rem;color:var(--muted)" data-i18n="b.role.theo">Docs &amp; Billing</span></div>
+          <div class="agent-pick" data-agent="nadia" role="button" tabindex="0"><span aria-hidden="true">📞</span><span>Nadia</span><span style="margin-left:auto;font-size:.78rem;color:var(--muted)" data-i18n="b.role.nadia">Reception</span></div>
+        </div>
+        <p id="agents-hint" class="muted" style="font-size:.88rem;margin-top:14px;display:none" data-i18n="b.hint">The Base plan includes no agents. Choose Plus or Pro to add specialists — or upgrade later.</p>
+        <p class="muted" style="font-size:.88rem;margin-top:14px" data-i18n="b.note">Tap to add an agent — when your plan is full, your oldest pick swaps out automatically. <a href="agents.html" class="accent">Meet the full team →</a></p>
+      </div>
+
+      <aside class="summary">
+        <div class="card" style="padding:28px">
+          <span class="kicker plain" data-i18n="sum.label">Your plan</span>
+          <div style="display:flex;align-items:baseline;gap:4px;margin-top:12px">
+            <div style="font-family:var(--display);font-size:2.5rem;font-weight:700;color:var(--text);letter-spacing:-.03em;line-height:1">$<span id="sum-price">299</span></div>
+            <small style="color:var(--muted);font-size:1rem">/mo</small>
+          </div>
+          <div style="font-size:.85rem;color:var(--accent);font-weight:600;margin:8px 0 14px">
+            <span id="sum-bill-m" data-i18n="sum.billed.m">billed monthly</span>
+            <span id="sum-bill-a" style="display:none" data-i18n="sum.billed.a">billed annually — 20% saved</span>
+          </div>
+          <div class="sum-line"><span data-i18n="sum.plan">Plan</span><span id="sum-plan">Pro</span></div>
+          <div class="sum-line"><span data-i18n="sum.agents">Agents</span><span id="sum-agents">0 / 3</span></div>
+          <div class="sum-line save"><span data-i18n="sum.save">Annual saving</span><span>−$<b id="sum-save">60</b>/mo</span></div>
+          <div id="sum-agent-names" class="muted" style="font-size:.85rem;margin-top:12px;display:none"></div>
+          <a href="contact.html" class="btn btn-primary js-book" style="width:100%;justify-content:center;margin-top:20px" data-i18n="sum.cta">Book a call to lock this in →</a>
+          <p class="muted" style="font-size:.82rem;margin-top:10px;margin-bottom:0;text-align:center" data-i18n="sum.nopay">No payment now — we confirm scope on the call.</p>
+          <p class="muted" style="font-size:.82rem;margin-top:12px;margin-bottom:0" data-i18n="sum.note">Every plan includes the full custom CRM and 100% ownership. Swap agents anytime.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROI CALCULATOR ================= -->
+<section class="section" id="roi" style="padding-top:36px;padding-bottom:36px">
+  <div class="container" style="max-width:1020px">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="roi.kicker">ROI calculator</span>
+      <h2 data-i18n="roi.h2">Compare it to the hire you'd make instead.</h2>
+      <p class="lead center" data-i18n="roi.lead">Drag the slider to the monthly cost of the role you're about to fill — and see what an agent plan saves.</p>
+    </div>
+    <div class="panel bright reveal">
+      <div class="roi-grid">
+        <div>
+          <p style="font-size:.85rem;font-weight:600;color:var(--text);margin-bottom:6px" data-i18n="roi.lbl">Monthly cost of the hire you'd otherwise make</p>
+          <div style="font-family:var(--display);font-size:2.3rem;font-weight:700;color:var(--text);letter-spacing:-.03em;margin-bottom:14px">$<span id="roi-costval">3,500</span><small style="font-size:1rem;color:var(--muted);font-weight:500">/mo</small></div>
+          <input type="range" class="wb-range" id="roi-cost" min="1500" max="8000" step="250" value="3500" aria-label="Monthly cost of the hire">
+          <div class="roi-minmax"><span>$1,500</span><span>$8,000</span></div>
+          <div class="billing-toggle" style="margin-top:24px" role="group" aria-label="Plan">
+            <button type="button" data-roi-plan="plus" data-i18n="roi.plus">Plus · 1 agent</button>
+            <button type="button" data-roi-plan="pro" class="active" data-i18n="roi.pro">Pro · 3 agents</button>
+          </div>
+        </div>
+        <div>
+          <div class="roi-stat"><span class="lbl" data-i18n="roi.o1">Agent plan costs</span><span class="val">$<span id="roi-plancost">299</span><small style="font-size:.85rem;color:var(--muted);font-weight:500">/mo</small></span></div>
+          <div class="roi-stat"><span class="lbl" data-i18n="roi.o2">You save every month</span><span class="val">$<span id="roi-msave">3,201</span></span></div>
+          <div class="roi-stat big"><span class="lbl" data-i18n="roi.o3">You save every year</span><span class="val">$<span id="roi-ysave">38,412</span></span></div>
+          <p style="font-size:.95rem;color:var(--text-soft);margin:18px 0 0;padding:14px 16px;border:1px solid rgba(199,242,36,.3);border-radius:12px;background:var(--accent-soft)"><span data-i18n="roi.pb1">An agent plan on</span> <b id="roi-planname" style="color:var(--accent)">Pro</b> <span data-i18n="roi.pb2">costs</span> <b id="roi-pct" style="color:var(--accent)">9%</b> <span data-i18n="roi.pb3">of that one hire — and it works 24/7.</span></p>
+          <p class="muted" style="font-size:.78rem;margin:12px 0 0" data-i18n="roi.fine">Based on monthly billing. Annual billing takes another 20% off.</p>
+        </div>
+      </div>
+      <p class="center" style="margin:32px 0 0"><a href="contact.html" class="btn btn-primary js-book" data-i18n="roi.cta">Book a call — let's check your math →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPARISON ================= -->
+<section class="section" style="padding-top:30px">
+  <div class="container" style="max-width:920px">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="cmp.kicker">Compare</span>
+      <h2 data-i18n="cmp.h2">What's in each plan.</h2>
+    </div>
+    <div class="table-wrap reveal">
+      <table class="cmp-table">
+        <thead>
+          <tr><th data-i18n="cmp.t0">Included</th><th>Base</th><th>Plus</th><th class="hl">Pro</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-i18n="cmp.r1">Custom CRM &amp; ownership</td><td>✓</td><td>✓</td><td class="hl">✓</td></tr>
+          <tr><td data-i18n="cmp.r2">AI agents</td><td>0</td><td>1</td><td class="hl">3</td></tr>
+          <tr><td data-i18n="cmp.r3">Choose from 8 specialists</td><td>—</td><td>✓</td><td class="hl">✓</td></tr>
+          <tr><td data-i18n="cmp.r4">Multi-agent workflows</td><td>—</td><td>—</td><td class="hl">✓</td></tr>
+          <tr><td data-i18n="cmp.r5">Priority onboarding</td><td>—</td><td>—</td><td class="hl">✓</td></tr>
+          <tr><td data-i18n="cmp.r6">Monthly</td><td>$189</td><td>$249</td><td class="hl">$299</td></tr>
+          <tr><td data-i18n="cmp.r7">Annual (−20%)</td><td>$151/mo</td><td>$199/mo</td><td class="hl">$239/mo</td></tr>
+          <tr><td colspan="2" data-i18n="cmp.ctaL">Still comparing? Let's talk it through.</td><td colspan="2" style="text-align:right"><a href="contact.html" class="btn btn-primary js-book" style="padding:9px 16px;font-size:.88rem" data-i18n="cmp.cta">Book a call →</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AI AUDIT ================= -->
+<section class="section" style="padding-top:30px">
+  <div class="container">
+    <div class="panel bright split reveal">
+      <div>
+        <span class="badge" data-i18n="audit.kicker">Not ready to subscribe?</span>
+        <h2 style="font-size:1.9rem;margin-bottom:12px" data-i18n="audit.h">Start with a one-off AI Audit.</h2>
+        <p class="muted" data-i18n="audit.p">A structured session where we map your workflows, find exactly where agents fit — and where they don't — and hand you a custom roadmap you keep, whatever you decide next. The ROI is guaranteed.</p>
+        <ul class="checklist">
+          <li data-i18n="audit.l1">Structured working session with our engineers</li>
+          <li data-i18n="audit.l2">Full mapping of your workflows and bottlenecks</li>
+          <li data-i18n="audit.l3">A custom automation roadmap that's yours to keep</li>
+          <li data-i18n="audit.l4">Guaranteed ROI — or your money back</li>
+        </ul>
+      </div>
+      <div class="card" style="padding:30px">
+        <div class="sum-line"><span data-i18n="audit.remote">Remote</span><span><small style="color:var(--muted);font-weight:500" data-i18n="audit.from">from</small> $497</span></div>
+        <div class="sum-line"><span data-i18n="audit.onsite">On-site</span><span><small style="color:var(--muted);font-weight:500" data-i18n="audit.from2">from</small> $1,497</span></div>
+        <div style="margin-top:18px"><span class="badge" style="margin-bottom:0" data-i18n="audit.mb">Money-back guaranteed</span></div>
+        <a href="contact.html" class="btn btn-primary js-book" style="width:100%;justify-content:center;margin-top:20px" data-i18n="audit.cta">Book an audit →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" style="padding-top:30px">
+  <div class="container" style="max-width:860px">
+    <div class="sec-head center reveal">
+      <span class="kicker plain" data-i18n="pfaq.kicker">Quick answers</span>
+      <h2 data-i18n="pfaq.h2">Pricing questions, answered.</h2>
+    </div>
+    <div class="acc reveal">
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="pfaq.q1">Can I switch agents later?</button>
+        <div class="acc-a"><p data-i18n="pfaq.a1">Yes. Swap any of the eight specialists in and out whenever you like, and upgrade from Plus to Pro the moment you need more hands. Your CRM and data stay exactly as they are.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="pfaq.q2">How does the 20% annual discount work?</button>
+        <div class="acc-a"><p data-i18n="pfaq.a2">Pay twelve months upfront and every tier drops 20%: Base $151/mo, Plus $199/mo, Pro $239/mo. Same system, same agents, lower price.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="pfaq.q3">Do I need a technical team?</button>
+        <div class="acc-a"><p data-i18n="pfaq.a3">No. We document everything in plain language and train your team until the system is truly theirs. An optional retainer covers anything technical after handover.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" data-i18n="pfaq.q4">Will agents make mistakes with my customers?</button>
+        <div class="acc-a"><p data-i18n="pfaq.a4">Sensitive actions — sending money, emailing VIPs, anything irreversible — are drafted and wait for your one-tap approval. Guardrails and a full audit log are built into every deployment.</p></div>
+      </div>
+    </div>
+    <p class="center" style="margin-top:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <a href="faq.html" class="btn btn-ghost" data-i18n="pfaq.cta">All questions →</a>
+      <a href="contact.html" class="btn btn-primary" data-i18n="pfaq.cta2">Ask us directly →</a>
+    </p>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="kicker plain" data-i18n="pcta.kicker">Get started</span>
+      <h2 data-i18n="pcta.h2">Lock in your plan with a 45-minute call.</h2>
+      <p class="lead" data-i18n="pcta.lead">We'll confirm the right tier, the right agents, and a concrete timeline for your business — no pressure, no obligation.</p>
+      <div class="pill-row" style="justify-content:center">
+        <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="pcta.b1">Book a Discovery Call</a>
+        <a href="contact.html" class="btn btn-ghost btn-lg" data-i18n="pcta.b2">Write to us instead →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+        <p data-i18n="ft.blurb">Custom CRM systems run by autonomous AI agents. Built, deployed, and handed over — systems you own forever.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.product">Product</h4>
+        <a href="crm.html" data-i18n="ft.crm">CRM Platform</a>
+        <a href="agents.html" data-i18n="ft.agents">AI Agents</a>
+        <a href="how-it-works.html" data-i18n="ft.how">How It Works</a>
+        <a href="pricing.html" data-i18n="ft.pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.agentscol">Agents</h4>
+        <a href="agents-zayn.html">Zayn · <span data-i18n="ft.a1">Sales</span></a>
+        <a href="agents-nadia.html">Nadia · <span data-i18n="ft.a2">Reception</span></a>
+        <a href="agents-sofia.html">Sofia · <span data-i18n="ft.a3">Support</span></a>
+        <a href="agents-layla.html">Layla · <span data-i18n="ft.a4">Leads</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.company">Company</h4>
+        <a href="about.html" data-i18n="ft.about">About</a>
+        <a href="industries.html" data-i18n="ft.industries">Industries</a>
+        <a href="case-studies.html" data-i18n="ft.cases">Case Studies</a>
+        <a href="contact.html" data-i18n="ft.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.resources">Resources</h4>
+        <a href="services.html" data-i18n="ft.services">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="imprint.html" data-i18n="ft.imprint">Imprint</a>
+        <a href="privacy.html" data-i18n="ft.privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="ft.copy">© 2026 WeBuild Agency. All rights reserved.</span>
+      <span class="loc">SYDNEY, AUSTRALIA · KUALA LUMPUR, MALAYSIA</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= PLAN BUILDER LOGIC ================= -->
+<script>
+(function(){
+  'use strict';
+  var PLANS={
+    base:{name:'Base',monthly:189,annual:151,agents:0},
+    plus:{name:'Plus',monthly:249,annual:199,agents:1},
+    pro:{name:'Pro',monthly:299,annual:239,agents:3}
+  };
+  var AGENT_NAMES={zayn:'Zayn',maria:'Maria',layla:'Layla',elias:'Elias',sofia:'Sofia',adam:'Adam',theo:'Theo',nadia:'Nadia'};
+  var mode='monthly', plan='pro', picked=[];
+
+  var toggles=document.querySelectorAll('.billing-toggle [data-mode]');
+  var planCards=document.querySelectorAll('.plan[data-plan]');
+  var picks=document.querySelectorAll('.agent-pick[data-agent]');
+  function $(id){return document.getElementById(id);}
+
+  function render(){
+    var p=PLANS[plan];
+    var max=p.agents;
+    if(picked.length>max) picked=picked.slice(picked.length-max);
+
+    toggles.forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-mode')===mode);
+    });
+
+    planCards.forEach(function(c){
+      var key=c.getAttribute('data-plan');
+      var on=key===plan;
+      c.classList.toggle('selected',on);
+      c.setAttribute('aria-pressed',on?'true':'false');
+      var amt=c.querySelector('.amt');
+      if(amt) amt.textContent=PLANS[key][mode];
+    });
+
+    picks.forEach(function(el){
+      var a=el.getAttribute('data-agent');
+      el.classList.toggle('on',picked.indexOf(a)>-1);
+      el.classList.toggle('disabled',max===0);
+    });
+
+    $('agents-hint').style.display = max===0 ? '' : 'none';
+    $('sel-count').textContent=picked.length;
+    $('sel-max').textContent=max;
+
+    $('sum-plan').textContent=p.name;
+    $('sum-price').textContent=p[mode];
+    $('sum-save').textContent=p.monthly-p.annual;
+    $('sum-bill-m').style.display = mode==='monthly' ? '' : 'none';
+    $('sum-bill-a').style.display = mode==='annual' ? '' : 'none';
+    $('sum-agents').textContent=picked.length+' / '+max;
+
+    var names=picked.map(function(a){return AGENT_NAMES[a];}).join(' · ');
+    var nameEl=$('sum-agent-names');
+    nameEl.textContent=names;
+    nameEl.style.display=names?'':'none';
+  }
+
+  function onActivate(el,fn){
+    el.addEventListener('click',fn);
+    el.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();fn();}
+    });
+  }
+
+  toggles.forEach(function(b){
+    b.addEventListener('click',function(){mode=b.getAttribute('data-mode');render();});
+  });
+
+  planCards.forEach(function(c){
+    onActivate(c,function(){plan=c.getAttribute('data-plan');render();});
+  });
+
+  /* keep the "What's included" expander from also toggling plan selection */
+  document.querySelectorAll('.plan .plan-inc').forEach(function(w){
+    w.addEventListener('click',function(e){e.stopPropagation();});
+    w.addEventListener('keydown',function(e){e.stopPropagation();});
+  });
+
+  picks.forEach(function(el){
+    onActivate(el,function(){
+      var max=PLANS[plan].agents;
+      if(max===0) return;
+      var a=el.getAttribute('data-agent');
+      var i=picked.indexOf(a);
+      if(i>-1){
+        picked.splice(i,1);
+      }else{
+        if(picked.length>=max) picked.shift();
+        picked.push(a);
+      }
+      render();
+    });
+  });
+
+  render();
+})();
+</script>
+
+<!-- ================= ROI CALCULATOR LOGIC ================= -->
+<script>
+(function(){
+  'use strict';
+  var COST={plus:249,pro:299};
+  var NAMES={plus:'Plus',pro:'Pro'};
+  var MIN=1500, MAX=8000;
+  var sel='pro';
+  var slider=document.getElementById('roi-cost');
+  if(!slider) return;
+  var pills=document.querySelectorAll('[data-roi-plan]');
+  function $(id){return document.getElementById(id);}
+  function fmt(n){return n.toLocaleString('en-US');}
+
+  function calc(){
+    var hire=parseInt(slider.value,10);
+    var fill=(hire-MIN)/(MAX-MIN)*100;
+    slider.style.setProperty('--fill',fill+'%');
+    var plan=COST[sel];
+    var save=Math.max(hire-plan,0);
+    $('roi-costval').textContent=fmt(hire);
+    $('roi-plancost').textContent=fmt(plan);
+    $('roi-msave').textContent=fmt(save);
+    $('roi-ysave').textContent=fmt(save*12);
+    $('roi-planname').textContent=NAMES[sel];
+    $('roi-pct').textContent=Math.round(plan/hire*100)+'%';
+    pills.forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-roi-plan')===sel);
+    });
+  }
+
+  slider.addEventListener('input',calc);
+  pills.forEach(function(b){
+    b.addEventListener('click',function(){sel=b.getAttribute('data-roi-plan');calc();});
+  });
+  calc();
+})();
+</script>
+
+<script>
+window.I18N = {
+ms: {
+  "nav.crm":"Platform CRM","nav.agents":"Ejen AI","nav.how":"Cara Ia Berfungsi","nav.services":"Perkhidmatan","nav.pricing":"Harga","nav.company":"Syarikat","nav.industries":"Industri","nav.cases":"Kajian Kes","nav.about":"Tentang Kami","nav.faq":"Soalan Lazim","nav.contact":"Hubungi","nav.book":"Tempah Panggilan →",
+  "nav.crm.m":"Platform CRM","nav.agents.m":"Ejen AI","nav.how.m":"Cara Ia Berfungsi","nav.services.m":"Perkhidmatan","nav.pricing.m":"Harga","nav.industries.m":"Industri","nav.cases.m":"Kajian Kes","nav.about.m":"Tentang Kami","nav.faq.m":"Soalan Lazim","nav.contact.m":"Hubungi","nav.lang.m":"Bahasa",
+  "ph.kicker":"Bina pelan anda dalam 20 saat",
+  "ph.h1":"Pilih pelan. Pilih ejen anda.<br><span class=\"accent\">Lihat harga dikemas kini secara langsung.</span>",
+  "ph.lead":"Mulakan dengan CRM tersuai sebagai teras, tambah ejen yang perniagaan anda perlukan, dan lihat dengan tepat apa yang anda akan bayar — bulanan atau tahunan. Tiada yuran tersembunyi, tiada cukai per kerusi.",
+  "ph.cta1":"Bina pelan saya","ph.cta2":"Tempah panggilan",
+  "wx.kicker":"Tiada kotak hitam",
+  "wx.h2":"Apa sebenarnya yang saya bayar?",
+  "wx.lead":"Tiga perkara, dalam bahasa mudah: sistem, kakitangan, dan pembinaan. Klik untuk melihat.",
+  "wx.t1":"CRM","wx.t2":"Ejen","wx.t3":"Proses pembinaan",
+  "wx.crm.h":"Satu sistem yang menguruskan seluruh bahagian pelanggan anda.",
+  "wx.crm.p":"Kami membina CRM mengikut cara perniagaan anda benar-benar berfungsi — peringkat saluran anda, rentak susulan anda, invois anda. Anda memiliki kod dan data sepenuhnya; langganan meliputi pengehosan, penyelenggaraan dan penambahbaikan.",
+  "wx.crm.l1":"Saluran, kenalan, urus niaga &amp; pengebilan — mengikut aliran kerja anda",
+  "wx.crm.l2":"Pengehosan, kemas kini keselamatan &amp; penyelenggaraan termasuk",
+  "wx.crm.l3":"Pengguna tanpa had — tiada harga per kerusi, selamanya",
+  "wx.crm.l4":"100% milik anda: kod, data dan sistem, walaupun anda pergi",
+  "wx.crm.cta":"Terokai CRM →",
+  "wx.crm.mt":"crm-syarikat-anda",
+  "wx.crm.r1":"Aisha Rahman — peringkat cadangan","wx.crm.s1":"Urus niaga $4,200",
+  "wx.crm.r2":"Invois #1042 — dijana &amp; dihantar","wx.crm.s2":"Dibayar",
+  "wx.crm.r3":"Tugas susulan — perlu hari ini","wx.crm.s3":"Ditugaskan",
+  "wx.ag.h":"Pekerja digital bernama dengan tugas sebenar.",
+  "wx.ag.p":"Setiap ejen memiliki satu fungsi — jualan, sokongan, e-mel — dan bekerja di dalam CRM anda sepanjang masa. Apa-apa yang sensitif didraf dahulu dan menunggu kelulusan satu sentuhan anda.",
+  "wx.ag.l1":"Pilih daripada 8 pakar; tukar bila-bila masa",
+  "wx.ag.l2":"Setiap ejen ditala mengikut nada, peraturan dan data anda",
+  "wx.ag.l3":"Kawalan &amp; kelulusan pada setiap tindakan sensitif",
+  "wx.ag.l4":"Log audit penuh — lihat semua yang ejen lakukan, dan sebabnya",
+  "wx.ag.cta":"Temui semua 8 ejen →",
+  "wx.ag.mt":"aktiviti-ejen — malam tadi",
+  "wx.ag.r1":"💰 Zayn — menyusuli 6 petunjuk hangat","wx.ag.s1":"Selesai",
+  "wx.ag.r2":"🛡️ Sofia — menjawab 12 tiket semalaman","wx.ag.s2":"Auto",
+  "wx.ag.r3":"✉️ Elias — mendraf balasan kepada pelanggan VIP","wx.ag.s3":"Perlu kelulusan anda",
+  "wx.bp.h":"Dibina, ditempatkan dan diserahkan dalam beberapa minggu.",
+  "wx.bp.p":"Bukan projek IT yang berlarutan. Kami memetakan aliran kerja anda, membina sistem, memasang ejen anda, kemudian melatih pasukan anda sehingga ia benar-benar milik mereka — didokumentasikan dalam bahasa mudah.",
+  "wx.bp.l1":"Minggu 1: audit — kami memetakan aliran kerja &amp; kesesakan",
+  "wx.bp.l2":"Minggu 2–3: bina, integrasi &amp; uji dengan data anda",
+  "wx.bp.l3":"Minggu 4: latihan pasukan &amp; dokumentasi bahasa mudah",
+  "wx.bp.l4":"Selepas penyerahan: sokongan &amp; penambahbaikan kekal dalam pelan",
+  "wx.bp.cta":"Lihat proses penuh →",
+  "wx.bp.mt":"pembinaan-anda — garis masa",
+  "wx.bp.r1":"Minggu 1 — audit &amp; pemetaan aliran kerja","wx.bp.s1":"Selesai",
+  "wx.bp.r2":"Minggu 2–3 — bina &amp; integrasi","wx.bp.s2":"Sedang berjalan",
+  "wx.bp.r3":"Minggu 4 — latihan &amp; penyerahan","wx.bp.s3":"Dijadualkan",
+  "wx.cta":"Faham — tunjukkan angkanya ↓",
+  "b.kicker":"Pembina pelan","b.h2":"Bina pelan anda.",
+  "b.lead":"Tiga peringkat, satu CRM tersuai sebagai teras. Tukar pengebilan anda, pilih peringkat, kemudian pilih pakar anda.",
+  "b.monthly":"Bulanan","b.annual":"Tahunan −20%",
+  "b.base.p":"CRM tersuai, dibina mengikut perniagaan anda. Tiada ejen — tambah bila-bila anda bersedia.",
+  "b.plus.p":"CRM berserta <strong>1 ejen AI</strong> pilihan anda daripada lapan pakar.",
+  "b.pro.p":"CRM berserta <strong>3 ejen AI</strong> pilihan anda — dan aliran kerja berbilang ejen.",
+  "b.pro.tag":"Nilai terbaik",
+  "b.bf":"Terbaik untuk:",
+  "b.base.bft":"pasukan yang mahukan sistem dahulu dan ejen kemudian.",
+  "b.plus.bft":"pasukan dengan satu kesesakan jelas untuk diautomasikan.",
+  "b.pro.bft":"pasukan yang mengautomasikan keseluruhan fungsi.",
+  "b.inc":"Apa yang termasuk",
+  "b.base.i1":"Pembinaan CRM tersuai penuh — saluran, urus niaga, pengebilan",
+  "b.base.i2":"Pengehosan, penyelenggaraan &amp; kemas kini",
+  "b.base.i3":"Dokumentasi bahasa mudah &amp; latihan pasukan",
+  "b.base.i4":"Pemilikan 100% kod &amp; data",
+  "b.plus.i1":"Semua dalam Base",
+  "b.plus.i2":"1 ejen pilihan anda — tukar bila-bila masa",
+  "b.plus.i3":"Ejen ditala mengikut nada, peraturan &amp; data anda",
+  "b.plus.i4":"Kawalan &amp; kelulusan satu sentuhan",
+  "b.pro.i1":"Semua dalam Plus",
+  "b.pro.i2":"3 ejen bekerja sebagai satu pasukan",
+  "b.pro.i3":"Aliran kerja berbilang ejen — ejen menyerahkan tugas sesama sendiri",
+  "b.pro.i4":"Onboarding &amp; sokongan keutamaan",
+  "b.pick.h":"Pilih ejen anda","b.sel":"Dipilih",
+  "b.role.zayn":"Jualan","b.role.maria":"Pemasaran","b.role.layla":"Petunjuk","b.role.elias":"E-mel","b.role.sofia":"Sokongan","b.role.adam":"Operasi","b.role.theo":"Dokumen &amp; Bil","b.role.nadia":"Penyambut",
+  "b.hint":"Pelan Base tidak termasuk ejen. Pilih Plus atau Pro untuk menambah pakar — atau naik taraf kemudian.",
+  "b.note":"Ketik untuk menambah ejen — apabila pelan anda penuh, pilihan terlama ditukar secara automatik. <a href=\"agents.html\" class=\"accent\">Temui pasukan penuh →</a>",
+  "sum.label":"Pelan anda",
+  "sum.billed.m":"dibilkan bulanan","sum.billed.a":"dibilkan tahunan — jimat 20%",
+  "sum.plan":"Pelan","sum.agents":"Ejen","sum.save":"Penjimatan tahunan",
+  "sum.cta":"Tempah panggilan untuk kunci pelan ini →",
+  "sum.nopay":"Tiada bayaran sekarang — kami sahkan skop semasa panggilan.",
+  "sum.note":"Setiap pelan termasuk CRM tersuai penuh dan pemilikan 100%. Tukar ejen bila-bila masa.",
+  "roi.kicker":"Kalkulator ROI",
+  "roi.h2":"Bandingkan dengan pengambilan yang anda akan buat.",
+  "roi.lead":"Seret peluncur ke kos bulanan jawatan yang anda hampir isi — dan lihat penjimatan pelan ejen.",
+  "roi.lbl":"Kos bulanan pengambilan yang anda akan buat",
+  "roi.plus":"Plus · 1 ejen","roi.pro":"Pro · 3 ejen",
+  "roi.o1":"Kos pelan ejen","roi.o2":"Anda jimat setiap bulan","roi.o3":"Anda jimat setiap tahun",
+  "roi.pb1":"Pelan ejen pada","roi.pb2":"berharga","roi.pb3":"daripada satu pengambilan itu — dan ia bekerja 24/7.",
+  "roi.fine":"Berdasarkan pengebilan bulanan. Pengebilan tahunan menjimatkan 20% lagi.",
+  "roi.cta":"Tempah panggilan — mari semak angka anda →",
+  "cmp.kicker":"Bandingkan","cmp.h2":"Apa yang ada dalam setiap pelan.",
+  "cmp.t0":"Termasuk",
+  "cmp.r1":"CRM tersuai &amp; pemilikan","cmp.r2":"Ejen AI","cmp.r3":"Pilih daripada 8 pakar","cmp.r4":"Aliran kerja berbilang ejen","cmp.r5":"Onboarding keutamaan","cmp.r6":"Bulanan","cmp.r7":"Tahunan (−20%)",
+  "cmp.ctaL":"Masih membandingkan? Mari bincang.","cmp.cta":"Tempah panggilan →",
+  "audit.kicker":"Belum bersedia melanggan?","audit.h":"Mulakan dengan Audit AI sekali sahaja.",
+  "audit.p":"Sesi berstruktur di mana kami memetakan aliran kerja anda, mencari dengan tepat di mana ejen sesuai — dan di mana tidak — dan menyerahkan pelan hala tuju tersuai milik anda, apa pun keputusan anda seterusnya. ROI dijamin.",
+  "audit.l1":"Sesi kerja berstruktur bersama jurutera kami",
+  "audit.l2":"Pemetaan penuh aliran kerja dan kesesakan anda",
+  "audit.l3":"Pelan hala tuju automasi tersuai yang kekal milik anda",
+  "audit.l4":"ROI terjamin — atau wang anda dikembalikan",
+  "audit.remote":"Jarak jauh","audit.onsite":"Di lokasi","audit.from":"dari","audit.from2":"dari",
+  "audit.mb":"Jaminan wang dikembalikan","audit.cta":"Tempah audit →",
+  "pfaq.kicker":"Jawapan pantas","pfaq.h2":"Soalan harga, dijawab.",
+  "pfaq.q1":"Bolehkah saya menukar ejen kemudian?",
+  "pfaq.a1":"Ya. Tukar mana-mana daripada lapan pakar masuk dan keluar bila-bila masa anda mahu, dan naik taraf daripada Plus ke Pro sebaik sahaja anda perlukan lebih banyak bantuan. CRM dan data anda kekal seperti sedia ada.",
+  "pfaq.q2":"Bagaimana diskaun tahunan 20% berfungsi?",
+  "pfaq.a2":"Bayar dua belas bulan di hadapan dan setiap peringkat turun 20%: Base $151/bulan, Plus $199/bulan, Pro $239/bulan. Sistem sama, ejen sama, harga lebih rendah.",
+  "pfaq.q3":"Adakah saya perlukan pasukan teknikal?",
+  "pfaq.a3":"Tidak. Kami mendokumentasikan segalanya dalam bahasa mudah dan melatih pasukan anda sehingga sistem itu benar-benar milik mereka. Retainer pilihan meliputi apa-apa yang teknikal selepas penyerahan.",
+  "pfaq.q4":"Adakah ejen akan membuat kesilapan dengan pelanggan saya?",
+  "pfaq.a4":"Tindakan sensitif — menghantar wang, menge-mel VIP, apa-apa yang tidak boleh diundur — didraf dan menunggu kelulusan satu sentuhan anda. Kawalan dan log audit penuh dibina dalam setiap penempatan.",
+  "pfaq.cta":"Semua soalan →","pfaq.cta2":"Tanya kami terus →",
+  "pcta.kicker":"Mula sekarang","pcta.h2":"Kunci pelan anda dengan panggilan 45 minit.",
+  "pcta.lead":"Kami akan mengesahkan peringkat yang betul, ejen yang betul, dan garis masa konkrit untuk perniagaan anda — tanpa tekanan, tanpa obligasi.",
+  "pcta.b1":"Tempah Panggilan Penemuan","pcta.b2":"Tulis kepada kami dahulu →",
+  "ft.blurb":"Sistem CRM tersuai yang dikendalikan oleh ejen AI autonomi. Dibina, ditempatkan, dan diserahkan — sistem milik anda selamanya.",
+  "ft.product":"Produk","ft.crm":"Platform CRM","ft.agents":"Ejen AI","ft.how":"Cara Ia Berfungsi","ft.pricing":"Harga",
+  "ft.agentscol":"Ejen","ft.a1":"Jualan","ft.a2":"Penyambut","ft.a3":"Sokongan","ft.a4":"Petunjuk",
+  "ft.company":"Syarikat","ft.about":"Tentang Kami","ft.industries":"Industri","ft.cases":"Kajian Kes","ft.contact":"Hubungi",
+  "ft.resources":"Sumber","ft.services":"Perkhidmatan","ft.imprint":"Imprin","ft.privacy":"Privasi",
+  "ft.copy":"© 2026 WeBuild Agency. Hak cipta terpelihara."
+},
+de: {
+  "nav.crm":"CRM-Plattform","nav.agents":"KI-Agenten","nav.how":"So funktioniert's","nav.services":"Leistungen","nav.pricing":"Preise","nav.company":"Unternehmen","nav.industries":"Branchen","nav.cases":"Fallstudien","nav.about":"Über uns","nav.faq":"FAQ","nav.contact":"Kontakt","nav.book":"Gespräch buchen →",
+  "nav.crm.m":"CRM-Plattform","nav.agents.m":"KI-Agenten","nav.how.m":"So funktioniert's","nav.services.m":"Leistungen","nav.pricing.m":"Preise","nav.industries.m":"Branchen","nav.cases.m":"Fallstudien","nav.about.m":"Über uns","nav.faq.m":"FAQ","nav.contact.m":"Kontakt","nav.lang.m":"Sprache",
+  "ph.kicker":"Stellen Sie Ihren Plan in 20 Sekunden zusammen",
+  "ph.h1":"Plan wählen. Agenten wählen.<br><span class=\"accent\">Den Preis live mitverfolgen.</span>",
+  "ph.lead":"Starten Sie mit dem individuellen CRM als Kern, fügen Sie die Agenten hinzu, die Ihr Unternehmen braucht, und sehen Sie genau, was Sie zahlen — monatlich oder jährlich. Keine versteckten Kosten, keine Sitzplatz-Gebühren.",
+  "ph.cta1":"Meinen Plan zusammenstellen","ph.cta2":"Gespräch buchen",
+  "wx.kicker":"Keine Blackbox",
+  "wx.h2":"Wofür zahle ich eigentlich genau?",
+  "wx.lead":"Drei Dinge, in klarer Sprache: das System, die Mitarbeiter und der Aufbau. Klicken Sie sich durch.",
+  "wx.t1":"Das CRM","wx.t2":"Die Agenten","wx.t3":"Der Aufbau",
+  "wx.crm.h":"Ein System, das Ihre gesamte Kundenseite abwickelt.",
+  "wx.crm.p":"Wir bauen ein CRM rund um die Art, wie Ihr Unternehmen tatsächlich arbeitet — Ihre Pipeline-Stufen, Ihren Follow-up-Rhythmus, Ihre Rechnungen. Code und Daten gehören vollständig Ihnen; das Abo deckt Hosting, Pflege und Verbesserungen ab.",
+  "wx.crm.l1":"Pipelines, Kontakte, Deals &amp; Abrechnung — nach Ihrem Workflow modelliert",
+  "wx.crm.l2":"Hosting, Sicherheitsupdates &amp; Wartung inklusive",
+  "wx.crm.l3":"Unbegrenzte Nutzer — niemals Preise pro Sitzplatz",
+  "wx.crm.l4":"100% Ihres: Code, Daten und System — selbst wenn Sie gehen",
+  "wx.crm.cta":"CRM entdecken →",
+  "wx.crm.mt":"ihrefirma-crm",
+  "wx.crm.r1":"Aisha Rahman — Angebotsphase","wx.crm.s1":"Deal $4,200",
+  "wx.crm.r2":"Rechnung #1042 — erstellt &amp; versendet","wx.crm.s2":"Bezahlt",
+  "wx.crm.r3":"Follow-up-Aufgabe — heute fällig","wx.crm.s3":"Zugewiesen",
+  "wx.ag.h":"Benannte digitale Mitarbeiter mit echten Aufgaben.",
+  "wx.ag.p":"Jeder Agent verantwortet eine Funktion — Vertrieb, Support, E-Mail — und arbeitet rund um die Uhr in Ihrem CRM. Alles Sensible wird zuerst entworfen und wartet auf Ihre Ein-Klick-Freigabe.",
+  "wx.ag.l1":"Wählen Sie aus 8 Spezialisten; jederzeit wechselbar",
+  "wx.ag.l2":"Jeder Agent wird auf Ihren Ton, Ihre Regeln und Daten abgestimmt",
+  "wx.ag.l3":"Leitplanken &amp; Freigaben bei jeder sensiblen Aktion",
+  "wx.ag.l4":"Vollständiges Audit-Log — sehen Sie alles, was ein Agent tat, und warum",
+  "wx.ag.cta":"Alle 8 Agenten kennenlernen →",
+  "wx.ag.mt":"agenten-aktivität — letzte Nacht",
+  "wx.ag.r1":"💰 Zayn — 6 warme Leads nachgefasst","wx.ag.s1":"Erledigt",
+  "wx.ag.r2":"🛡️ Sofia — 12 Tickets über Nacht beantwortet","wx.ag.s2":"Auto",
+  "wx.ag.r3":"✉️ Elias — Antwort an VIP-Kunden entworfen","wx.ag.s3":"Wartet auf Ihr OK",
+  "wx.bp.h":"Gebaut, deployed und übergeben in Wochen.",
+  "wx.bp.p":"Kein langes IT-Projekt. Wir kartieren Ihre Workflows, bauen das System, binden Ihre Agenten ein und schulen Ihr Team, bis es wirklich ihm gehört — dokumentiert in klarer Sprache.",
+  "wx.bp.l1":"Woche 1: Audit — wir kartieren Workflows &amp; Engpässe",
+  "wx.bp.l2":"Wochen 2–3: bauen, integrieren &amp; mit Ihren Daten testen",
+  "wx.bp.l3":"Woche 4: Team-Schulung &amp; Dokumentation in klarer Sprache",
+  "wx.bp.l4":"Nach der Übergabe: Support &amp; Verbesserungen bleiben im Plan",
+  "wx.bp.cta":"Den ganzen Prozess ansehen →",
+  "wx.bp.mt":"ihr-aufbau — Zeitplan",
+  "wx.bp.r1":"Woche 1 — Audit &amp; Workflow-Kartierung","wx.bp.s1":"Erledigt",
+  "wx.bp.r2":"Wochen 2–3 — bauen &amp; integrieren","wx.bp.s2":"In Arbeit",
+  "wx.bp.r3":"Woche 4 — Schulung &amp; Übergabe","wx.bp.s3":"Geplant",
+  "wx.cta":"Verstanden — zeigen Sie mir die Zahlen ↓",
+  "b.kicker":"Plan-Baukasten","b.h2":"Stellen Sie Ihren Plan zusammen.",
+  "b.lead":"Drei Stufen, ein individuelles CRM als Kern. Schalten Sie die Abrechnung um, wählen Sie eine Stufe und dann Ihre Spezialisten.",
+  "b.monthly":"Monatlich","b.annual":"Jährlich −20%",
+  "b.base.p":"Das individuelle CRM, gebaut rund um Ihr Unternehmen. Keine Agenten — fügen Sie sie hinzu, wann immer Sie bereit sind.",
+  "b.plus.p":"Das CRM plus <strong>1 KI-Agent</strong> Ihrer Wahl aus den acht Spezialisten.",
+  "b.pro.p":"Das CRM plus <strong>3 KI-Agenten</strong> Ihrer Wahl — und Multi-Agenten-Workflows.",
+  "b.pro.tag":"Bester Wert",
+  "b.bf":"Ideal für:",
+  "b.base.bft":"Teams, die zuerst das System wollen und Agenten später.",
+  "b.plus.bft":"Teams mit einem klaren Engpass, der automatisiert werden soll.",
+  "b.pro.bft":"Teams, die eine ganze Funktion durchgängig automatisieren.",
+  "b.inc":"Was enthalten ist",
+  "b.base.i1":"Vollständiger individueller CRM-Aufbau — Pipelines, Deals, Abrechnung",
+  "b.base.i2":"Hosting, Wartung &amp; Updates",
+  "b.base.i3":"Dokumentation in klarer Sprache &amp; Team-Schulung",
+  "b.base.i4":"100% Eigentum an Code &amp; Daten",
+  "b.plus.i1":"Alles aus Base",
+  "b.plus.i2":"1 Agent Ihrer Wahl — jederzeit wechselbar",
+  "b.plus.i3":"Agent abgestimmt auf Ihren Ton, Ihre Regeln &amp; Daten",
+  "b.plus.i4":"Leitplanken &amp; Ein-Klick-Freigaben",
+  "b.pro.i1":"Alles aus Plus",
+  "b.pro.i2":"3 Agenten, die als Team arbeiten",
+  "b.pro.i3":"Multi-Agenten-Workflows — Agenten übergeben einander Aufgaben",
+  "b.pro.i4":"Bevorzugtes Onboarding &amp; Support",
+  "b.pick.h":"Wählen Sie Ihre Agenten","b.sel":"Ausgewählt",
+  "b.role.zayn":"Vertrieb","b.role.maria":"Marketing","b.role.layla":"Leads","b.role.elias":"E-Mail","b.role.sofia":"Support","b.role.adam":"Betrieb","b.role.theo":"Dokumente &amp; Abrechnung","b.role.nadia":"Empfang",
+  "b.hint":"Der Base-Plan enthält keine Agenten. Wählen Sie Plus oder Pro, um Spezialisten hinzuzufügen — oder rüsten Sie später auf.",
+  "b.note":"Tippen Sie, um einen Agenten hinzuzufügen — ist Ihr Plan voll, wird die älteste Auswahl automatisch ersetzt. <a href=\"agents.html\" class=\"accent\">Das ganze Team kennenlernen →</a>",
+  "sum.label":"Ihr Plan",
+  "sum.billed.m":"monatliche Abrechnung","sum.billed.a":"jährliche Abrechnung — 20% gespart",
+  "sum.plan":"Plan","sum.agents":"Agenten","sum.save":"Jährliche Ersparnis",
+  "sum.cta":"Gespräch buchen und Plan sichern →",
+  "sum.nopay":"Keine Zahlung jetzt — wir bestätigen den Umfang im Gespräch.",
+  "sum.note":"Jeder Plan enthält das vollständige individuelle CRM und 100% Eigentum. Agenten jederzeit wechselbar.",
+  "roi.kicker":"ROI-Rechner",
+  "roi.h2":"Vergleichen Sie mit der Stelle, die Sie sonst besetzen würden.",
+  "roi.lead":"Ziehen Sie den Regler auf die monatlichen Kosten der Stelle, die Sie gerade besetzen wollen — und sehen Sie, was ein Agenten-Plan spart.",
+  "roi.lbl":"Monatliche Kosten der Stelle, die Sie sonst besetzen würden",
+  "roi.plus":"Plus · 1 Agent","roi.pro":"Pro · 3 Agenten",
+  "roi.o1":"Agenten-Plan kostet","roi.o2":"Sie sparen pro Monat","roi.o3":"Sie sparen pro Jahr",
+  "roi.pb1":"Ein Agenten-Plan auf","roi.pb2":"kostet","roi.pb3":"dieser einen Stelle — und er arbeitet rund um die Uhr.",
+  "roi.fine":"Basierend auf monatlicher Abrechnung. Jährliche Abrechnung spart weitere 20%.",
+  "roi.cta":"Gespräch buchen — rechnen wir es gemeinsam durch →",
+  "cmp.kicker":"Vergleich","cmp.h2":"Was in jedem Plan steckt.",
+  "cmp.t0":"Enthalten",
+  "cmp.r1":"Individuelles CRM &amp; Eigentum","cmp.r2":"KI-Agenten","cmp.r3":"Auswahl aus 8 Spezialisten","cmp.r4":"Multi-Agenten-Workflows","cmp.r5":"Bevorzugtes Onboarding","cmp.r6":"Monatlich","cmp.r7":"Jährlich (−20%)",
+  "cmp.ctaL":"Noch am Vergleichen? Sprechen wir es durch.","cmp.cta":"Gespräch buchen →",
+  "audit.kicker":"Noch nicht bereit für ein Abo?","audit.h":"Starten Sie mit einem einmaligen KI-Audit.",
+  "audit.p":"Eine strukturierte Session, in der wir Ihre Workflows kartieren, genau herausfinden, wo Agenten passen — und wo nicht — und Ihnen eine individuelle Roadmap übergeben, die Sie behalten, was auch immer Sie als Nächstes entscheiden. Der ROI ist garantiert.",
+  "audit.l1":"Strukturierte Arbeitssession mit unseren Ingenieuren",
+  "audit.l2":"Vollständige Kartierung Ihrer Workflows und Engpässe",
+  "audit.l3":"Eine individuelle Automatisierungs-Roadmap, die Sie behalten",
+  "audit.l4":"Garantierter ROI — oder Geld zurück",
+  "audit.remote":"Remote","audit.onsite":"Vor Ort","audit.from":"ab","audit.from2":"ab",
+  "audit.mb":"Geld-zurück-Garantie","audit.cta":"Audit buchen →",
+  "pfaq.kicker":"Schnelle Antworten","pfaq.h2":"Preisfragen, beantwortet.",
+  "pfaq.q1":"Kann ich Agenten später wechseln?",
+  "pfaq.a1":"Ja. Tauschen Sie jeden der acht Spezialisten jederzeit ein und aus — und wechseln Sie von Plus zu Pro, sobald Sie mehr Unterstützung brauchen. Ihr CRM und Ihre Daten bleiben genau, wie sie sind.",
+  "pfaq.q2":"Wie funktioniert der 20%-Jahresrabatt?",
+  "pfaq.a2":"Zahlen Sie zwölf Monate im Voraus und jede Stufe sinkt um 20%: Base $151/Monat, Plus $199/Monat, Pro $239/Monat. Gleiches System, gleiche Agenten, niedrigerer Preis.",
+  "pfaq.q3":"Brauche ich ein technisches Team?",
+  "pfaq.a3":"Nein. Wir dokumentieren alles in klarer Sprache und schulen Ihr Team, bis das System wirklich ihm gehört. Ein optionaler Retainer deckt alles Technische nach der Übergabe ab.",
+  "pfaq.q4":"Machen Agenten Fehler bei meinen Kunden?",
+  "pfaq.a4":"Sensible Aktionen — Geld senden, VIPs anschreiben, alles Unumkehrbare — werden entworfen und warten auf Ihre Ein-Klick-Freigabe. Leitplanken und ein vollständiges Audit-Log sind in jedes Deployment eingebaut.",
+  "pfaq.cta":"Alle Fragen →","pfaq.cta2":"Fragen Sie uns direkt →",
+  "pcta.kicker":"Loslegen","pcta.h2":"Sichern Sie sich Ihren Plan mit einem 45-minütigen Gespräch.",
+  "pcta.lead":"Wir bestätigen die richtige Stufe, die richtigen Agenten und einen konkreten Zeitplan für Ihr Unternehmen — ohne Druck, ohne Verpflichtung.",
+  "pcta.b1":"Erstgespräch buchen","pcta.b2":"Lieber zuerst schreiben →",
+  "ft.blurb":"Individuelle CRM-Systeme, betrieben von autonomen KI-Agenten. Gebaut, deployed und übergeben — Systeme, die Ihnen für immer gehören.",
+  "ft.product":"Produkt","ft.crm":"CRM-Plattform","ft.agents":"KI-Agenten","ft.how":"So funktioniert's","ft.pricing":"Preise",
+  "ft.agentscol":"Agenten","ft.a1":"Vertrieb","ft.a2":"Empfang","ft.a3":"Support","ft.a4":"Leads",
+  "ft.company":"Unternehmen","ft.about":"Über uns","ft.industries":"Branchen","ft.cases":"Fallstudien","ft.contact":"Kontakt",
+  "ft.resources":"Ressourcen","ft.services":"Leistungen","ft.imprint":"Impressum","ft.privacy":"Datenschutz",
+  "ft.copy":"© 2026 WeBuild Agency. Alle Rechte vorbehalten."
+}
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

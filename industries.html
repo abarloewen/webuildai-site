@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industries — WeBuildAI</title>
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:title" content="Industries — WeBuildAI">
+<meta property="og:description" content="Custom CRM systems and autonomous AI agents built for real estate, law firms, trades, accounting, medical practices, agencies, e-commerce and professional services.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WeBuildAI">
+<meta name="description" content="Custom CRM systems and autonomous AI agents built for real estate, law firms, trades, accounting, medical practices, agencies, e-commerce and professional services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+    <nav class="nav-links">
+      <a href="crm.html" data-i18n="nav.crm">CRM Platform</a>
+      <a href="agents.html" data-i18n="nav.agents">AI Agents</a>
+      <a href="how-it-works.html" data-i18n="nav.how">How It Works</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <div class="dropdown">
+        <a tabindex="0" data-i18n="nav.company">Company</a>
+        <div class="dropdown-menu">
+          <a href="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="case-studies.html" data-i18n="nav.cases">Case Studies</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ms">BM</button>
+        <button data-lang="de">DE</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary js-book" data-i18n="nav.book">Book a Call →</a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="crm.html" data-i18n="nav.crm.m">CRM Platform</a>
+    <a href="agents.html" data-i18n="nav.agents.m">AI Agents</a>
+    <a href="how-it-works.html" data-i18n="nav.how.m">How It Works</a>
+    <a href="services.html" data-i18n="nav.services.m">Services</a>
+    <a href="pricing.html" data-i18n="nav.pricing.m">Pricing</a>
+    <a href="industries.html" data-i18n="nav.industries.m">Industries</a>
+    <a href="case-studies.html" data-i18n="nav.cases.m">Case Studies</a>
+    <a href="about.html" data-i18n="nav.about.m">About</a>
+    <a href="faq.html" data-i18n="nav.faq.m">FAQ</a>
+    <a href="contact.html" data-i18n="nav.contact.m">Contact</a>
+    <div class="mm-group" data-i18n="nav.lang.m">Language</div>
+    <div class="lang-switch" style="align-self:flex-start;margin-top:8px">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ms">BM</button>
+      <button data-lang="de">DE</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker"><span class="dot"></span> <span data-i18n="ih.kicker">Who we build for</span></span>
+    <h1 data-i18n="ih.h1">Built for how your industry <span class="accent">actually works.</span></h1>
+    <p class="lead" data-i18n="ih.lead">A generic CRM forces every business into the same boxes. Ours starts from your vertical's real workflow — the enquiries, deadlines, jobs and follow-ups that make or lose you money — and puts agents on the parts humans hate doing.</p>
+    <div class="hero-cta">
+      <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="ih.cta1">Book a Discovery Call</a>
+      <a href="case-studies.html" class="btn btn-ghost btn-lg" data-i18n="ih.cta2">See example results →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INDUSTRIES GRID ================= -->
+<section class="section" style="padding-top:50px">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker plain" data-i18n="ig.kicker">Eight verticals</span>
+      <h2 data-i18n="ig.h2">Same engine. Different machine for each trade.</h2>
+      <p class="lead" data-i18n="ig.lead">Every build pairs a CRM modelled on your vertical with the agents that fit it best. Here's what that looks like, industry by industry.</p>
+    </div>
+
+    <div class="grid grid-2" style="gap:22px">
+
+      <!-- Real Estate -->
+      <div class="panel reveal">
+        <span class="badge" data-i18n="re.badge">Real Estate</span>
+        <h3 style="font-size:1.4rem" data-i18n="re.h">From portal enquiry to booked viewing — automatically.</h3>
+        <p class="muted" data-i18n="re.pain">Enquiries land from portals, WhatsApp and walk-ins; agents reply when they can, viewings live in personal calendars, and the hottest buyer of the week gets answered on Monday — by a competitor.</p>
+        <ul class="checklist">
+          <li data-i18n="re.l1">Enquiry-to-viewing pipeline per listing, with source tracking</li>
+          <li data-i18n="re.l2">Buyer profiles — budget, area, urgency — enriched on first contact</li>
+          <li data-i18n="re.l3">Vendor reporting fed automatically from live activity</li>
+        </ul>
+        <div class="chips"><a class="chip lit" href="agents-layla.html">Layla · <span data-i18n="role.leads">Lead Gen</span></a><a class="chip lit" href="agents-zayn.html">Zayn · <span data-i18n="role.sales">Sales</span></a></div>
+        <div class="card" style="margin-top:20px;padding:18px;background:var(--surface-2)">
+          <div style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px" data-i18n="ind.scen">Mini scenario</div>
+          <p class="muted" style="font-size:.92rem;margin:0" data-i18n="re.scen">A portal enquiry arrives at 9:40 pm. Layla qualifies budget and suburb in chat, Zayn offers Saturday's two open slots, and by 9:46 pm the viewing is booked, logged, and on the agent's calendar.</p>
+        </div>
+      </div>
+
+      <!-- Law Firms -->
+      <div class="panel reveal d1">
+        <span class="badge" data-i18n="law.badge">Law Firms</span>
+        <h3 style="font-size:1.4rem" data-i18n="law.h">Intake, conflict checks and drafts — with the partner in the loop.</h3>
+        <p class="muted" data-i18n="law.pain">New matters arrive as long emails, conflict checks mean searching old folders, and senior fee-earners burn billable hours drafting routine letters and chasing signatures.</p>
+        <ul class="checklist">
+          <li data-i18n="law.l1">Matter pipeline from intake to close, with status visible firm-wide</li>
+          <li data-i18n="law.l2">Conflict-check register queried automatically on every new intake</li>
+          <li data-i18n="law.l3">Document drafting with mandatory partner approval before anything leaves</li>
+        </ul>
+        <div class="chips"><a class="chip lit" href="agents-elias.html">Elias · <span data-i18n="role.email">Email</span></a><a class="chip lit" href="agents-theo.html">Theo · <span data-i18n="role.docs">Docs &amp; Billing</span></a></div>
+        <div class="card" style="margin-top:20px;padding:18px;background:var(--surface-2)">
+          <div style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px" data-i18n="ind.scen">Mini scenario</div>
+          <p class="muted" style="font-size:.92rem;margin:0" data-i18n="law.scen">An intake email arrives overnight. Elias extracts the parties and matter type, runs the conflict check, and opens the file. Theo drafts the engagement letter — it waits in the approval queue for the partner's one tap at 8 am.</p>
+        </div>
+      </div>
+
+      <!-- Trades -->
+      <div class="panel reveal">
+        <span class="badge" data-i18n="tr.badge">Trades &amp; Home Services</span>
+        <h3 style="font-size:1.4rem" data-i18n="tr.h">Every missed call becomes a booked job.</h3>
+        <p class="muted" data-i18n="tr.pain">The phone rings while you're under a sink. The voicemail never gets returned, the quote you promised on Tuesday is forgotten, and the job book is a diary on the dashboard of the van.</p>
+        <ul class="checklist">
+          <li data-i18n="tr.l1">Job pipeline from first call to paid invoice</li>
+          <li data-i18n="tr.l2">Crew scheduling with travel-aware time slots</li>
+          <li data-i18n="tr.l3">Automatic quote follow-ups until answered — politely persistent</li>
+        </ul>
+        <div class="chips"><a class="chip lit" href="agents-nadia.html">Nadia · <span data-i18n="role.reception">Reception</span></a><a class="chip lit" href="agents-zayn.html">Zayn · <span data-i18n="role.sales">Sales</span></a></div>
+        <div class="card" style="margin-top:20px;padding:18px;background:var(--surface-2)">
+          <div style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px" data-i18n="ind.scen">Mini scenario</div>
+          <p class="muted" style="font-size:.92rem;margin:0" data-i18n="tr.scen">A burst-pipe call comes in while the whole crew is on site. Nadia answers, captures address and urgency, and books the emergency slot. Zayn texts the quote for approval — the job is confirmed before the plumber dries his hands.</p>
+        </div>
+      </div>
+
+      <!-- Accounting -->
+      <div class="panel reveal d1">
+        <span class="badge" data-i18n="ac.badge">Accounting Firms</span>
+        <h3 style="font-size:1.4rem" data-i18n="ac.h">Deadlines tracked. Documents chased. Bills sent.</h3>
+        <p class="muted" data-i18n="ac.pain">Filing season means spreadsheets of deadlines, dozens of clients who haven't sent their documents, and partners doing unbillable chasing instead of advisory work that actually pays.</p>
+        <ul class="checklist">
+          <li data-i18n="ac.l1">Deadline calendar per client and entity — nothing slips silently</li>
+          <li data-i18n="ac.l2">Document checklists with automated, escalating chase sequences</li>
+          <li data-i18n="ac.l3">Billing status tied to work stage — invoices go out when work completes</li>
+        </ul>
+        <div class="chips"><a class="chip lit" href="agents-adam.html">Adam · <span data-i18n="role.ops">Operations</span></a><a class="chip lit" href="agents-theo.html">Theo · <span data-i18n="role.docs">Docs &amp; Billing</span></a></div>
+        <div class="card" style="margin-top:20px;padding:18px;background:var(--surface-2)">
+          <div style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px" data-i18n="ind.scen">Mini scenario</div>
+          <p class="muted" style="font-size:.92rem;margin:0" data-i18n="ac.scen">A client's filing deadline is 14 days out and three documents are missing. Adam sends the third, firmer chase and flags it to the manager. The morning the file completes, Theo drafts the invoice — out the same day, not next quarter.</p>
+        </div>
+      </div>
+
+      <!-- Medical & Dental -->
+      <div class="panel reveal">
+        <span class="badge" data-i18n="md.badge">Medical &amp; Dental Practices</span>
+        <h3 style="font-size:1.4rem" data-i18n="md.h">A calm front desk — and data that never leaves the practice.</h3>
+        <p class="muted" data-i18n="md.pain">Reception juggles a ringing phone and a full waiting room, no-shows punch holes in the day, and six-month recalls quietly lapse because nobody has time to work the list.</p>
+        <ul class="checklist">
+          <li data-i18n="md.l1">Patient journeys — bookings, reminders, recalls — in one schedule</li>
+          <li data-i18n="md.l2">Automated confirmations and reminders that actually cut no-shows</li>
+          <li data-i18n="md.l3">Privacy-first: <a href="services.html#cage" class="accent">self-hosted "cage" deployment</a> keeps records on your own server</li>
+        </ul>
+        <div class="chips"><a class="chip lit" href="agents-nadia.html">Nadia · <span data-i18n="role.reception">Reception</span></a><a class="chip lit" href="agents-sofia.html">Sofia · <span data-i18n="role.support">Support</span></a></div>
+        <div class="card" style="margin-top:20px;padding:18px;background:var(--surface-2)">
+          <div style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px" data-i18n="ind.scen">Mini scenario</div>
+          <p class="muted" style="font-size:.92rem;margin:0" data-i18n="md.scen">A patient's six-month recall comes due. Sofia sends a friendly reminder with open slots; the patient replies "Tuesday?" and Nadia books it, confirms it, and schedules the 24-hour reminder — all on the practice's own hardware.</p>
+        </div>
+      </div>
+
+      <!-- Agencies -->
+      <div class="panel reveal d1">
+        <span class="badge" data-i18n="ag.badge">Agencies</span>
+        <h3 style="font-size:1.4rem" data-i18n="ag.h">Client reporting and campaign ops, off your plate.</h3>
+        <p class="muted" data-i18n="ag.pain">Every Friday dies to reporting decks. Campaign status lives across five tools, retainer hours leak untracked, and account managers spend more time describing the work than doing it.</p>
+        <ul class="checklist">
+          <li data-i18n="ag.l1">Client accounts with campaigns, deliverables and retainer hours in one view</li>
+          <li data-i18n="ag.l2">Live reporting assembled from actual campaign data — not screenshots</li>
+          <li data-i18n="ag.l3">Campaign ops checklists that move themselves forward</li>
+        </ul>
+        <div class="chips"><a class="chip lit" href="agents-maria.html">Maria · <span data-i18n="role.marketing">Marketing</span></a><a class="chip lit" href="agents-adam.html">Adam · <span data-i18n="role.ops">Operations</span></a></div>
+        <div class="card" style="margin-top:20px;padding:18px;background:var(--surface-2)">
+          <div style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px" data-i18n="ind.scen">Mini scenario</div>
+          <p class="muted" style="font-size:.92rem;margin:0" data-i18n="ag.scen">It's the last day of the month. Adam compiles each client's report from live campaign data, Maria drafts the narrative summary in the agency's voice, and account leads spend Friday reviewing — not assembling.</p>
+        </div>
+      </div>
+
+      <!-- E-commerce -->
+      <div class="panel reveal">
+        <span class="badge" data-i18n="ec.badge">E-commerce</span>
+        <h3 style="font-size:1.4rem" data-i18n="ec.h">Support that scales with orders — and customers who come back.</h3>
+        <p class="muted" data-i18n="ec.pain">Every promotion floods the inbox with "where is my order?", the ticket backlog grows overnight, and customers who lapsed 90 days ago are never contacted again — pure margin left on the table.</p>
+        <ul class="checklist">
+          <li data-i18n="ec.l1">Customer profiles with full order and conversation history</li>
+          <li data-i18n="ec.l2">Support queue triaged by intent — tracking questions answered instantly</li>
+          <li data-i18n="ec.l3">Win-back segments that trigger themselves when customers go quiet</li>
+        </ul>
+        <div class="chips"><a class="chip lit" href="agents-sofia.html">Sofia · <span data-i18n="role.support">Support</span></a><a class="chip lit" href="agents-maria.html">Maria · <span data-i18n="role.marketing">Marketing</span></a></div>
+        <div class="card" style="margin-top:20px;padding:18px;background:var(--surface-2)">
+          <div style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px" data-i18n="ind.scen">Mini scenario</div>
+          <p class="muted" style="font-size:.92rem;margin:0" data-i18n="ec.scen">A "where's my order?" ticket lands at midnight. Sofia replies in two minutes with live tracking and a delivery window. Meanwhile Maria's win-back flow notices 214 customers hit the 90-day mark — and sends each a personalised reason to return.</p>
+        </div>
+      </div>
+
+      <!-- Professional Services -->
+      <div class="panel reveal d1">
+        <span class="badge" data-i18n="ps.badge">Professional Services</span>
+        <h3 style="font-size:1.4rem" data-i18n="ps.h">Proposals out faster. Follow-ups that never lapse.</h3>
+        <p class="muted" data-i18n="ps.pain">Consultants, engineers, advisors — the work is excellent, but proposals take a week to leave the building, follow-ups depend on whoever remembers, and the pipeline is a feeling rather than a number.</p>
+        <ul class="checklist">
+          <li data-i18n="ps.l1">Engagement pipeline from first conversation to signed scope</li>
+          <li data-i18n="ps.l2">Proposal drafting from call notes, in your templates and tone</li>
+          <li data-i18n="ps.l3">Structured follow-up cadences until every proposal gets an answer</li>
+        </ul>
+        <div class="chips"><a class="chip lit" href="agents-zayn.html">Zayn · <span data-i18n="role.sales">Sales</span></a><a class="chip lit" href="agents-elias.html">Elias · <span data-i18n="role.email">Email</span></a></div>
+        <div class="card" style="margin-top:20px;padding:18px;background:var(--surface-2)">
+          <div style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px" data-i18n="ind.scen">Mini scenario</div>
+          <p class="muted" style="font-size:.92rem;margin:0" data-i18n="ps.scen">A discovery call ends at 3 pm. By 3:20, Elias has drafted the proposal email from the call notes in the firm's template. Zayn follows up on day 3 and day 7 — the deal closes without a single "just bumping this" written by a human.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= DON'T SEE YOUR INDUSTRY ================= -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="panel bright reveal" style="text-align:center">
+      <h2 style="font-size:1.6rem" data-i18n="miss.h">Don't see your industry?</h2>
+      <p class="lead center" style="margin:0 auto 24px" data-i18n="miss.p">Good — that's the point. The CRM is custom by definition: we model whatever your business actually does, then fit the right agents around it. These eight are just the patterns we see most often.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="miss.cta">Tell us how your business works</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="kicker plain" data-i18n="cta.kicker">Get started</span>
+      <h2 data-i18n="cta.h2">Your industry. Your workflow. Your system.</h2>
+      <p class="lead" data-i18n="cta.lead">A 45-minute, no-pressure call. We map how your vertical actually runs, show you where agents fit — and where they don't — and give you a clear recommendation.</p>
+      <div class="pill-row" style="justify-content:center">
+        <a href="contact.html" class="btn btn-primary btn-lg js-book" data-i18n="cta.b1">Book a Discovery Call</a>
+        <a href="how-it-works.html" class="btn btn-ghost btn-lg" data-i18n="cta.b2">See how it works</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="logo.svg" alt="WeBuildAI logo">WeBuild<b>AI</b></a>
+        <p data-i18n="ft.blurb">Custom CRM systems run by autonomous AI agents. Built, deployed, and handed over — systems you own forever.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.product">Product</h4>
+        <a href="crm.html" data-i18n="ft.crm">CRM Platform</a>
+        <a href="agents.html" data-i18n="ft.agents">AI Agents</a>
+        <a href="how-it-works.html" data-i18n="ft.how">How It Works</a>
+        <a href="pricing.html" data-i18n="ft.pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.agentscol">Agents</h4>
+        <a href="agents-zayn.html">Zayn · <span data-i18n="ft.a1">Sales</span></a>
+        <a href="agents-nadia.html">Nadia · <span data-i18n="ft.a2">Reception</span></a>
+        <a href="agents-sofia.html">Sofia · <span data-i18n="ft.a3">Support</span></a>
+        <a href="agents-layla.html">Layla · <span data-i18n="ft.a4">Leads</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.company">Company</h4>
+        <a href="about.html" data-i18n="ft.about">About</a>
+        <a href="industries.html" data-i18n="ft.industries">Industries</a>
+        <a href="case-studies.html" data-i18n="ft.cases">Case Studies</a>
+        <a href="contact.html" data-i18n="ft.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="ft.resources">Resources</h4>
+        <a href="services.html" data-i18n="ft.services">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="imprint.html" data-i18n="ft.imprint">Imprint</a>
+        <a href="privacy.html" data-i18n="ft.privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="ft.copy">© 2026 WeBuild Agency. All rights reserved.</span>
+      <span class="loc">SYDNEY, AUSTRALIA · KUALA LUMPUR, MALAYSIA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.I18N = {
+ms: {
+  "nav.crm":"Platform CRM","nav.agents":"Ejen AI","nav.how":"Cara Ia Berfungsi","nav.services":"Perkhidmatan","nav.pricing":"Harga","nav.company":"Syarikat","nav.industries":"Industri","nav.cases":"Kajian Kes","nav.about":"Tentang Kami","nav.faq":"Soalan Lazim","nav.contact":"Hubungi","nav.book":"Tempah Panggilan →",
+  "nav.crm.m":"Platform CRM","nav.agents.m":"Ejen AI","nav.how.m":"Cara Ia Berfungsi","nav.services.m":"Perkhidmatan","nav.pricing.m":"Harga","nav.industries.m":"Industri","nav.cases.m":"Kajian Kes","nav.about.m":"Tentang Kami","nav.faq.m":"Soalan Lazim","nav.contact.m":"Hubungi","nav.lang.m":"Bahasa",
+  "ih.kicker":"Untuk siapa kami membina",
+  "ih.h1":"Dibina mengikut cara industri anda <span class=\"accent\">benar-benar berfungsi.</span>",
+  "ih.lead":"CRM generik memaksa setiap perniagaan ke dalam kotak yang sama. Kami bermula daripada aliran kerja sebenar industri anda — pertanyaan, tarikh akhir, kerja dan susulan yang menentukan untung rugi anda — dan meletakkan ejen pada bahagian yang manusia paling tidak suka lakukan.",
+  "ih.cta1":"Tempah Panggilan Penemuan","ih.cta2":"Lihat contoh hasil →",
+  "ig.kicker":"Lapan industri","ig.h2":"Enjin yang sama. Mesin berbeza untuk setiap bidang.",
+  "ig.lead":"Setiap binaan menggandingkan CRM yang dimodelkan pada industri anda dengan ejen yang paling sesuai. Inilah rupanya, industri demi industri.",
+  "role.sales":"Jualan","role.leads":"Penjanaan Petunjuk","role.email":"E-mel","role.support":"Sokongan","role.ops":"Operasi","role.docs":"Dokumen &amp; Pengebilan","role.reception":"Penyambut","role.marketing":"Pemasaran",
+  "ind.scen":"Senario ringkas",
+  "re.badge":"Hartanah","re.h":"Daripada pertanyaan portal kepada lawatan yang ditempah — secara automatik.",
+  "re.pain":"Pertanyaan masuk dari portal, WhatsApp dan kunjungan; ejen membalas bila sempat, lawatan tersimpan dalam kalendar peribadi, dan pembeli paling berpotensi minggu itu dijawab pada hari Isnin — oleh pesaing.",
+  "re.l1":"Saluran pertanyaan-ke-lawatan bagi setiap penyenaraian, dengan penjejakan sumber",
+  "re.l2":"Profil pembeli — bajet, kawasan, kesegeraan — diperkaya pada sentuhan pertama",
+  "re.l3":"Laporan kepada pemilik dijana automatik daripada aktiviti langsung",
+  "re.scen":"Pertanyaan portal tiba pada 9:40 malam. Layla melayakkan bajet dan kawasan melalui sembang, Zayn menawarkan dua slot terbuka hari Sabtu, dan pada 9:46 malam lawatan sudah ditempah, direkod, dan masuk ke kalendar ejen.",
+  "law.badge":"Firma Guaman","law.h":"Pengambilan, semakan konflik dan draf — dengan rakan kongsi dalam gelung.",
+  "law.pain":"Kes baharu tiba sebagai e-mel panjang, semakan konflik bermakna mencari folder lama, dan peguam kanan membakar jam bolehbil untuk mendraf surat rutin dan mengejar tandatangan.",
+  "law.l1":"Saluran kes daripada pengambilan hingga selesai, dengan status kelihatan di seluruh firma",
+  "law.l2":"Daftar semakan konflik disemak automatik pada setiap pengambilan baharu",
+  "law.l3":"Pendrafan dokumen dengan kelulusan wajib rakan kongsi sebelum apa-apa dihantar",
+  "law.scen":"E-mel pengambilan tiba pada waktu malam. Elias mengekstrak pihak-pihak dan jenis kes, menjalankan semakan konflik, dan membuka fail. Theo mendraf surat pelantikan — ia menunggu dalam barisan kelulusan untuk satu sentuhan rakan kongsi pada 8 pagi.",
+  "tr.badge":"Tukang &amp; Perkhidmatan Rumah","tr.h":"Setiap panggilan terlepas menjadi kerja yang ditempah.",
+  "tr.pain":"Telefon berdering semasa anda di bawah sinki. Mel suara tidak pernah dibalas, sebut harga yang dijanjikan hari Selasa dilupakan, dan buku kerja hanyalah diari di papan pemuka van.",
+  "tr.l1":"Saluran kerja daripada panggilan pertama hingga invois dibayar",
+  "tr.l2":"Penjadualan kru dengan slot masa mengambil kira perjalanan",
+  "tr.l3":"Susulan sebut harga automatik sehingga dijawab — gigih dengan sopan",
+  "tr.scen":"Panggilan paip pecah masuk ketika seluruh kru berada di tapak. Nadia menjawab, merekod alamat dan kesegeraan, dan menempah slot kecemasan. Zayn menghantar sebut harga untuk kelulusan — kerja disahkan sebelum tukang paip sempat mengeringkan tangan.",
+  "ac.badge":"Firma Perakaunan","ac.h":"Tarikh akhir dijejak. Dokumen dikejar. Bil dihantar.",
+  "ac.pain":"Musim pemfailan bermakna hamparan tarikh akhir, berpuluh pelanggan yang belum menghantar dokumen, dan rakan kongsi membuat kerja mengejar tanpa bil dan bukannya kerja nasihat yang benar-benar membayar.",
+  "ac.l1":"Kalendar tarikh akhir bagi setiap pelanggan dan entiti — tiada yang terlepas secara senyap",
+  "ac.l2":"Senarai semak dokumen dengan jujukan kejaran automatik yang meningkat",
+  "ac.l3":"Status pengebilan terikat pada peringkat kerja — invois keluar sebaik kerja selesai",
+  "ac.scen":"Tarikh akhir pemfailan pelanggan tinggal 14 hari dan tiga dokumen masih belum diterima. Adam menghantar kejaran ketiga yang lebih tegas dan memaklumkan pengurus. Pada pagi fail itu lengkap, Theo mendraf invois — keluar hari yang sama, bukan suku berikutnya.",
+  "md.badge":"Klinik Perubatan &amp; Pergigian","md.h":"Meja depan yang tenang — dan data yang tidak pernah meninggalkan klinik.",
+  "md.pain":"Penyambut tetamu mengimbangi telefon berdering dan ruang menunggu penuh, ketidakhadiran melubangkan jadual hari itu, dan panggilan semula enam bulan luput senyap kerana tiada siapa sempat mengurus senarainya.",
+  "md.l1":"Perjalanan pesakit — tempahan, peringatan, panggilan semula — dalam satu jadual",
+  "md.l2":"Pengesahan dan peringatan automatik yang benar-benar mengurangkan ketidakhadiran",
+  "md.l3":"Privasi diutamakan: <a href=\"services.html#cage\" class=\"accent\">penempatan \"sangkar\" dihos sendiri</a> memastikan rekod kekal pada pelayan anda sendiri",
+  "md.scen":"Panggilan semula enam bulan pesakit tiba masanya. Sofia menghantar peringatan mesra dengan slot terbuka; pesakit membalas \"Selasa?\" dan Nadia menempahnya, mengesahkannya, dan menjadualkan peringatan 24 jam — semuanya pada perkakasan klinik sendiri.",
+  "ag.badge":"Agensi","ag.h":"Laporan pelanggan dan operasi kempen, diambil alih.",
+  "ag.pain":"Setiap Jumaat lenyap untuk dek laporan. Status kempen tersebar di lima alat, jam retainer bocor tanpa dijejak, dan pengurus akaun menghabiskan lebih banyak masa menerangkan kerja daripada melakukannya.",
+  "ag.l1":"Akaun pelanggan dengan kempen, hasil kerja dan jam retainer dalam satu paparan",
+  "ag.l2":"Laporan langsung dihimpun daripada data kempen sebenar — bukan tangkapan skrin",
+  "ag.l3":"Senarai semak operasi kempen yang bergerak sendiri ke hadapan",
+  "ag.scen":"Hari terakhir bulan. Adam menghimpun laporan setiap pelanggan daripada data kempen langsung, Maria mendraf ringkasan naratif dalam gaya agensi, dan ketua akaun menghabiskan Jumaat menyemak — bukan menghimpun.",
+  "ec.badge":"E-dagang","ec.h":"Sokongan yang berskala dengan pesanan — dan pelanggan yang kembali.",
+  "ec.pain":"Setiap promosi membanjiri peti masuk dengan \"di mana pesanan saya?\", tunggakan tiket bertambah semalaman, dan pelanggan yang tidak aktif 90 hari tidak pernah dihubungi semula — margin tulen ditinggalkan di atas meja.",
+  "ec.l1":"Profil pelanggan dengan sejarah penuh pesanan dan perbualan",
+  "ec.l2":"Barisan sokongan disusun mengikut niat — soalan penjejakan dijawab serta-merta",
+  "ec.l3":"Segmen menarik-kembali yang tercetus sendiri apabila pelanggan menjadi senyap",
+  "ec.scen":"Tiket \"di mana pesanan saya?\" tiba tengah malam. Sofia membalas dalam dua minit dengan penjejakan langsung dan tetingkap penghantaran. Sementara itu aliran menarik-kembali Maria mengesan 214 pelanggan mencapai tanda 90 hari — dan menghantar sebab peribadi untuk kembali kepada setiap seorang.",
+  "ps.badge":"Perkhidmatan Profesional","ps.h":"Cadangan keluar lebih pantas. Susulan yang tidak pernah luput.",
+  "ps.pain":"Perunding, jurutera, penasihat — kerjanya cemerlang, tetapi cadangan mengambil seminggu untuk keluar, susulan bergantung pada siapa yang ingat, dan saluran jualan adalah perasaan dan bukannya angka.",
+  "ps.l1":"Saluran tugasan daripada perbualan pertama hingga skop ditandatangani",
+  "ps.l2":"Pendrafan cadangan daripada nota panggilan, dalam templat dan nada anda",
+  "ps.l3":"Irama susulan berstruktur sehingga setiap cadangan mendapat jawapan",
+  "ps.scen":"Panggilan penemuan tamat pada 3 petang. Menjelang 3:20, Elias telah mendraf e-mel cadangan daripada nota panggilan dalam templat firma. Zayn membuat susulan pada hari ke-3 dan ke-7 — perjanjian ditutup tanpa satu pun \"sekadar mengingatkan\" yang ditulis manusia.",
+  "miss.h":"Tidak nampak industri anda?",
+  "miss.p":"Bagus — itulah tujuannya. CRM ini tersuai mengikut definisi: kami memodelkan apa sahaja yang perniagaan anda benar-benar lakukan, kemudian memasang ejen yang sesuai di sekelilingnya. Lapan ini hanyalah corak yang paling kerap kami lihat.",
+  "miss.cta":"Beritahu kami cara perniagaan anda berfungsi",
+  "cta.kicker":"Mula sekarang","cta.h2":"Industri anda. Aliran kerja anda. Sistem anda.",
+  "cta.lead":"Panggilan 45 minit tanpa tekanan. Kami memetakan cara industri anda benar-benar berjalan, menunjukkan di mana ejen sesuai — dan di mana tidak — serta memberi cadangan yang jelas.",
+  "cta.b1":"Tempah Panggilan Penemuan","cta.b2":"Lihat cara ia berfungsi",
+  "ft.blurb":"Sistem CRM tersuai yang dikendalikan oleh ejen AI autonomi. Dibina, ditempatkan, dan diserahkan — sistem milik anda selamanya.",
+  "ft.product":"Produk","ft.crm":"Platform CRM","ft.agents":"Ejen AI","ft.how":"Cara Ia Berfungsi","ft.pricing":"Harga",
+  "ft.agentscol":"Ejen","ft.a1":"Jualan","ft.a2":"Penyambut","ft.a3":"Sokongan","ft.a4":"Petunjuk",
+  "ft.company":"Syarikat","ft.about":"Tentang Kami","ft.industries":"Industri","ft.cases":"Kajian Kes","ft.contact":"Hubungi",
+  "ft.resources":"Sumber","ft.services":"Perkhidmatan","ft.imprint":"Imprin","ft.privacy":"Privasi",
+  "ft.copy":"© 2026 WeBuild Agency. Hak cipta terpelihara."
+},
+de: {
+  "nav.crm":"CRM-Plattform","nav.agents":"KI-Agenten","nav.how":"So funktioniert's","nav.services":"Leistungen","nav.pricing":"Preise","nav.company":"Unternehmen","nav.industries":"Branchen","nav.cases":"Fallstudien","nav.about":"Über uns","nav.faq":"FAQ","nav.contact":"Kontakt","nav.book":"Gespräch buchen →",
+  "nav.crm.m":"CRM-Plattform","nav.agents.m":"KI-Agenten","nav.how.m":"So funktioniert's","nav.services.m":"Leistungen","nav.pricing.m":"Preise","nav.industries.m":"Branchen","nav.cases.m":"Fallstudien","nav.about.m":"Über uns","nav.faq.m":"FAQ","nav.contact.m":"Kontakt","nav.lang.m":"Sprache",
+  "ih.kicker":"Für wen wir bauen",
+  "ih.h1":"Gebaut dafür, wie Ihre Branche <span class=\"accent\">wirklich arbeitet.</span>",
+  "ih.lead":"Ein generisches CRM zwingt jedes Unternehmen in dieselben Schubladen. Unseres beginnt beim echten Workflow Ihrer Branche — den Anfragen, Fristen, Aufträgen und Follow-ups, die über Gewinn und Verlust entscheiden — und setzt Agenten auf die Aufgaben, die Menschen am wenigsten gern erledigen.",
+  "ih.cta1":"Erstgespräch buchen","ih.cta2":"Beispielergebnisse ansehen →",
+  "ig.kicker":"Acht Branchen","ig.h2":"Derselbe Motor. Für jedes Gewerk eine andere Maschine.",
+  "ig.lead":"Jeder Build kombiniert ein CRM, das nach Ihrer Branche modelliert ist, mit den Agenten, die am besten passen. So sieht das aus — Branche für Branche.",
+  "role.sales":"Vertrieb","role.leads":"Leadgenerierung","role.email":"E-Mail","role.support":"Support","role.ops":"Betrieb","role.docs":"Dokumente &amp; Abrechnung","role.reception":"Empfang","role.marketing":"Marketing",
+  "ind.scen":"Mini-Szenario",
+  "re.badge":"Immobilien","re.h":"Von der Portal-Anfrage zur gebuchten Besichtigung — automatisch.",
+  "re.pain":"Anfragen kommen über Portale, WhatsApp und Laufkundschaft; Makler antworten, wenn sie Zeit haben, Besichtigungen stehen in privaten Kalendern, und der heißeste Käufer der Woche bekommt am Montag eine Antwort — vom Wettbewerber.",
+  "re.l1":"Anfrage-zu-Besichtigung-Pipeline pro Objekt, mit Quellen-Tracking",
+  "re.l2":"Käuferprofile — Budget, Lage, Dringlichkeit — beim Erstkontakt angereichert",
+  "re.l3":"Eigentümer-Reporting automatisch aus der Live-Aktivität gespeist",
+  "re.scen":"Eine Portal-Anfrage trifft um 21:40 Uhr ein. Layla qualifiziert Budget und Stadtteil im Chat, Zayn bietet die zwei freien Samstags-Slots an — und um 21:46 Uhr ist die Besichtigung gebucht, protokolliert und im Kalender des Maklers.",
+  "law.badge":"Kanzleien","law.h":"Mandatsannahme, Konfliktprüfung und Entwürfe — mit dem Partner in der Schleife.",
+  "law.pain":"Neue Mandate kommen als lange E-Mails, Konfliktprüfungen bedeuten Suchen in alten Ordnern, und erfahrene Anwälte verbrennen abrechenbare Stunden mit Routineschreiben und dem Nachfassen von Unterschriften.",
+  "law.l1":"Mandats-Pipeline von der Annahme bis zum Abschluss, kanzleiweit sichtbarer Status",
+  "law.l2":"Konfliktprüfungs-Register, das bei jeder neuen Annahme automatisch abgefragt wird",
+  "law.l3":"Dokumentenentwürfe mit verpflichtender Partner-Freigabe, bevor etwas das Haus verlässt",
+  "law.scen":"Eine Mandatsanfrage trifft über Nacht ein. Elias extrahiert Parteien und Mandatstyp, führt die Konfliktprüfung durch und legt die Akte an. Theo entwirft das Mandatsschreiben — es wartet in der Freigabe-Warteschlange auf den einen Klick des Partners um 8 Uhr.",
+  "tr.badge":"Handwerk &amp; Hausdienstleistungen","tr.h":"Jeder verpasste Anruf wird ein gebuchter Auftrag.",
+  "tr.pain":"Das Telefon klingelt, während Sie unter der Spüle liegen. Die Mailbox wird nie abgehört, das am Dienstag versprochene Angebot ist vergessen, und das Auftragsbuch ist ein Kalender auf dem Armaturenbrett des Transporters.",
+  "tr.l1":"Auftrags-Pipeline vom ersten Anruf bis zur bezahlten Rechnung",
+  "tr.l2":"Team-Einsatzplanung mit fahrtzeitbewussten Zeitfenstern",
+  "tr.l3":"Automatische Angebots-Nachfassung bis zur Antwort — höflich beharrlich",
+  "tr.scen":"Ein Rohrbruch-Anruf kommt, während das ganze Team auf der Baustelle ist. Nadia nimmt ab, erfasst Adresse und Dringlichkeit und bucht den Notfall-Slot. Zayn schickt das Angebot zur Freigabe — der Auftrag ist bestätigt, bevor der Installateur sich die Hände abgetrocknet hat.",
+  "ac.badge":"Steuer- &amp; Wirtschaftskanzleien","ac.h":"Fristen im Blick. Unterlagen eingefordert. Rechnungen raus.",
+  "ac.pain":"Die Abgabesaison bedeutet Fristen-Tabellen, Dutzende Mandanten, die ihre Unterlagen noch nicht geschickt haben, und Partner, die unabrechenbar hinterhertelefonieren, statt Beratung zu leisten, die tatsächlich bezahlt wird.",
+  "ac.l1":"Fristenkalender pro Mandant und Einheit — nichts rutscht lautlos durch",
+  "ac.l2":"Unterlagen-Checklisten mit automatisierten, eskalierenden Erinnerungssequenzen",
+  "ac.l3":"Abrechnungsstatus an den Arbeitsstand gekoppelt — Rechnungen gehen raus, sobald die Arbeit fertig ist",
+  "ac.scen":"Die Abgabefrist eines Mandanten ist in 14 Tagen, drei Unterlagen fehlen. Adam verschickt die dritte, bestimmtere Erinnerung und meldet es dem Manager. Am Morgen, an dem die Akte vollständig ist, entwirft Theo die Rechnung — sie geht am selben Tag raus, nicht im nächsten Quartal.",
+  "md.badge":"Arzt- &amp; Zahnarztpraxen","md.h":"Ein ruhiger Empfang — und Daten, die die Praxis nie verlassen.",
+  "md.pain":"Die Rezeption jongliert klingelndes Telefon und volles Wartezimmer, No-Shows reißen Löcher in den Tag, und Sechs-Monats-Recalls verfallen still, weil niemand Zeit hat, die Liste abzuarbeiten.",
+  "md.l1":"Patientenpfade — Termine, Erinnerungen, Recalls — in einem Zeitplan",
+  "md.l2":"Automatische Bestätigungen und Erinnerungen, die No-Shows wirklich senken",
+  "md.l3":"Privacy-first: das <a href=\"services.html#cage\" class=\"accent\">self-hosted „Käfig“-Deployment</a> hält Patientendaten auf Ihrem eigenen Server",
+  "md.scen":"Der Sechs-Monats-Recall eines Patienten wird fällig. Sofia schickt eine freundliche Erinnerung mit freien Terminen; der Patient antwortet „Dienstag?“ und Nadia bucht, bestätigt und plant die 24-Stunden-Erinnerung — alles auf der eigenen Hardware der Praxis.",
+  "ag.badge":"Agenturen","ag.h":"Kunden-Reporting und Kampagnen-Betrieb — von Ihrem Tisch.",
+  "ag.pain":"Jeder Freitag stirbt für Reporting-Decks. Der Kampagnenstatus verteilt sich über fünf Tools, Retainer-Stunden versickern ungetrackt, und Account Manager verbringen mehr Zeit damit, die Arbeit zu beschreiben, als sie zu erledigen.",
+  "ag.l1":"Kundenkonten mit Kampagnen, Deliverables und Retainer-Stunden in einer Ansicht",
+  "ag.l2":"Live-Reporting aus echten Kampagnendaten zusammengestellt — nicht aus Screenshots",
+  "ag.l3":"Kampagnen-Checklisten, die sich selbst voranbewegen",
+  "ag.scen":"Letzter Tag des Monats. Adam stellt den Bericht jedes Kunden aus Live-Kampagnendaten zusammen, Maria entwirft die narrative Zusammenfassung im Ton der Agentur — und die Account Leads verbringen den Freitag mit Prüfen statt mit Zusammenbauen.",
+  "ec.badge":"E-Commerce","ec.h":"Support, der mit den Bestellungen skaliert — und Kunden, die zurückkommen.",
+  "ec.pain":"Jede Aktion flutet den Posteingang mit „Wo ist meine Bestellung?“, der Ticket-Rückstau wächst über Nacht, und Kunden, die vor 90 Tagen abgesprungen sind, werden nie wieder kontaktiert — pure Marge bleibt liegen.",
+  "ec.l1":"Kundenprofile mit vollständiger Bestell- und Gesprächshistorie",
+  "ec.l2":"Support-Queue nach Anliegen triagiert — Tracking-Fragen sofort beantwortet",
+  "ec.l3":"Win-back-Segmente, die sich selbst auslösen, wenn Kunden still werden",
+  "ec.scen":"Ein „Wo ist meine Bestellung?“-Ticket landet um Mitternacht. Sofia antwortet in zwei Minuten mit Live-Tracking und Lieferfenster. Währenddessen erkennt Marias Win-back-Flow, dass 214 Kunden die 90-Tage-Marke erreicht haben — und schickt jedem einen persönlichen Grund zurückzukommen.",
+  "ps.badge":"Professionelle Dienstleistungen","ps.h":"Angebote schneller raus. Follow-ups, die nie verfallen.",
+  "ps.pain":"Berater, Ingenieure, Sachverständige — die Arbeit ist exzellent, aber Angebote brauchen eine Woche bis zur Tür, Follow-ups hängen davon ab, wer sich erinnert, und die Pipeline ist ein Gefühl statt einer Zahl.",
+  "ps.l1":"Mandats-Pipeline vom ersten Gespräch bis zum unterschriebenen Auftrag",
+  "ps.l2":"Angebotsentwürfe aus Gesprächsnotizen, in Ihren Vorlagen und Ihrem Ton",
+  "ps.l3":"Strukturierte Follow-up-Kadenzen, bis jedes Angebot eine Antwort bekommt",
+  "ps.scen":"Ein Erstgespräch endet um 15 Uhr. Um 15:20 hat Elias die Angebots-E-Mail aus den Gesprächsnotizen in der Firmenvorlage entworfen. Zayn fasst an Tag 3 und Tag 7 nach — der Abschluss kommt, ohne dass ein Mensch ein einziges „wollte nur kurz nachhaken“ schreiben musste.",
+  "miss.h":"Ihre Branche ist nicht dabei?",
+  "miss.p":"Gut — genau das ist der Punkt. Das CRM ist per Definition maßgeschneidert: Wir modellieren, was Ihr Unternehmen tatsächlich tut, und setzen dann die passenden Agenten darum herum. Diese acht sind nur die Muster, die wir am häufigsten sehen.",
+  "miss.cta":"Erzählen Sie uns, wie Ihr Unternehmen arbeitet",
+  "cta.kicker":"Loslegen","cta.h2":"Ihre Branche. Ihr Workflow. Ihr System.",
+  "cta.lead":"Ein 45-minütiges Gespräch ohne Druck. Wir kartieren, wie Ihre Branche wirklich läuft, zeigen Ihnen, wo Agenten passen — und wo nicht — und geben eine klare Empfehlung.",
+  "cta.b1":"Erstgespräch buchen","cta.b2":"So funktioniert es",
+  "ft.blurb":"Individuelle CRM-Systeme, betrieben von autonomen KI-Agenten. Gebaut, deployed und übergeben — Systeme, die Ihnen für immer gehören.",
+  "ft.product":"Produkt","ft.crm":"CRM-Plattform","ft.agents":"KI-Agenten","ft.how":"So funktioniert's","ft.pricing":"Preise",
+  "ft.agentscol":"Agenten","ft.a1":"Vertrieb","ft.a2":"Empfang","ft.a3":"Support","ft.a4":"Leads",
+  "ft.company":"Unternehmen","ft.about":"Über uns","ft.industries":"Branchen","ft.cases":"Fallstudien","ft.contact":"Kontakt",
+  "ft.resources":"Ressourcen","ft.services":"Leistungen","ft.imprint":"Impressum","ft.privacy":"Datenschutz",
+  "ft.copy":"© 2026 WeBuild Agency. Alle Rechte vorbehalten."
+}
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>
